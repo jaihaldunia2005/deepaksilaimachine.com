@@ -1,0 +1,4234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =========================
+         SEO META TAGS
+    ========================== -->
+
+    <title>Internet Advertising Platforms | Online Advertising Solutions</title>
+
+    <meta
+        name="description"
+        content="Explore internet advertising platforms, online advertising platforms, and online ads platforms to reach audiences, increase visibility, and grow your business."
+    >
+
+    <meta
+        name="keywords"
+        content="Internet advertising platforms, online advertising platform, online ads platform"
+    >
+
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="content-language" content="en">
+    <meta name="author" content="Jai Haldunia">
+    <meta name="publisher" content="Jai Haldunia">
+
+    <!-- Open Graph -->
+    <meta
+        property="og:title"
+        content="Internet Advertising Platforms | Online Advertising Solutions"
+    >
+
+    <meta
+        property="og:description"
+        content="Explore internet advertising platforms, online advertising platforms, and online ads platforms to reach audiences, increase visibility, and grow your business."
+    >
+
+    <meta property="og:type" content="website">
+
+    <!-- Twitter -->
+    <meta
+        name="twitter:title"
+        content="Internet Advertising Platforms | Online Advertising Solutions"
+    >
+
+    <meta
+        name="twitter:description"
+        content="Explore internet advertising platforms, online advertising platforms, and online ads platforms to reach audiences, increase visibility, and grow your business."
+    >
+
+    <meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="/Image/favicon.png">
+
+<!--google analytics start-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7ZHVX3TNV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-K7ZHVX3TNV');
+</script>
+
+<!--google analytics end-->
+
+
+    <!-- =========================
+         CSS
+    ========================== -->
+
+    <style>
+
+        /* =========================
+           ROOT
+        ========================== */
+
+        :root {
+            --primary: #155eef;
+            --primary-dark: #0f4cdb;
+            --secondary: #6d28d9;
+            --text: #101828;
+            --text-dark: #172033;
+            --text-light: #667085;
+            --border: #e4e7ec;
+            --white: #ffffff;
+            --light-bg: #f5f8ff;
+            --dark-bg: #040815;
+        }
+
+
+        /* =========================
+           RESET
+        ========================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--light-bg);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           CONTAINER
+        ========================== */
+
+        .container {
+            width: min(1200px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================== */
+
+        .navbar {
+            width: 100%;
+            padding: 10px 7%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            background: rgba(255, 255, 255, 0.97);
+
+            backdrop-filter: blur(12px);
+
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .header-logo {
+            width: 220px;
+            height: 75px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #344054;
+            font-weight: 600;
+            position: relative;
+            transition: 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: "";
+
+            position: absolute;
+            left: 0;
+            bottom: -7px;
+
+            width: 0;
+            height: 2px;
+
+            background: var(--primary);
+
+            transition: 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-btn {
+            display: none;
+
+            width: 44px;
+            height: 44px;
+
+            border: 1px solid var(--border);
+            border-radius: 10px;
+
+            background: var(--white);
+            color: var(--text-dark);
+
+            font-size: 24px;
+        }
+
+
+        /* =========================
+           HERO
+        ========================== */
+
+        .hero {
+            min-height: 450px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 80px 20px;
+
+            position: relative;
+            overflow: hidden;
+
+            color: var(--white);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    var(--primary-dark),
+                    var(--secondary)
+                );
+        }
+
+        .hero::before {
+            content: "";
+
+            position: absolute;
+
+            width: 350px;
+            height: 350px;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.08);
+
+            left: -120px;
+            top: -100px;
+
+            animation: float 6s infinite ease-in-out;
+        }
+
+        .hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 450px;
+            height: 450px;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.08);
+
+            right: -180px;
+            bottom: -220px;
+
+            animation: float 7s infinite ease-in-out reverse;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+
+            animation: fadeUp 1s ease;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            line-height: 1.15;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #dbeafe;
+        }
+
+        .hero p {
+            max-width: 750px;
+
+            margin: auto;
+
+            font-size: 18px;
+            line-height: 1.8;
+
+            color: #e5e7eb;
+        }
+
+        .hero-btn {
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 14px 28px;
+
+            background: var(--white);
+            color: var(--primary);
+
+            border-radius: 10px;
+
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-5px) scale(1.04);
+
+            box-shadow:
+                0 15px 30px rgba(0, 0, 0, 0.20);
+        }
+
+
+        /* =========================
+           DIGITAL ADVERTISING SECTION
+        ========================== */
+
+        .advertising-section {
+            background: #f7f9fc;
+            padding: 70px 20px;
+        }
+
+        .advertising-header {
+            max-width: 850px;
+            margin: 0 auto 42px;
+            text-align: center;
+        }
+
+        .advertising-label {
+            display: inline-block;
+
+            background: #eef4ff;
+            color: #2563eb;
+
+            padding: 7px 16px;
+
+            border-radius: 30px;
+
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.7px;
+
+            margin-bottom: 12px;
+        }
+
+        .advertising-header h2 {
+            margin-bottom: 12px;
+
+            color: var(--text-dark);
+
+            font-size: 34px;
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        .advertising-header p {
+            color: var(--text-light);
+
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .advertising-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 24px;
+
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .advertising-card {
+            background: var(--white);
+
+            border: 1px solid #e2e8f0;
+
+            border-radius: 22px;
+
+            padding: 30px;
+
+            box-shadow:
+                0 10px 30px rgba(15, 23, 42, 0.06);
+
+            transition:
+                transform 0.35s ease,
+                box-shadow 0.35s ease;
+        }
+
+        .advertising-card:hover {
+            transform: translateY(-8px);
+
+            box-shadow:
+                0 20px 45px rgba(15, 23, 42, 0.10);
+        }
+
+        .advertising-icon {
+            width: 56px;
+            height: 56px;
+
+            border-radius: 15px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 27px;
+
+            margin-bottom: 18px;
+        }
+
+        .icon-blue {
+            background: #eff6ff;
+        }
+
+        .icon-green {
+            background: #f0fdf4;
+        }
+
+        .icon-orange {
+            background: #fff7ed;
+        }
+
+        .advertising-category {
+            display: inline-block;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 0.7px;
+
+            margin-bottom: 9px;
+        }
+
+        .category-blue {
+            color: #2563eb;
+        }
+
+        .category-green {
+            color: #16a34a;
+        }
+
+        .category-orange {
+            color: #ea580c;
+        }
+
+        .advertising-card h3 {
+            margin-bottom: 17px;
+
+            color: var(--text-dark);
+
+            font-size: 25px;
+            line-height: 1.35;
+        }
+
+        .advertising-content {
+            color: var(--text-light);
+
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .advertising-content p {
+            margin-bottom: 16px;
+        }
+
+        .advertising-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .advertising-footer {
+            margin-top: 22px;
+
+            padding-top: 16px;
+
+            border-top: 1px solid #edf0f5;
+
+            color: #475467;
+
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           PRODUCTS SECTION
+        ========================== */
+
+        .products-section {
+            padding: 85px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            line-height: 1.25;
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+
+            font-size: 17px;
+            line-height: 1.7;
+
+            max-width: 700px;
+
+            margin: auto;
+        }
+
+
+        /* =========================
+           SEARCH
+        ========================== */
+
+        .search-box {
+            max-width: 600px;
+
+            margin: 0 auto 30px;
+
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+
+            padding: 16px 50px 16px 20px;
+
+            border: 1px solid #d0d5dd;
+            border-radius: 14px;
+
+            outline: none;
+
+            font-size: 15px;
+
+            background: var(--white);
+
+            transition: 0.3s ease;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary);
+
+            box-shadow:
+                0 0 0 4px rgba(21, 94, 239, 0.10);
+        }
+
+        .search-icon {
+            position: absolute;
+
+            right: 18px;
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            font-size: 20px;
+
+            pointer-events: none;
+        }
+
+
+        /* =========================
+           FILTERS
+        ========================== */
+
+        .filters {
+            display: flex;
+
+            justify-content: center;
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+            margin-bottom: 45px;
+        }
+
+        .filter-btn {
+            border: 1px solid var(--border);
+
+            padding: 12px 22px;
+
+            border-radius: 30px;
+
+            background: var(--white);
+            color: #344054;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            color: var(--white);
+
+            border-color: var(--primary);
+
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================
+           PRODUCT GRID
+        ========================== */
+
+        .product-grid {
+            max-width: 1250px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 28px;
+        }
+
+
+        /* =========================
+           PRODUCT CARD
+        ========================== */
+
+        .product-card {
+            background: var(--white);
+
+            border-radius: 22px;
+
+            overflow: hidden;
+
+            position: relative;
+
+            box-shadow:
+                0 10px 35px rgba(15, 23, 42, 0.08);
+
+            transition:
+                transform 0.4s ease,
+                box-shadow 0.4s ease;
+
+            animation: cardShow 0.7s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-12px);
+
+            box-shadow:
+                0 25px 55px rgba(15, 23, 42, 0.15);
+        }
+
+
+        /* =========================
+           PRODUCT IMAGE
+        ========================== */
+
+        .product-image {
+            height: 230px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            position: relative;
+            overflow: hidden;
+
+            color: var(--white);
+
+            font-size: 65px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #155eef,
+                    #7c3aed
+                );
+        }
+
+        .product-card:nth-child(2) .product-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #047857,
+                    #0891b2
+                );
+        }
+
+        .product-card:nth-child(3) .product-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #be123c,
+                    #9333ea
+                );
+        }
+
+        .product-card:nth-child(4) .product-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #ea580c,
+                    #eab308
+                );
+        }
+
+        .product-card:nth-child(5) .product-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #0369a1,
+                    #2563eb
+                );
+        }
+
+        .product-card:nth-child(6) .product-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #047857,
+                    #16a34a
+                );
+        }
+
+        .product-image::before {
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+            height: 180px;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.10);
+
+            top: -70px;
+            right: -50px;
+
+            transition: 0.5s ease;
+        }
+
+        .product-card:hover .product-image::before {
+            transform: scale(1.5);
+        }
+
+        .product-icon {
+            position: relative;
+            z-index: 2;
+
+            transition: 0.5s ease;
+        }
+
+        .product-card:hover .product-icon {
+            transform:
+                scale(1.18)
+                rotate(5deg);
+        }
+
+
+        /* =========================
+           PRODUCT BADGE
+        ========================== */
+
+        .product-badge {
+            position: absolute;
+
+            top: 18px;
+            left: 18px;
+
+            padding: 7px 13px;
+
+            border-radius: 20px;
+
+            background: var(--white);
+            color: var(--primary);
+
+            font-size: 12px;
+            font-weight: 800;
+
+            z-index: 5;
+        }
+
+
+        /* =========================
+           PRODUCT CONTENT
+        ========================== */
+
+        .product-content {
+            padding: 25px;
+        }
+
+        .product-category {
+            display: block;
+
+            color: var(--primary);
+
+            font-size: 13px;
+            font-weight: 700;
+
+            margin-bottom: 8px;
+        }
+
+        .product-content h3 {
+            font-size: 23px;
+            line-height: 1.3;
+
+            margin-bottom: 10px;
+        }
+
+        .product-content p {
+            color: var(--text-light);
+
+            font-size: 14px;
+            line-height: 1.7;
+
+            margin-bottom: 18px;
+        }
+
+
+        /* =========================
+           FEATURES
+        ========================== */
+
+        .features {
+            list-style: none;
+            margin-bottom: 22px;
+        }
+
+        .features li {
+            font-size: 13px;
+            color: #475467;
+
+            margin: 8px 0;
+        }
+
+        .features li::before {
+            content: "✓";
+
+            color: var(--primary);
+
+            font-weight: bold;
+
+            margin-right: 8px;
+        }
+
+
+        /* =========================
+           PRICE
+        ========================== */
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            margin-bottom: 18px;
+        }
+
+        .price {
+            font-size: 25px;
+            font-weight: 800;
+
+            color: #111827;
+        }
+
+        .price small {
+            color: #98a2b3;
+
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+
+        /* =========================
+           PRODUCT BUTTON
+        ========================== */
+
+        .product-btn {
+            width: 100%;
+
+            padding: 13px;
+
+            border: none;
+            border-radius: 10px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #155eef,
+                    #6d28d9
+                );
+
+            color: var(--white);
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .product-btn:hover {
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 10px 22px rgba(21, 94, 239, 0.25);
+        }
+
+
+        /* =========================
+           NO RESULT
+        ========================== */
+
+        .no-result {
+            display: none;
+
+            text-align: center;
+
+            grid-column: 1 / -1;
+
+            padding: 50px;
+
+            color: var(--text-light);
+        }
+
+        .no-result h3 {
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+
+        /* =========================
+           WHY US
+        ========================== */
+
+        .why-section {
+            padding: 85px 7%;
+
+            background: var(--white);
+        }
+
+        .why-grid {
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, minmax(0, 1fr));
+
+            gap: 22px;
+        }
+
+        .why-card {
+            padding: 30px 22px;
+
+            text-align: center;
+
+            border-radius: 18px;
+
+            background: #f8fafc;
+
+            transition: 0.35s ease;
+        }
+
+        .why-card:hover {
+            transform: translateY(-9px);
+
+            background: var(--white);
+
+            box-shadow:
+                0 15px 35px rgba(0, 0, 0, 0.08);
+        }
+
+        .why-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .why-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .why-card p {
+            color: var(--text-light);
+
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+
+        /* =========================
+           CTA
+        ========================== */
+
+        .cta {
+            max-width: 1100px;
+
+            margin: 80px auto;
+
+            padding: 65px 30px;
+
+            border-radius: 25px;
+
+            text-align: center;
+
+            color: var(--white);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #155eef,
+                    #6d28d9
+                );
+        }
+
+        .cta h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #e5e7eb;
+            margin-bottom: 28px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+
+            padding: 14px 30px;
+
+            background: var(--white);
+            color: var(--primary);
+
+            border-radius: 10px;
+
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.06);
+
+            box-shadow:
+                0 12px 25px rgba(0, 0, 0, 0.2);
+        }
+
+
+        /* =========================
+           MODAL
+        ========================== */
+
+        .modal {
+            display: none;
+
+            position: fixed;
+
+            inset: 0;
+
+            z-index: 2000;
+
+            background:
+                rgba(15, 23, 42, 0.70);
+
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            width: 100%;
+            max-width: 500px;
+
+            background: var(--white);
+
+            border-radius: 20px;
+
+            padding: 35px;
+
+            position: relative;
+
+            animation: modalShow 0.35s ease;
+        }
+
+        .close-modal {
+            position: absolute;
+
+            right: 20px;
+            top: 15px;
+
+            width: 35px;
+            height: 35px;
+
+            border: none;
+
+            background: transparent;
+
+            font-size: 28px;
+
+            color: #344054;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 10px;
+            padding-right: 30px;
+        }
+
+        .modal-content p {
+            color: var(--text-light);
+
+            line-height: 1.7;
+
+            margin-bottom: 20px;
+        }
+
+        .modal-form input,
+        .modal-form textarea {
+            width: 100%;
+
+            padding: 13px;
+
+            margin-bottom: 12px;
+
+            border: 1px solid #d0d5dd;
+
+            border-radius: 10px;
+
+            outline: none;
+        }
+
+        .modal-form input:focus,
+        .modal-form textarea:focus {
+            border-color: var(--primary);
+
+            box-shadow:
+                0 0 0 3px rgba(21, 94, 239, 0.10);
+        }
+
+        .modal-form textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .modal-form button {
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+            border-radius: 10px;
+
+            background: var(--primary);
+            color: var(--white);
+
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .modal-form button:hover {
+            background: var(--primary-dark);
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            background: var(--dark-bg);
+
+            padding: 60px 0 25px;
+
+            border-top: 1px solid #16223a;
+
+            color: var(--white);
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr 1fr;
+
+            gap: 40px;
+
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            margin-bottom: 15px;
+        }
+
+        .footer-logo img {
+            width: 220px;
+            height: 75px;
+
+            object-fit: contain;
+
+            display: block;
+        }
+
+        .footer-about {
+            color: #8995aa;
+
+            line-height: 1.8;
+
+            max-width: 350px;
+        }
+
+        footer h4 {
+            margin-bottom: 18px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin: 12px 0;
+            color: #8995aa;
+        }
+
+        footer li a {
+            transition: 0.3s ease;
+        }
+
+        footer li a:hover {
+            color: #00d4ff;
+            padding-left: 5px;
+        }
+
+        .copyright {
+            padding-top: 25px;
+
+            border-top: 1px solid #16223a;
+
+            text-align: center;
+
+            color: #657087;
+
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           AI CHAT
+        ========================== */
+
+        .jdm-chat-wrapper {
+            position: relative;
+            z-index: 99999;
+        }
+
+        .jdm-chat-toggle {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 62px;
+            height: 62px;
+
+            padding: 0;
+
+            border: 3px solid var(--white);
+            border-radius: 50%;
+
+            background: var(--white);
+
+            overflow: hidden;
+
+            z-index: 99999;
+
+            box-shadow:
+                0 8px 25px rgba(0, 0, 0, 0.30);
+
+            animation: jdmPulse 2s infinite;
+        }
+
+        .jdm-chat-toggle img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            display: block;
+        }
+
+        .jdm-chat-box {
+            position: fixed;
+
+            right: 25px;
+            bottom: 100px;
+
+            width: 380px;
+            max-width: calc(100vw - 30px);
+
+            height: 530px;
+
+            background: #0d0d0f;
+
+            border: 1px solid rgba(255, 255, 255, 0.12);
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            display: none;
+            flex-direction: column;
+
+            z-index: 99998;
+
+            box-shadow:
+                0 25px 70px rgba(0, 0, 0, 0.55);
+        }
+
+        .jdm-chat-box.open {
+            display: flex;
+        }
+
+        .jdm-chat-header {
+            padding: 15px 17px;
+
+            background: #111114;
+
+            border-bottom:
+                1px solid rgba(255, 255, 255, 0.08);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+        }
+
+        .jdm-chat-brand {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+        }
+
+        .jdm-chat-avatar {
+            width: 43px;
+            height: 43px;
+
+            border-radius: 50%;
+
+            background: var(--white);
+
+            padding: 4px;
+
+            object-fit: contain;
+        }
+
+        .jdm-chat-title {
+            color: var(--white);
+
+            display: block;
+
+            font-size: 14px;
+        }
+
+        .jdm-chat-status {
+            color: #22c55e;
+
+            font-size: 11px;
+
+            margin-top: 4px;
+        }
+
+        .jdm-chat-close {
+            width: 35px;
+            height: 35px;
+
+            border: none;
+
+            background: transparent;
+
+            color: #aaa;
+
+            font-size: 22px;
+        }
+
+        .jdm-messages {
+            flex: 1;
+
+            padding: 18px;
+
+            overflow-y: auto;
+        }
+
+        .jdm-message-row {
+            display: flex;
+
+            gap: 8px;
+
+            align-items: flex-start;
+
+            margin-bottom: 13px;
+        }
+
+        .jdm-message-row.user {
+            justify-content: flex-end;
+        }
+
+        .jdm-message-avatar {
+            width: 28px;
+            height: 28px;
+
+            min-width: 28px;
+
+            border-radius: 50%;
+
+            background: var(--white);
+
+            padding: 3px;
+
+            object-fit: contain;
+        }
+
+        .jdm-message {
+            max-width: 80%;
+
+            padding: 11px 13px;
+
+            border-radius: 13px;
+
+            border-bottom-left-radius: 4px;
+
+            background: #18181b;
+
+            color: #ddd;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+        }
+
+        .jdm-message.user {
+            background: #2563eb;
+
+            color: var(--white);
+
+            border-bottom-left-radius: 13px;
+
+            border-bottom-right-radius: 4px;
+        }
+
+        .jdm-quick-actions {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 6px;
+
+            margin-top: 10px;
+        }
+
+        .jdm-quick-btn {
+            background: #222226;
+
+            color: #ddd;
+
+            border: 1px solid #333;
+
+            border-radius: 20px;
+
+            padding: 6px 10px;
+
+            font-size: 11px;
+
+            transition: 0.2s ease;
+        }
+
+        .jdm-quick-btn:hover {
+            background: #2d2d32;
+            border-color: #555;
+        }
+
+        .jdm-typing {
+            display: none;
+
+            padding: 0 18px 8px;
+
+            color: #777;
+
+            font-size: 12px;
+        }
+
+        .jdm-chat-input-wrap {
+            padding: 12px;
+
+            background: #0b0b0d;
+
+            border-top:
+                1px solid rgba(255, 255, 255, 0.08);
+
+            display: flex;
+
+            gap: 8px;
+        }
+
+        .jdm-chat-input {
+            flex: 1;
+
+            min-width: 0;
+
+            background: #18181b;
+
+            border:
+                1px solid rgba(255, 255, 255, 0.1);
+
+            color: var(--white);
+
+            border-radius: 10px;
+
+            padding: 11px 12px;
+
+            outline: none;
+
+            font-size: 13px;
+        }
+
+        .jdm-chat-input:focus {
+            border-color: #2563eb;
+        }
+
+        .jdm-send-btn {
+            width: 45px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background: #2563eb;
+
+            color: var(--white);
+
+            font-size: 16px;
+
+            transition: 0.2s ease;
+        }
+
+        .jdm-send-btn:hover {
+            background: #1d4ed8;
+        }
+
+
+        /* =========================
+           WHATSAPP BUTTON
+        ========================== */
+
+        .whatsapp-btn {
+            position: fixed;
+
+            left: 20px;
+            bottom: 20px;
+
+            width: 62px;
+            height: 62px;
+
+            background: #25d366;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            z-index: 9999;
+
+            box-shadow:
+                0 5px 20px rgba(0, 0, 0, 0.25);
+
+            animation:
+                whatsappPulse 1.8s infinite;
+        }
+
+        .whatsapp-btn img {
+            width: 38px;
+            height: 38px;
+
+            display: block;
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================== */
+
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes cardShow {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes modalShow {
+            from {
+                opacity: 0;
+                transform: scale(0.95) translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        @keyframes jdmPulse {
+            0% {
+                box-shadow:
+                    0 0 0 0 rgba(37, 99, 235, 0.5);
+            }
+
+            70% {
+                box-shadow:
+                    0 0 0 14px rgba(37, 99, 235, 0);
+            }
+
+            100% {
+                box-shadow:
+                    0 0 0 0 rgba(37, 99, 235, 0);
+            }
+        }
+
+        @keyframes whatsappPulse {
+            0% {
+                transform: scale(1);
+
+                box-shadow:
+                    0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            70% {
+                transform: scale(1.08);
+
+                box-shadow:
+                    0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                transform: scale(1);
+
+                box-shadow:
+                    0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media (max-width: 1000px) {
+
+            .advertising-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .product-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+
+            .why-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+
+            .footer-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+        }
+
+
+        @media (max-width: 900px) {
+
+            .navbar {
+                position: sticky;
+            }
+
+            .header-logo {
+                width: 190px;
+                height: 65px;
+            }
+
+            .menu-btn {
+                display: flex;
+
+                align-items: center;
+                justify-content: center;
+            }
+
+            .nav-links {
+                position: absolute;
+
+                top: 100%;
+                left: 0;
+
+                width: 100%;
+
+                display: flex;
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                gap: 0;
+
+                padding: 15px 7%;
+
+                background: var(--white);
+
+                border-top:
+                    1px solid var(--border);
+
+                box-shadow:
+                    0 15px 30px rgba(0, 0, 0, 0.08);
+
+                transform:
+                    translateY(-120%);
+
+                opacity: 0;
+
+                pointer-events: none;
+
+                transition:
+                    transform 0.35s ease,
+                    opacity 0.35s ease;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+
+                opacity: 1;
+
+                pointer-events: auto;
+            }
+
+            .nav-links li {
+                width: 100%;
+            }
+
+            .nav-links a {
+                display: block;
+
+                width: 100%;
+
+                padding: 13px 0;
+            }
+
+            .nav-links a::after {
+                bottom: 6px;
+            }
+
+            .advertising-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .container {
+                width: min(100% - 30px, 1200px);
+            }
+
+            .navbar {
+                padding: 8px 15px;
+            }
+
+            .header-logo {
+                width: 170px;
+                height: 60px;
+            }
+
+            .nav-links {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .hero {
+                min-height: 420px;
+
+                padding: 70px 20px;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .advertising-section {
+                padding: 60px 15px;
+            }
+
+            .advertising-header h2 {
+                font-size: 29px;
+            }
+
+            .advertising-card {
+                padding: 24px;
+            }
+
+            .products-section {
+                padding: 70px 15px;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .section-title p {
+                font-size: 15px;
+            }
+
+            .product-grid,
+            .why-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-image {
+                height: 210px;
+            }
+
+            .cta {
+                margin: 60px 15px;
+
+                padding: 50px 20px;
+            }
+
+            .cta h2 {
+                font-size: 30px;
+            }
+
+            .modal-content {
+                padding: 28px 20px;
+            }
+
+            .jdm-chat-toggle {
+                right: 15px;
+                bottom: 15px;
+            }
+
+            .jdm-chat-box {
+                right: 15px;
+
+                bottom: 85px;
+
+                width: calc(100vw - 30px);
+
+                height: 490px;
+            }
+
+            .whatsapp-btn {
+                left: 15px;
+                bottom: 15px;
+
+                width: 58px;
+                height: 58px;
+            }
+
+            .whatsapp-btn img {
+                width: 35px;
+                height: 35px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="index.html" aria-label="Jai Digital Marketing Home">
+            <img
+                src="/Image/jai-haldunia-logo.jpeg"
+                alt="Jai Digital Marketing"
+                class="header-logo"
+            >
+        </a>
+
+        <button
+            type="button"
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="navMenu"
+        >
+            ☰
+        </button>
+
+        <nav id="navMenu" aria-label="Primary navigation">
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+
+                <li>
+                    <a href="career.html">Career</a>
+                </li>
+
+                <li>
+                    <a href="blog.html">Blog</a>
+                </li>
+                
+                <li><a href="contact.html">Contact</a></li>
+
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Our <span>Products</span>
+            </h1>
+
+            <p>
+                Explore our digital solutions and business growth packages
+                designed to help brands build, grow and scale online.
+            </p>
+
+            <a href="#products" class="hero-btn">
+                Explore Products ↓
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DIGITAL ADVERTISING
+    ========================== -->
+
+    <section class="advertising-section">
+
+        <div class="advertising-header">
+
+            <span class="advertising-label">
+                DIGITAL ADVERTISING
+            </span>
+
+            <h2>
+                Internet Advertising &amp; Online Ads Platforms
+            </h2>
+
+            <p>
+                Explore digital advertising platforms, campaign formats,
+                audience targeting, performance tracking, and strategies
+                for managing online advertising activities.
+            </p>
+
+        </div>
+
+
+        <div class="advertising-grid">
+
+
+            <!-- =========================
+                 ADVERTISING CARD 1
+            ========================== -->
+
+            <article class="advertising-card">
+
+                <div class="advertising-icon icon-blue">
+                    🌐
+                </div>
+
+                <h3>
+                    Internet Advertising Platforms
+                </h3>
+
+                <div class="advertising-content">
+
+                    <p>
+                    <strong style="color:blue;"><a href="services.html">Internet Advertising Platforms</a></strong>  help businesses promote
+                        products, services, websites, and brands to targeted
+                        audiences through digital channels. These platforms
+                        allow advertisers to create campaigns, select audience
+                        characteristics, manage advertising budgets, and measure
+                        campaign performance. Businesses of different sizes can
+                        use online advertising to increase visibility, generate
+                        website traffic, attract leads, and support sales objectives.
+                    </p>
+
+                    <p>
+                        Modern <strong style="color:blue;"><a href="services.html">Internet Advertising Platforms</a></strong>  can provide multiple
+                        advertising formats, including search ads, display
+                        advertising, video campaigns, social media promotions,
+                        shopping advertisements, and remarketing campaigns.
+                        Advertisers can select formats according to marketing goals,
+                        target audience, industry, and available budget.
+                    </p>
+
+                    <p>
+                        Choosing an advertising platform requires understanding
+                        the audience and business objectives. Search advertising
+                        can help businesses reach users actively looking for
+                        specific products or services, while display and video
+                        campaigns can increase brand awareness.
+                    </p>
+
+                    <p>
+                    <strong style="color:blue;"><a href="services.html">Internet Advertising Platforms</a></strong> also provide campaign
+                        management tools that allow businesses to create
+                        advertisements, set budgets, define targeting parameters,
+                        monitor results, and make adjustments during a campaign.
+                    </p>
+
+                    <p>
+                        Successful online advertising should combine relevant
+                        ad messaging with well-designed landing pages and clear
+                        calls to action. Tracking and analytics help businesses
+                        understand customer behavior after an advertisement is clicked.
+                    </p>
+
+                </div>
+
+                <div class="advertising-footer">
+                    ✓ Audience targeting &nbsp; ✓ Campaign analytics
+                </div>
+
+            </article>
+
+
+            <!-- =========================
+                 ADVERTISING CARD 2
+            ========================== -->
+
+            <article class="advertising-card">
+
+                <div class="advertising-icon icon-green">
+                    📊
+                </div>
+
+                <h3>
+                    Online Advertising Platform
+                </h3>
+
+                <div class="advertising-content">
+
+                    <p>
+                        An <strong style="color:purple;"><a href="services.html">Online Advertising Platform</a></strong> helps businesses promote
+                        their products, services, websites, and brands through
+                        digital channels. These platforms allow advertisers to
+                        create campaigns, define target audiences, manage
+                        advertising budgets, and measure campaign performance.
+                    </p>
+
+                    <p>
+                        A professional <strong style="color:purple;"><a href="services.html">Online Advertising Platform</a></strong> can offer
+                        different advertising formats, including search
+                        advertisements, display ads, video campaigns, shopping
+                        ads, social media promotions, and remarketing.
+                    </p>
+
+                    <p>
+                        Important considerations include target audience,
+                        advertising format, budget, campaign objectives,
+                        available targeting options, analytics features,
+                        and conversion tracking.
+                    </p>
+
+                    <p>
+                        An <strong style="color:purple;"><a href="services.html">Online Advertising Platform</a></strong> typically provides tools
+                        for creating advertisements, selecting targeting settings,
+                        setting budgets, monitoring impressions and clicks,
+                        and analyzing conversions.
+                    </p>
+
+                    <p>
+                        Successful digital advertising also depends on
+                        advertisement and landing-page quality. Relevant
+                        headlines, clear messaging, compelling visuals,
+                        strong calls to action, and mobile-friendly pages
+                        can support a better user experience.
+                    </p>
+
+                </div>
+
+                <div class="advertising-footer">
+                    ✓ Conversion tracking &nbsp; ✓ Budget management
+                </div>
+
+            </article>
+
+
+            <!-- =========================
+                 ADVERTISING CARD 3
+            ========================== -->
+
+            <article class="advertising-card">
+
+                <div class="advertising-icon icon-orange">
+                    📢
+                </div>
+
+                <h3>
+                    Online Ads Platform
+                </h3>
+
+                <div class="advertising-content">
+
+                    <p>
+                        An <strong style="color:brown;"><a href="services.html">Online Ads Platform</a></strong> enables businesses to advertise
+                        products, services, websites, and brands across digital
+                        channels. These platforms provide tools for creating
+                        advertising campaigns, selecting audiences, setting
+                        budgets, managing advertisements, and tracking campaign
+                        performance.
+                    </p>
+
+                    <p>
+                        A professional <strong style="color:brown;"><a href="services.html">Online Ads Platform</a></strong> may provide different
+                        advertising formats, including search advertisements,
+                        display banners, video ads, shopping campaigns,
+                        social media advertisements, and remarketing campaigns.
+                    </p>
+
+                    <p>
+                        Before launching a campaign, businesses should define
+                        clear objectives and identify their target audience.
+                        Campaign objectives may include increasing website traffic,
+                        generating leads, promoting products, increasing brand
+                        awareness, or driving conversions.
+                    </p>
+
+                    <p>
+                        An <strong style="color:brown;"><a href="services.html">Online Ads Platform</a></strong> generally includes campaign
+                        management and analytics features. Advertisers can
+                        monitor impressions, clicks, click-through rates,
+                        cost per click, conversions, and cost per acquisition.
+                    </p>
+
+                    <p>
+                        Advertisement quality is also important. Clear messaging,
+                        relevant headlines, attractive creative assets, strong
+                        calls to action, and optimized landing pages can contribute
+                        to a better advertising experience.
+                    </p>
+
+                </div>
+
+                <div class="advertising-footer">
+                    ✓ Ad optimization &nbsp; ✓ Performance monitoring
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUCTS
+    ========================== -->
+
+    <section class="products-section" id="products">
+
+        <div class="section-title">
+
+            <h2>
+                Digital Products &amp; Packages
+            </h2>
+
+            <p>
+                Choose the solution that matches your business requirements
+                and digital growth objectives.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+                aria-label="Search products"
+            >
+
+            <span class="search-icon">
+                🔍
+            </span>
+
+        </div>
+
+
+        <!-- FILTER -->
+
+        <div class="filters">
+
+            <button
+                type="button"
+                class="filter-btn active"
+                data-filter="all"
+            >
+                All
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-filter="marketing"
+            >
+                Marketing
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-filter="seo"
+            >
+                SEO
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-filter="web"
+            >
+                Website
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-filter="social"
+            >
+                Social Media
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+
+        <div class="product-grid" id="productGrid">
+
+
+            <!-- PRODUCT 1 -->
+
+            <article
+                class="product-card"
+                data-category="marketing"
+                data-name="Digital Marketing Starter"
+            >
+
+                <div class="product-image">
+
+                    <span class="product-badge">
+                        Popular
+                    </span>
+
+                    <div class="product-icon">
+                        📈
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        DIGITAL MARKETING
+                    </span>
+
+                    <h3>
+                        Marketing Starter
+                    </h3>
+
+                    <p>
+                        A complete digital marketing package for
+                        businesses starting their online journey.
+                    </p>
+
+                    <ul class="features">
+
+                        <li>Marketing Strategy</li>
+                        <li>Social Media Setup</li>
+                        <li>Content Planning</li>
+                        <li>Monthly Reporting</li>
+
+                    </ul>
+
+                    <div class="price-row">
+
+                        <div class="price">
+                            ₹4,999
+                            <small>/ package</small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="product-btn"
+                        data-product="Marketing Starter"
+                    >
+                        Get Started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 2 -->
+
+            <article
+                class="product-card"
+                data-category="seo"
+                data-name="SEO Growth Package"
+            >
+
+                <div class="product-image">
+
+                    <span class="product-badge">
+                        SEO
+                    </span>
+
+                    <div class="product-icon">
+                        🔍
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        SEARCH ENGINE OPTIMIZATION
+                    </span>
+
+                    <h3>
+                        SEO Growth
+                    </h3>
+
+                    <p>
+                        SEO solution designed to improve website
+                        visibility and organic search performance.
+                    </p>
+
+                    <ul class="features">
+
+                        <li>Keyword Research</li>
+                        <li>On-Page SEO</li>
+                        <li>Technical SEO</li>
+                        <li>Monthly SEO Report</li>
+
+                    </ul>
+
+                    <div class="price-row">
+
+                        <div class="price">
+                            ₹7,999
+                            <small>/ month</small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="product-btn"
+                        data-product="SEO Growth"
+                    >
+                        Get Started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 3 -->
+
+            <article
+                class="product-card"
+                data-category="web"
+                data-name="Business Website"
+            >
+
+                <div class="product-image">
+
+                    <span class="product-badge">
+                        New
+                    </span>
+
+                    <div class="product-icon">
+                        💻
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        WEBSITE DEVELOPMENT
+                    </span>
+
+                    <h3>
+                        Business Website
+                    </h3>
+
+                    <p>
+                        Modern responsive website package for
+                        businesses and professionals.
+                    </p>
+
+                    <ul class="features">
+
+                        <li>Responsive Design</li>
+                        <li>Professional UI</li>
+                        <li>SEO Friendly Structure</li>
+                        <li>Contact Form</li>
+
+                    </ul>
+
+                    <div class="price-row">
+
+                        <div class="price">
+                            ₹9,999
+                            <small>/ project</small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="product-btn"
+                        data-product="Business Website"
+                    >
+                        Get Started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 4 -->
+
+            <article
+                class="product-card"
+                data-category="social"
+                data-name="Social Media Package"
+            >
+
+                <div class="product-image">
+
+                    <div class="product-icon">
+                        📱
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        SOCIAL MEDIA
+                    </span>
+
+                    <h3>
+                        Social Media Pro
+                    </h3>
+
+                    <p>
+                        Social media management and creative content
+                        package for growing brands.
+                    </p>
+
+                    <ul class="features">
+
+                        <li>Content Calendar</li>
+                        <li>Creative Posts</li>
+                        <li>Caption Strategy</li>
+                        <li>Performance Report</li>
+
+                    </ul>
+
+                    <div class="price-row">
+
+                        <div class="price">
+                            ₹5,999
+                            <small>/ month</small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="product-btn"
+                        data-product="Social Media Pro"
+                    >
+                        Get Started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 5 -->
+
+            <article
+                class="product-card"
+                data-category="marketing"
+                data-name="Google Ads Campaign"
+            >
+
+                <div class="product-image">
+
+                    <div class="product-icon">
+                        🎯
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        PAID ADVERTISING
+                    </span>
+
+                    <h3>
+                        Google Ads Campaign
+                    </h3>
+
+                    <p>
+                        Search advertising campaign setup and
+                        optimization for targeted traffic.
+                    </p>
+
+                    <ul class="features">
+
+                        <li>Campaign Setup</li>
+                        <li>Keyword Research</li>
+                        <li>Ad Copy</li>
+                        <li>Performance Tracking</li>
+
+                    </ul>
+
+                    <div class="price-row">
+
+                        <div class="price">
+                            ₹3,999
+                            <small>/ campaign</small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="product-btn"
+                        data-product="Google Ads Campaign"
+                    >
+                        Get Started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 6 -->
+
+            <article
+                class="product-card"
+                data-category="web"
+                data-name="Landing Page"
+            >
+
+                <div class="product-image">
+
+                    <div class="product-icon">
+                        🚀
+                    </div>
+
+                </div>
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        WEB DESIGN
+                    </span>
+
+                    <h3>
+                        Landing Page
+                    </h3>
+
+                    <p>
+                        Conversion-focused landing page designed
+                        for campaigns and lead generation.
+                    </p>
+
+                    <ul class="features">
+
+                        <li>Modern Design</li>
+                        <li>Mobile Responsive</li>
+                        <li>Lead Form</li>
+                        <li>CTA Optimization</li>
+
+                    </ul>
+
+                    <div class="price-row">
+
+                        <div class="price">
+                            ₹4,999
+                            <small>/ project</small>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="product-btn"
+                        data-product="Landing Page"
+                    >
+                        Get Started
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- NO RESULT -->
+
+            <div
+                class="no-result"
+                id="noResult"
+            >
+
+                <h3>
+                    No products found
+                </h3>
+
+                <p>
+                    Try another product name or category.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY CHOOSE US
+    ========================== -->
+
+    <section class="why-section">
+
+        <div class="section-title">
+
+            <h2>
+                Why Choose Our Solutions?
+            </h2>
+
+            <p>
+                Practical digital solutions designed around your business goals.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    🎯
+                </div>
+
+                <h3>
+                    Goal Focused
+                </h3>
+
+                <p>
+                    Solutions designed around specific business
+                    and marketing objectives.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    ⚡
+                </div>
+
+                <h3>
+                    Fast Delivery
+                </h3>
+
+                <p>
+                    Structured workflows to keep projects
+                    organized and moving efficiently.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    💡
+                </div>
+
+                <h3>
+                    Creative Approach
+                </h3>
+
+                <p>
+                    Modern design and creative strategies
+                    for stronger digital experiences.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-icon">
+                    📊
+                </div>
+
+                <h3>
+                    Transparent
+                </h3>
+
+                <p>
+                    Clear deliverables, communication and
+                    performance reporting.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CTA
+    ========================== -->
+
+    <section class="cta">
+
+        <h2>
+            Need a Custom Solution?
+        </h2>
+
+        <p>
+            Tell us about your business requirements and we'll
+            discuss a suitable digital solution.
+        </p>
+
+        <a
+            href="team.html"
+            class="cta-btn"
+        >
+            Contact Our Team →
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUCT MODAL
+    ========================== -->
+
+    <div
+        class="modal"
+        id="productModal"
+        aria-hidden="true"
+    >
+
+        <div
+            class="modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+        >
+
+            <button
+                type="button"
+                class="close-modal"
+                id="closeModalBtn"
+                aria-label="Close modal"
+            >
+                ×
+            </button>
+
+            <h2 id="modalTitle">
+                Get Started
+            </h2>
+
+            <p>
+                Enter your details and our team can contact you
+                regarding this product.
+            </p>
+
+            <form
+                class="modal-form"
+                id="productForm"
+            >
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Your Name"
+                    autocomplete="name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="customerEmail"
+                    placeholder="Email Address"
+                    autocomplete="email"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Phone Number"
+                    autocomplete="tel"
+                    required
+                >
+
+                <textarea
+                    id="customerMessage"
+                    placeholder="Tell us about your requirements..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         AI CHAT
+    ========================== -->
+
+    <div class="jdm-chat-wrapper">
+
+        <!-- AI Floating Button -->
+
+        <button
+            type="button"
+            class="jdm-chat-toggle"
+            id="jdmChatToggle"
+            aria-label="Open Jai Digital Marketing AI"
+            aria-expanded="false"
+            aria-controls="jdmAIBox"
+        >
+
+            <img
+                src="/Image/ai-chat-box.jpeg"
+                alt="Jai Digital Marketing AI"
+            >
+
+        </button>
+
+
+        <!-- AI Chat Box -->
+
+        <div
+            class="jdm-chat-box"
+            id="jdmAIBox"
+            role="dialog"
+            aria-modal="false"
+            aria-labelledby="jdmChatTitle"
+        >
+
+            <!-- Chat Header -->
+
+            <div class="jdm-chat-header">
+
+                <div class="jdm-chat-brand">
+
+                    <img
+                        src="/Image/favicon.png"
+                        alt="Jai Digital Marketing"
+                        class="jdm-chat-avatar"
+                    >
+
+                    <div>
+
+                        <strong
+                            class="jdm-chat-title"
+                            id="jdmChatTitle"
+                        >
+                            Jai Digital Marketing AI
+                        </strong>
+
+                        <div class="jdm-chat-status">
+                            ● Online
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="jdm-chat-close"
+                    id="jdmChatClose"
+                    aria-label="Close AI chat"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- Messages -->
+
+            <div
+                class="jdm-messages"
+                id="jdmMessages"
+                aria-live="polite"
+            >
+
+                <div class="jdm-message-row">
+
+                    <img
+                        src="/Image/favicon.png"
+                        alt="AI"
+                        class="jdm-message-avatar"
+                    >
+
+                    <div class="jdm-message">
+
+                        👋 Hello! Welcome to
+                        <strong style="color:#fff;">
+                            Jai Digital Marketing
+                        </strong>.
+
+                        <br><br>
+
+                        I'm your AI Assistant.
+                        How can I help you today?
+
+                        <div class="jdm-quick-actions">
+
+                            <button
+                                type="button"
+                                class="jdm-quick-btn"
+                                data-quick="SEO Services"
+                            >
+                                SEO
+                            </button>
+
+                            <button
+                                type="button"
+                                class="jdm-quick-btn"
+                                data-quick="Google Ads"
+                            >
+                                Google Ads
+                            </button>
+
+                            <button
+                                type="button"
+                                class="jdm-quick-btn"
+                                data-quick="Website Design"
+                            >
+                                Website
+                            </button>
+
+                            <button
+                                type="button"
+                                class="jdm-quick-btn"
+                                data-quick="Pricing"
+                            >
+                                Pricing
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Typing -->
+
+            <div
+                class="jdm-typing"
+                id="jdmTyping"
+            >
+                AI is typing...
+            </div>
+
+
+            <!-- Chat Input -->
+
+            <div class="jdm-chat-input-wrap">
+
+                <input
+                    type="text"
+                    id="jdmInput"
+                    class="jdm-chat-input"
+                    placeholder="Ask about our services..."
+                    autocomplete="off"
+                    aria-label="Ask Jai Digital Marketing AI"
+                >
+
+                <button
+                    type="button"
+                    class="jdm-send-btn"
+                    id="jdmSendBtn"
+                    aria-label="Send message"
+                >
+                    ➤
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- Footer About -->
+
+                <div>
+
+                    <div class="footer-logo">
+
+                        <img
+                            src="/Image/jai-haldunia-logo.jpeg"
+                            alt="Jai Digital Marketing"
+                        >
+
+                    </div>
+
+                    <p class="footer-about">
+                        Professional digital marketing solutions for
+                        businesses looking to build, grow and scale
+                        their online presence.
+                    </p>
+
+                </div>
+
+
+                <!-- Company -->
+
+                <div>
+
+                    <h4>
+                        Company
+                    </h4>
+
+                    <ul>
+
+
+                         <li>
+                            <a href="digital-marketing.html">
+                                Digital Marketing
+                            </a>
+                        </li>
+                       
+
+                        <li>
+                            <a href="team.html">
+                                Team
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="testimonial.html">
+                                Testimonial
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pricing.html">
+                                Pricing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="faq.html">
+                                Faq
+                            </a>
+                        </li>
+                          
+                          <li>
+                       <a href="sitemap.html">Sitemap</a>
+                           </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Services -->
+
+                <div>
+
+                    <h4>
+                        Services
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="solutions.html">
+                                Solutions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="industries.html">
+                                Industries
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="case-study.html">
+                                Case Study
+                            </a>
+                        </li>
+                      
+
+                        <li>
+                            <a href="privacy-policy.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                        <li> <a href="terms-%26-condition.html">Terms and Condition</a>
+                        </li>
+
+                        <li> <a href="canva-design-services.html">Canva Design Service</a></li>
+
+
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div>
+
+                    <h4>
+                        Quick Links
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="projects.html">
+                                Projects
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="clients.html">
+                                Clients
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="features.html">
+                                Features
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html">
+                                Gallery
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="products.html">
+                                Products
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+                © 2026 Jai Digital Marketing. All Rights Reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         WHATSAPP BUTTON
+    ========================== -->
+
+    <a
+        href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Digital%20Marketing%20Services."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp-btn"
+        aria-label="Chat with Jai Digital Marketing on WhatsApp"
+    >
+
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+            alt="WhatsApp"
+        >
+
+    </a>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            /* =========================
+               MOBILE NAVIGATION
+            ========================== */
+
+            const menuBtn =
+                document.getElementById("menuBtn");
+
+            const navMenu =
+                document.getElementById("navMenu");
+
+            const navLinks =
+                navMenu.querySelector(".nav-links");
+
+
+            function setMenu(open) {
+
+                navLinks.classList.toggle(
+                    "active",
+                    open
+                );
+
+                menuBtn.setAttribute(
+                    "aria-expanded",
+                    String(open)
+                );
+
+                menuBtn.setAttribute(
+                    "aria-label",
+                    open
+                        ? "Close navigation"
+                        : "Open navigation"
+                );
+
+                menuBtn.innerHTML =
+                    open ? "✕" : "☰";
+            }
+
+
+            menuBtn.addEventListener(
+                "click",
+                function () {
+
+                    const isOpen =
+                        navLinks.classList.contains(
+                            "active"
+                        );
+
+                    setMenu(!isOpen);
+
+                }
+            );
+
+
+            navLinks
+                .querySelectorAll("a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            setMenu(false);
+
+                        }
+                    );
+
+                });
+
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        window.innerWidth <= 900 &&
+                        navLinks.classList.contains("active") &&
+                        !navMenu.contains(event.target) &&
+                        !menuBtn.contains(event.target)
+                    ) {
+
+                        setMenu(false);
+
+                    }
+
+                }
+            );
+
+
+            /* =========================
+               PRODUCT FILTER
+            ========================== */
+
+            const filterButtons =
+                document.querySelectorAll(
+                    ".filter-btn"
+                );
+
+            const productCards =
+                document.querySelectorAll(
+                    ".product-card"
+                );
+
+            const searchInput =
+                document.getElementById(
+                    "searchInput"
+                );
+
+            const noResult =
+                document.getElementById(
+                    "noResult"
+                );
+
+
+            let activeCategory = "all";
+
+
+            function filterProducts() {
+
+                const searchValue =
+                    searchInput.value
+                        .toLowerCase()
+                        .trim();
+
+                let visibleProducts = 0;
+
+
+                productCards.forEach(
+                    function (card) {
+
+                        const category =
+                            card.getAttribute(
+                                "data-category"
+                            );
+
+                        const name =
+                            card.getAttribute(
+                                "data-name"
+                            ).toLowerCase();
+
+
+                        const categoryMatch =
+                            activeCategory === "all" ||
+                            category === activeCategory;
+
+
+                        const searchMatch =
+                            name.includes(
+                                searchValue
+                            );
+
+
+                        if (
+                            categoryMatch &&
+                            searchMatch
+                        ) {
+
+                            card.style.display =
+                                "block";
+
+                            card.style.animation =
+                                "none";
+
+                            void card.offsetWidth;
+
+                            card.style.animation =
+                                "cardShow 0.5s ease";
+
+                            visibleProducts++;
+
+                        } else {
+
+                            card.style.display =
+                                "none";
+
+                        }
+
+                    }
+                );
+
+
+                noResult.style.display =
+                    visibleProducts === 0
+                        ? "block"
+                        : "none";
+            }
+
+
+            filterButtons.forEach(
+                function (button) {
+
+                    button.addEventListener(
+                        "click",
+                        function () {
+
+                            filterButtons.forEach(
+                                function (btn) {
+
+                                    btn.classList.remove(
+                                        "active"
+                                    );
+
+                                }
+                            );
+
+
+                            button.classList.add(
+                                "active"
+                            );
+
+
+                            activeCategory =
+                                button.getAttribute(
+                                    "data-filter"
+                                );
+
+
+                            filterProducts();
+
+                        }
+                    );
+
+                }
+            );
+
+
+            searchInput.addEventListener(
+                "input",
+                filterProducts
+            );
+
+
+            /* =========================
+               PRODUCT MODAL
+            ========================== */
+
+            const modal =
+                document.getElementById(
+                    "productModal"
+                );
+
+            const modalTitle =
+                document.getElementById(
+                    "modalTitle"
+                );
+
+            const closeModalBtn =
+                document.getElementById(
+                    "closeModalBtn"
+                );
+
+            const productButtons =
+                document.querySelectorAll(
+                    ".product-btn"
+                );
+
+
+            function openModal(productName) {
+
+                modalTitle.textContent =
+                    "Get Started: " +
+                    productName;
+
+                modal.classList.add("active");
+
+                modal.setAttribute(
+                    "aria-hidden",
+                    "false"
+                );
+
+                document.body.style.overflow =
+                    "hidden";
+
+                document
+                    .getElementById("customerName")
+                    .focus();
+            }
+
+
+            function closeModal() {
+
+                modal.classList.remove(
+                    "active"
+                );
+
+                modal.setAttribute(
+                    "aria-hidden",
+                    "true"
+                );
+
+                document.body.style.overflow =
+                    "";
+
+            }
+
+
+            productButtons.forEach(
+                function (button) {
+
+                    button.addEventListener(
+                        "click",
+                        function () {
+
+                            openModal(
+                                button.dataset.product
+                            );
+
+                        }
+                    );
+
+                }
+            );
+
+
+            closeModalBtn.addEventListener(
+                "click",
+                closeModal
+            );
+
+
+            modal.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        event.target === modal
+                    ) {
+
+                        closeModal();
+
+                    }
+
+                }
+            );
+
+
+            /* =========================
+               PRODUCT FORM
+            ========================== */
+
+            const productForm =
+                document.getElementById(
+                    "productForm"
+                );
+
+
+            productForm.addEventListener(
+                "submit",
+                function (event) {
+
+                    event.preventDefault();
+
+
+                    const name =
+                        document.getElementById(
+                            "customerName"
+                        ).value.trim();
+
+
+                    alert(
+                        "Thank you " +
+                        name +
+                        "! Your enquiry has been submitted."
+                    );
+
+
+                    productForm.reset();
+
+                    closeModal();
+
+                }
+            );
+
+
+            /* =========================
+               AI CHAT
+            ========================== */
+
+            const chatToggle =
+                document.getElementById(
+                    "jdmChatToggle"
+                );
+
+            const chatBox =
+                document.getElementById(
+                    "jdmAIBox"
+                );
+
+            const chatClose =
+                document.getElementById(
+                    "jdmChatClose"
+                );
+
+            const chatInput =
+                document.getElementById(
+                    "jdmInput"
+                );
+
+            const sendButton =
+                document.getElementById(
+                    "jdmSendBtn"
+                );
+
+            const messages =
+                document.getElementById(
+                    "jdmMessages"
+                );
+
+            const typing =
+                document.getElementById(
+                    "jdmTyping"
+                );
+
+
+            function toggleChat(forceState) {
+
+                const shouldOpen =
+                    typeof forceState === "boolean"
+                        ? forceState
+                        : !chatBox.classList.contains(
+                            "open"
+                        );
+
+
+                chatBox.classList.toggle(
+                    "open",
+                    shouldOpen
+                );
+
+
+                chatToggle.setAttribute(
+                    "aria-expanded",
+                    String(shouldOpen)
+                );
+
+
+                chatToggle.setAttribute(
+                    "aria-label",
+                    shouldOpen
+                        ? "Close Jai Digital Marketing AI"
+                        : "Open Jai Digital Marketing AI"
+                );
+
+
+                if (shouldOpen) {
+
+                    setTimeout(
+                        function () {
+                            chatInput.focus();
+                        },
+                        100
+                    );
+
+                }
+
+            }
+
+
+            chatToggle.addEventListener(
+                "click",
+                function () {
+                    toggleChat();
+                }
+            );
+
+
+            chatClose.addEventListener(
+                "click",
+                function () {
+                    toggleChat(false);
+                }
+            );
+
+
+            function scrollMessages() {
+
+                messages.scrollTop =
+                    messages.scrollHeight;
+
+            }
+
+
+            function addUserMessage(text) {
+
+                const row =
+                    document.createElement(
+                        "div"
+                    );
+
+                row.className =
+                    "jdm-message-row user";
+
+
+                const message =
+                    document.createElement(
+                        "div"
+                    );
+
+                message.className =
+                    "jdm-message user";
+
+                message.textContent =
+                    text;
+
+
+                row.appendChild(
+                    message
+                );
+
+                messages.appendChild(
+                    row
+                );
+
+                scrollMessages();
+
+            }
+
+
+            function addBotMessage(text) {
+
+                const row =
+                    document.createElement(
+                        "div"
+                    );
+
+                row.className =
+                    "jdm-message-row";
+
+
+                const logo =
+                    document.createElement(
+                        "img"
+                    );
+
+                logo.src =
+                    "/Image/favicon.png";
+
+                logo.alt =
+                    "Jai Digital Marketing AI";
+
+                logo.className =
+                    "jdm-message-avatar";
+
+
+                const message =
+                    document.createElement(
+                        "div"
+                    );
+
+                message.className =
+                    "jdm-message";
+
+                message.textContent =
+                    text;
+
+
+                row.appendChild(
+                    logo
+                );
+
+                row.appendChild(
+                    message
+                );
+
+                messages.appendChild(
+                    row
+                );
+
+                scrollMessages();
+
+            }
+
+
+            function getAIReply(text) {
+
+                const msg =
+                    text.toLowerCase();
+
+
+                if (
+                    msg.includes("seo") ||
+                    msg.includes("search engine")
+                ) {
+
+                    return "Jai Digital Marketing provides SEO services including Keyword Research, On-Page SEO, Technical SEO, Off-Page SEO and Local SEO.";
+
+                }
+
+
+                if (
+                    msg.includes("google ads") ||
+                    msg.includes("ppc")
+                ) {
+
+                    return "We provide Google Ads services including Search Ads, Display Ads, Performance Max, Remarketing and Conversion Tracking.";
+
+                }
+
+
+                if (
+                    msg.includes("facebook") ||
+                    msg.includes("instagram") ||
+                    msg.includes("meta ads")
+                ) {
+
+                    return "Our Meta Ads services include Lead Generation, Brand Awareness, Retargeting, Audience Targeting and Conversion Campaigns.";
+
+                }
+
+
+                if (
+                    msg.includes("website") ||
+                    msg.includes("web design") ||
+                    msg.includes("web development")
+                ) {
+
+                    return "Yes! Jai Digital Marketing creates modern, responsive and professional business websites and landing pages.";
+
+                }
+
+
+                if (
+                    msg.includes("digital marketing") ||
+                    msg.includes("marketing service")
+                ) {
+
+                    return "Our Digital Marketing services include SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing and Website Development.";
+
+                }
+
+
+                if (
+                    msg.includes("social media") ||
+                    msg.includes("smm")
+                ) {
+
+                    return "We provide Social Media Marketing services including content planning, creative posts, audience engagement and paid campaigns.";
+
+                }
+
+
+                if (
+                    msg.includes("price") ||
+                    msg.includes("pricing") ||
+                    msg.includes("cost")
+                ) {
+
+                    return "Pricing depends on your business requirements and selected services. Please share your requirements for a suitable plan.";
+
+                }
+
+
+                if (
+                    msg.includes("contact") ||
+                    msg.includes("phone") ||
+                    msg.includes("number")
+                ) {
+
+                    return "You can contact Jai Digital Marketing through the Contact page. Our team will be happy to discuss your requirements.";
+
+                }
+
+
+                if (
+                    msg.includes("hello") ||
+                    msg.includes("hi") ||
+                    msg.includes("hey")
+                ) {
+
+                    return "Hello! 👋 Welcome to Jai Digital Marketing. How can I help you today?";
+
+                }
+
+
+                return "Thanks for contacting Jai Digital Marketing! Please tell me whether you need SEO, Google Ads, Meta Ads, Social Media Marketing, Website Design or other digital marketing services.";
+
+            }
+
+
+            function sendMessage() {
+
+                const text =
+                    chatInput.value.trim();
+
+
+                if (!text) {
+                    return;
+                }
+
+
+                addUserMessage(text);
+
+                chatInput.value = "";
+
+                typing.style.display =
+                    "block";
+
+                scrollMessages();
+
+
+                setTimeout(
+                    function () {
+
+                        typing.style.display =
+                            "none";
+
+                        addBotMessage(
+                            getAIReply(text)
+                        );
+
+                    },
+                    900
+                );
+
+            }
+
+
+            sendButton.addEventListener(
+                "click",
+                sendMessage
+            );
+
+
+            chatInput.addEventListener(
+                "keydown",
+                function (event) {
+
+                    if (
+                        event.key === "Enter"
+                    ) {
+
+                        event.preventDefault();
+
+                        sendMessage();
+
+                    }
+
+                }
+            );
+
+
+            /* Quick Actions */
+
+            document
+                .querySelectorAll(".jdm-quick-btn")
+                .forEach(
+                    function (button) {
+
+                        button.addEventListener(
+                            "click",
+                            function () {
+
+                                chatInput.value =
+                                    button.dataset.quick;
+
+                                sendMessage();
+
+                            }
+                        );
+
+                    }
+                );
+
+
+            /* =========================
+               ESC KEY
+            ========================== */
+
+            document.addEventListener(
+                "keydown",
+                function (event) {
+
+                    if (
+                        event.key === "Escape"
+                    ) {
+
+                        closeModal();
+
+                        toggleChat(false);
+
+                        if (
+                            window.innerWidth <= 900
+                        ) {
+
+                            setMenu(false);
+
+                        }
+
+                    }
+
+                }
+            );
+
+        });
+
+    </script>
+
+<!--social media start-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@keyframes socialFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-8px);
+    }
+}
+
+@keyframes socialPop {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+</style>
+
+<div style="position:fixed;right:15px;top:50%;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;">
+
+    <a href="https://www.instagram.com/jai_haldunia_2005?stkn=MXZpZTN6MXpjczRqNw==" target="_blank"
+       style="width:45px;height:45px;background:#E4405F;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite;transition:0.3s;">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/share/1BKCNLv2ew/?mibextid=wwXIfr" target="_blank"
+       style="width:45px;height:45px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.2s;transition:0.3s;">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://snapchat.com/t/QgDLeI08" target="_blank"
+       style="width:45px;height:45px;background:#FFFC00;color:#000;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.4s;transition:0.3s;">
+        <i class="fab fa-snapchat-ghost"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@Jaihalduniavlogs" target="_blank"
+       style="width:45px;height:45px;background:#FF0000;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.6s;transition:0.3s;">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+</div>
+
+<script>
+document.querySelectorAll('div[style*="position:fixed"] a').forEach(icon => {
+    icon.addEventListener('mouseenter', () => {
+        icon.style.transform = 'scale(1.2)';
+    });
+
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = 'scale(1)';
+    });
+});
+</script>
+<!--social media end-->
+
+</body>
+</html>

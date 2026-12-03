@@ -1,0 +1,2766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--meta tag start-->
+<title>Search Engine Optimization in Digital Marketing | Expert SEO</title>
+<meta name="description" content="Search Engine Optimization in Digital Marketing with a digital marketing and advertising agency focused on conversion rate optimization and business growth.">
+<meta name="keywords" content="search engine optimization in digital marketing , digital marketing and advertising agency , conversion rate optimization">
+<meta name="robots" content="index, follow">
+<meta http-equiv="content-language" content="en">
+<meta name="author" content="Jai Haldunia">
+<meta name="publisher" content="Jai Haldunia">
+<meta property="og:title" content="Search Engine Optimization in Digital Marketing | Expert SEO">
+<meta property="og:description" content="Search Engine Optimization in Digital Marketing with a digital marketing and advertising agency focused on conversion rate optimization and business growth.">
+<meta property="og:type" content="website">
+<meta name="twitter:title" content="Search Engine Optimization in Digital Marketing | Expert SEO">
+<meta name="twitter:description" content="Search Engine Optimization in Digital Marketing with a digital marketing and advertising agency focused on conversion rate optimization and business growth.">
+<meta name="twitter:card" content="summary_large_image">
+
+<!--meta tag end-->
+   
+   <link rel="icon" type="image/png" href="/Image/favicon.png">
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+<!--google analytics start-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7ZHVX3TNV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-K7ZHVX3TNV');
+</script>
+
+<!--google analytics end-->
+
+
+    <style>
+
+        /* =========================================
+           GLOBAL
+        ========================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: #060b1a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+
+        /* =========================================
+           NAVBAR
+        ========================================= */
+
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            transition: .4s;
+        }
+
+        header.scrolled {
+            background: rgba(5, 10, 25, .95);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 5px 30px rgba(0, 0, 0, .3);
+        }
+
+        .navbar {
+            height: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: "Poppins";
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .logo span {
+            color: #00d4ff;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #d7deeb;
+            font-size: 15px;
+            font-weight: 600;
+            position: relative;
+            transition: .3s;
+        }
+
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        .nav-links a::after {
+            content: "";
+            width: 0;
+            height: 2px;
+            position: absolute;
+            bottom: -7px;
+            left: 0;
+            background: #00d4ff;
+            transition: .3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-btn {
+            padding: 11px 22px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #00d4ff, #5865ff);
+        }
+
+        .nav-btn::after {
+            display: none !important;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+
+        /* =========================================
+           HERO
+        ========================================= */
+
+        .blog-hero {
+            min-height: 72vh;
+            padding-top: 160px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(
+                    circle at 15% 20%,
+                    rgba(0, 212, 255, .12),
+                    transparent 30%
+                ),
+                radial-gradient(
+                    circle at 85% 30%,
+                    rgba(100, 80, 255, .12),
+                    transparent 30%
+                );
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 900px;
+            margin: auto;
+            animation: heroFade 1s ease;
+        }
+
+        @keyframes heroFade {
+
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 9px 18px;
+            border-radius: 30px;
+            border: 1px solid rgba(0, 212, 255, .4);
+            background: rgba(0, 212, 255, .05);
+            color: #00d4ff;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 {
+            font-family: "Poppins";
+            font-size: clamp(45px, 6vw, 70px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(
+                90deg,
+                #00d4ff,
+                #5865ff,
+                #ff4ecd
+            );
+
+            background-size: 200%;
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            animation: gradientMove 4s infinite alternate;
+        }
+
+        @keyframes gradientMove {
+
+            from {
+                background-position: 0%;
+            }
+
+            to {
+                background-position: 100%;
+            }
+
+        }
+
+        .hero-content p {
+            color: #aab3c5;
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 760px;
+            margin: auto;
+        }
+
+
+        /* =========================================
+           FEATURED BLOG
+        ========================================= */
+
+        .featured {
+            background: #080f22;
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .featured-image {
+            height: 400px;
+            border-radius: 24px;
+            overflow: hidden;
+            position: relative;
+            background:
+                linear-gradient(
+                    135deg,
+                    #00d4ff,
+                    #5865ff,
+                    #101b3d
+                );
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .featured-image::before {
+            content: "DIGITAL";
+            position: absolute;
+            font-family: "Poppins";
+            font-size: 80px;
+            font-weight: 800;
+            color: rgba(255,255,255,.08);
+            transform: rotate(-10deg);
+        }
+
+        .featured-icon {
+            font-size: 110px;
+            z-index: 2;
+            animation: float 4s infinite ease-in-out;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+        }
+
+        .featured-content span {
+            color: #00d4ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .featured-content h2 {
+            font-family: "Poppins";
+            font-size: 38px;
+            line-height: 1.25;
+            margin: 12px 0 18px;
+        }
+
+        .featured-content p {
+            color: #929db1;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .meta {
+            color: #6f7c92;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 13px 24px;
+            background: linear-gradient(
+                135deg,
+                #00d4ff,
+                #5865ff
+            );
+            border-radius: 8px;
+            font-weight: 700;
+            transition: .3s;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,212,255,.2);
+        }
+
+
+        /* =========================================
+           BLOG SECTION
+        ========================================= */
+
+        .blog-section {
+            background: #060b1a;
+        }
+
+        .section-title {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        .section-title span {
+            color: #00d4ff;
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-family: "Poppins";
+            font-size: 42px;
+            margin: 12px 0;
+        }
+
+        .section-title p {
+            color: #929db1;
+            line-height: 1.8;
+        }
+
+
+        /* =========================================
+           SEARCH
+        ========================================= */
+
+        .search-box {
+            max-width: 650px;
+            margin: 0 auto 35px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 17px 22px;
+            border-radius: 50px;
+            border: 1px solid #263652;
+            outline: none;
+            background: #0b1428;
+            color: white;
+            font-size: 15px;
+            transition: .3s;
+        }
+
+        .search-box input:focus {
+            border-color: #00d4ff;
+            box-shadow: 0 0 25px rgba(0,212,255,.1);
+        }
+
+
+        /* =========================================
+           CATEGORY FILTER
+        ========================================= */
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 45px;
+        }
+
+        .category-btn {
+            border: 1px solid #253450;
+            background: #0b1428;
+            color: #9da8bb;
+            padding: 10px 18px;
+            border-radius: 30px;
+            transition: .3s;
+            font-weight: 600;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: #00d4ff;
+            color: #06101f;
+            border-color: #00d4ff;
+        }
+
+
+        /* =========================================
+           BLOG GRID
+        ========================================= */
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .blog-card {
+            background: #0a1327;
+            border: 1px solid #1c2a46;
+            border-radius: 18px;
+            overflow: hidden;
+            transition: .4s;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-12px);
+            border-color: #00d4ff;
+            box-shadow: 0 20px 50px rgba(0,212,255,.08);
+        }
+
+        .blog-card.hide {
+            display: none;
+        }
+
+        .blog-image {
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background:
+                linear-gradient(
+                    135deg,
+                    #142448,
+                    #152c50
+                );
+        }
+
+        .blog-image::after {
+            content: "";
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: #00d4ff;
+            filter: blur(70px);
+            opacity: .15;
+            transition: .4s;
+        }
+
+        .blog-card:hover .blog-image::after {
+            transform: scale(1.6);
+            opacity: .25;
+        }
+
+        .blog-emoji {
+            font-size: 70px;
+            position: relative;
+            z-index: 2;
+            transition: .4s;
+        }
+
+        .blog-card:hover .blog-emoji {
+            transform: scale(1.15) rotate(5deg);
+        }
+
+        .blog-content {
+            padding: 25px;
+        }
+
+        .blog-category {
+            color: #00d4ff;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 800;
+        }
+
+        .blog-content h3 {
+            font-family: "Poppins";
+            font-size: 20px;
+            line-height: 1.4;
+            margin: 10px 0 12px;
+        }
+
+        .blog-content p {
+            color: #8995aa;
+            line-height: 1.7;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .blog-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #192641;
+            padding-top: 17px;
+            color: #64728a;
+            font-size: 12px;
+        }
+
+        .blog-link {
+            color: #00d4ff;
+            font-weight: 700;
+            font-size: 13px;
+            transition: .3s;
+        }
+
+        .blog-link:hover {
+            letter-spacing: 1px;
+        }
+
+
+        /* =========================================
+           NEWSLETTER
+        ========================================= */
+
+        .newsletter {
+            background: #080f22;
+        }
+
+        .newsletter-box {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            padding: 65px 30px;
+            border-radius: 25px;
+            border: 1px solid #263653;
+            background:
+                radial-gradient(
+                    circle at 50% 0,
+                    rgba(0,212,255,.13),
+                    transparent 45%
+                ),
+                #0c152b;
+        }
+
+        .newsletter-box h2 {
+            font-family: "Poppins";
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .newsletter-box p {
+            color: #929db1;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 600px;
+            margin: auto;
+            gap: 10px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px 18px;
+            border-radius: 8px;
+            border: 1px solid #293955;
+            outline: none;
+            background: #071020;
+            color: white;
+        }
+
+        .newsletter-form button {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(
+                135deg,
+                #00d4ff,
+                #5865ff
+            );
+            color: white;
+            font-weight: 700;
+            transition: .3s;
+        }
+
+        .newsletter-form button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,212,255,.2);
+        }
+
+
+        /* =========================================
+           CTA
+        ========================================= */
+
+        .cta {
+            padding: 90px 0;
+        }
+
+        .cta-box {
+            text-align: center;
+            padding: 70px 30px;
+            border-radius: 25px;
+            background: linear-gradient(
+                135deg,
+                #102044,
+                #152c57
+            );
+            border: 1px solid #293e64;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .cta-box::before {
+            content: "";
+            width: 250px;
+            height: 250px;
+            background: #00d4ff;
+            filter: blur(100px);
+            opacity: .13;
+            position: absolute;
+            top: -100px;
+            left: -50px;
+        }
+
+        .cta-box h2 {
+            font-family: "Poppins";
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .cta-box p {
+            color: #9ba6b9;
+            margin-bottom: 28px;
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================= */
+
+        footer {
+            background: #040815;
+            border-top: 1px solid #16223a;
+            padding: 55px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-family: "Poppins";
+            font-size: 25px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .footer-logo span {
+            color: #00d4ff;
+        }
+
+        .footer-about {
+            color: #8995aa;
+            line-height: 1.8;
+            max-width: 350px;
+        }
+
+        footer h4 {
+            margin-bottom: 18px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin: 10px 0;
+            color: #8995aa;
+        }
+
+        footer li a {
+            transition: .3s;
+        }
+
+        footer li a:hover {
+            color: #00d4ff;
+            padding-left: 5px;
+        }
+
+        .copyright {
+            border-top: 1px solid #16223a;
+            padding-top: 22px;
+            text-align: center;
+            color: #5f6c83;
+            font-size: 13px;
+        }
+
+
+        /* =========================================
+           SCROLL REVEAL
+        ========================================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: .8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================= */
+
+        @media(max-width: 900px) {
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: #07101f;
+                flex-direction: column;
+                padding: 30px;
+                transform: translateY(-150%);
+                transition: .4s;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+            }
+
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media(max-width: 600px) {
+
+            section {
+                padding: 70px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 43px;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .featured-content h2 {
+                font-size: 30px;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .featured-image {
+                height: 300px;
+            }
+
+            .featured-icon {
+                font-size: 80px;
+            }
+
+            .cta-box h2 {
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================= -->
+
+    <header id="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <img 
+            src="/Image/jai-haldunia-logo.jpeg" 
+            alt="Jai Digital Marketing"
+            style="width:300px; height:100px; object-fit: contain; display: block;"
+        >
+            </a>
+
+            <div class="menu-btn" id="menuBtn">
+                ☰
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+           
+            <li>
+                    <a href="career.html">Career</a>
+                </li>
+
+                <li>
+                    <a href="blog.html">Blog</a>
+                </li>
+
+               <li><a href="contact.html">Contact</a></li>
+
+             
+        <li>
+    <a href="javascript:void(0);"
+       onclick="document.getElementById('contactPopup').style.display='flex';"
+       class="nav-btn">
+        Let's Talk
+    </a>
+</li>
+
+        </ul>
+
+    </div>
+
+</header>
+
+<!-- LET'S TALK BUTTON start -->
+
+<!-- CONTACT POPUP -->
+<div id="contactPopup"
+     style="
+        display:none;
+        position:fixed;
+        inset:0;
+        width:100%;
+        height:100%;
+        background:rgba(0,0,0,0.65);
+        z-index:99999;
+        align-items:center;
+        justify-content:center;
+        padding:15px;
+        box-sizing:border-box;
+     ">
+
+    <!-- POPUP BOX -->
+    <div style="
+        position:relative;
+        width:100%;
+        max-width:480px;
+        max-height:90vh;
+        overflow-y:auto;
+        background:#fff;
+        border-radius:18px;
+        padding:30px;
+        box-sizing:border-box;
+        box-shadow:0 20px 60px rgba(0,0,0,0.3);
+        animation:popupShow .4s ease;
+    ">
+
+        <!-- CLOSE BUTTON -->
+        <button
+            onclick="document.getElementById('contactPopup').style.display='none';"
+            style="
+                position:absolute;
+                top:10px;
+                right:15px;
+                width:35px;
+                height:35px;
+                border:0;
+                background:#f1f1f1;
+                color:#333;
+                border-radius:50%;
+                font-size:24px;
+                line-height:30px;
+                cursor:pointer;
+            ">
+            &times;
+        </button>
+
+
+        <!-- CONTENT -->
+        <div style="padding-right:20px;">
+
+            <h2 style="
+                margin:0 0 8px;
+                font-size:clamp(24px,5vw,32px);
+                color:#111;
+            ">
+                Let's Talk
+            </h2>
+
+            <p style="
+                margin:0 0 22px;
+                color:#666;
+                font-size:14px;
+                line-height:1.6;
+            ">
+                Have a project in mind? Let's discuss your requirements.
+            </p>
+
+
+            <!-- NAME -->
+            <input
+                type="text"
+                placeholder="Your Name"
+                style="
+                    width:100%;
+                    height:48px;
+                    padding:12px 14px;
+                    margin-bottom:12px;
+                    border:1px solid #ddd;
+                    border-radius:8px;
+                    outline:none;
+                    box-sizing:border-box;
+                    font-size:14px;
+                ">
+
+
+            <!-- EMAIL -->
+            <input
+                type="email"
+                placeholder="Email Address"
+                style="
+                    width:100%;
+                    height:48px;
+                    padding:12px 14px;
+                    margin-bottom:12px;
+                    border:1px solid #ddd;
+                    border-radius:8px;
+                    outline:none;
+                    box-sizing:border-box;
+                    font-size:14px;
+                ">
+
+
+            <!-- PHONE -->
+            <input
+                type="tel"
+                placeholder="Phone Number"
+                style="
+                    width:100%;
+                    height:48px;
+                    padding:12px 14px;
+                    margin-bottom:12px;
+                    border:1px solid #ddd;
+                    border-radius:8px;
+                    outline:none;
+                    box-sizing:border-box;
+                    font-size:14px;
+                ">
+
+
+            <!-- MESSAGE -->
+            <textarea
+                rows="4"
+                placeholder="Tell us about your project..."
+                style="
+                    width:100%;
+                    padding:12px 14px;
+                    margin-bottom:15px;
+                    border:1px solid #ddd;
+                    border-radius:8px;
+                    outline:none;
+                    resize:none;
+                    box-sizing:border-box;
+                    font-size:14px;
+                "></textarea>
+
+
+            <!-- SUBMIT -->
+            <button
+                style="
+                    width:100%;
+                    height:50px;
+                    background:#2563eb;
+                    color:#fff;
+                    border:0;
+                    border-radius:8px;
+                    font-size:15px;
+                    font-weight:600;
+                    cursor:pointer;
+                ">
+                Send Message
+            </button>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- POPUP ANIMATION -->
+<style>
+@keyframes popupShow {
+    from {
+        opacity:0;
+        transform:translateY(30px) scale(.95);
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+</style>
+
+
+<!-- CLOSE ON OUTSIDE CLICK -->
+<script>
+document.getElementById("contactPopup").addEventListener("click", function(e) {
+
+    if (e.target === this) {
+        this.style.display = "none";
+    }
+
+});
+</script>
+
+<!--LET'S TALK BUTTON end-->
+
+
+    <!-- =========================================
+         HERO
+    ========================================= -->
+
+    <section class="blog-hero">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+              
+
+                <h1>
+
+                    Ideas That Drive
+
+                    <span class="gradient-text">
+                        Digital Growth
+                    </span>
+
+                </h1>
+
+                <p>
+
+                    Explore practical insights, digital marketing
+                    strategies, SEO tips, social media trends,
+                    advertising techniques and website growth ideas
+                    for modern businesses.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FEATURED BLOG
+    ========================================= -->
+
+    <section class="featured">
+
+        <div class="container featured-grid">
+
+            <div class="featured-image reveal">
+ <img src="Image/blog.png" 
+      style="width:200%;height:130%;object-fit:cover;border-radius:50%;display:block;">
+                <div class="featured-icon">
+                    
+                </div>
+
+            </div>
+
+
+            <div class="featured-content reveal">
+
+                <span>
+                    Featured Article
+                </span>
+
+                <h2>
+                    How Digital Marketing Can Help Your Business Grow Online
+                </h2>
+
+                <p>
+
+                    Digital marketing provides businesses with multiple
+                    ways to connect with customers, increase online
+                    visibility and build a professional digital presence.
+
+                </p>
+
+                <div class="meta">
+                    Digital Marketing • 8 min read • 2026
+                </div>
+
+                <a href="#blog" class="read-btn">
+                    Read Article →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+<section style="padding:70px 20px;background:#f8fafc;font-family:Arial,Helvetica,sans-serif;">
+
+    <div style="max-width:1200px;margin:auto;">
+
+        <!-- SECTION INTRO -->
+        <div style="text-align:center;max-width:850px;margin:0 auto 45px;">
+            <span style="display:inline-block;background:#eaf2ff;color:#2563eb;padding:7px 15px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.7px;">
+                DIGITAL MARKETING SOLUTIONS
+            </span>
+
+            <h2 style="margin:14px 0 12px;color:#0f172a;font-size:34px;line-height:1.25;font-weight:800;">
+                SEO, Digital Marketing & Conversion Solutions
+            </h2>
+
+            <p style="margin:0;color:#64748b;font-size:15px;line-height:1.8;">
+                Discover professional strategies for organic visibility, targeted digital
+                advertising and website conversion improvement.
+            </p>
+        </div>
+
+
+        <!-- 3 COLUMN -->
+        <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;">
+
+
+            <!-- SEO CARD -->
+            <div class="col-4" style="width:calc(33.333% - 16px);flex:0 0 calc(33.333% - 16px);box-sizing:border-box;">
+
+                <article style="height:100%;background:#ffffff;border:1px solid #dbe3ef;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+                    <div style="height:5px;background:#2563eb;"></div>
+
+                    <div style="padding:30px;">
+
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;">
+                            <div style="width:50px;height:50px;background:#eff6ff;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;">
+                                🔍
+                            </div>
+
+                            <span style="font-size:11px;color:#2563eb;font-weight:700;letter-spacing:.8px;">
+                                SEO SERVICES
+                            </span>
+                        </div>
+
+                        <h3 style="font-size:23px;line-height:1.4;color:#111827;margin:0 0 18px;font-weight:800;">
+                            Search Engine Optimization In Digital Marketing
+                        </h3>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0 0 15px;">
+                           
+                            <strong style="color:orange;"><a href="/service/search-engine-optimization.html">Search Engine Optimization In Digital Marketing</a></strong> 
+                            
+                            helps businesses improve online visibility and attract relevant visitors
+                            through organic search results. SEO focuses on website content, keywords,
+                            technical elements, website structure and user experience.
+                        </p>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0 0 15px;">
+                            An effective SEO process includes keyword research, on-page optimization,
+                            technical SEO, internal linking, image optimization, mobile responsiveness,
+                            crawlability, indexing and website performance improvements.
+                        </p>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0;">
+                        
+  <strong style="color:orange;"><a href="/service/search-engine-optimization.html">Search Engine Optimization In Digital Marketing</a></strong> 
+                            can support organic traffic, brand visibility and relevant leads through
+                            useful content, technical quality and continuous performance monitoring.
+                        </p>
+
+                        <div style="margin-top:22px;padding-top:17px;border-top:1px solid #e5e7eb;">
+                            <span style="font-size:12px;color:#475569;">✓ Keyword Research</span>
+                            <span style="font-size:12px;color:#475569;margin-left:12px;">✓ Technical SEO</span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+
+            <!-- DIGITAL MARKETING CARD -->
+            <div class="col-4" style="width:calc(33.333% - 16px);flex:0 0 calc(33.333% - 16px);box-sizing:border-box;">
+
+                <article style="height:100%;background:#ffffff;border:1px solid #dbe3ef;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+                    <div style="height:5px;background:#7c3aed;"></div>
+
+                    <div style="padding:30px;">
+
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;">
+                            <div style="width:50px;height:50px;background:#f5f3ff;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;">
+                                📣
+                            </div>
+
+                            <span style="font-size:11px;color:#7c3aed;font-weight:700;letter-spacing:.8px;">
+                                DIGITAL ADVERTISING
+                            </span>
+                        </div>
+
+                        <h3 style="font-size:23px;line-height:1.4;color:#111827;margin:0 0 18px;font-weight:800;">
+                            Digital Marketing And Advertising Agency
+                        </h3>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0 0 15px;">
+                         
+                                <strong style="color:brown;"><a href="blog/digital-marketing-and-advertising-agency.html">Digital Marketing And Advertising Agency</a></strong>
+                        
+                            helps businesses build online visibility, reach targeted audiences,
+                            promote products and services and generate measurable opportunities.
+                        </p>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0 0 15px;">
+                            Digital strategies can include search engine optimization, social media
+                            marketing, performance marketing, Google advertising, social media
+                            advertising, content marketing, website development and email marketing.
+                        </p>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0;">
+                            A professional  <strong style="color:brown;"><a href="blog/digital-marketing-and-advertising-agency.html">Digital Marketing And Advertising Agency</a></strong>
+                            combines strategy, creative content, audience research and performance
+                            analysis to create a structured digital marketing approach.
+                        </p>
+
+                        <div style="margin-top:22px;padding-top:17px;border-top:1px solid #e5e7eb;">
+                            <span style="font-size:12px;color:#475569;">✓ Paid Advertising</span>
+                            <span style="font-size:12px;color:#475569;margin-left:12px;">✓ Social Media</span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+
+            <!-- CRO CARD -->
+            <div class="col-4" style="width:calc(33.333% - 16px);flex:0 0 calc(33.333% - 16px);box-sizing:border-box;">
+
+                <article style="height:100%;background:#ffffff;border:1px solid #dbe3ef;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+                    <div style="height:5px;background:#16a34a;"></div>
+
+                    <div style="padding:30px;">
+
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;">
+                            <div style="width:50px;height:50px;background:#f0fdf4;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;">
+                                📈
+                            </div>
+
+                            <span style="font-size:11px;color:#15803d;font-weight:700;letter-spacing:.8px;">
+                                CONVERSION SERVICES
+                            </span>
+                        </div>
+
+                        <h3 style="font-size:23px;line-height:1.4;color:#111827;margin:0 0 18px;font-weight:800;">
+                            Conversion Rate Optimization
+                        </h3>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0 0 15px;">
+                            
+                            <strong style="color:blue;"><a href="blog/conversion-rate-optimization.html">Conversion Rate Optimization</a></strong>helps businesses improve the percentage of website visitors who complete
+                            desired actions such as submitting forms, making purchases, booking services
+                            or contacting a business.
+                        </p>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0 0 15px;">
+                            CRO focuses on landing pages, navigation, calls to action, forms, content,
+                            layouts, user behavior and website performance. Clear navigation, fast
+                            loading pages and mobile-friendly design can improve the customer journey.
+                        </p>
+
+                        <p style="font-size:14px;line-height:1.85;color:#64748b;margin:0;">
+                                <strong style="color:blue;"><a href="blog/conversion-rate-optimization.html">Conversion Rate Optimization</a></strong> combines analytics, UX, content, design and testing to create a smoother
+                                website experience and support more effective lead and customer conversion.
+                        </p>
+
+                        <div style="margin-top:22px;padding-top:17px;border-top:1px solid #e5e7eb;">
+                            <span style="font-size:12px;color:#475569;">✓ UX Improvement</span>
+                            <span style="font-size:12px;color:#475569;margin-left:12px;">✓ A/B Testing</span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- =========================================
+         BLOG SECTION
+    ========================================= -->
+
+    <section class="blog-section" id="blog">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <span>
+                    Latest Articles
+                </span>
+
+                <h2>
+                    Explore Our Digital Marketing Blog
+                </h2>
+
+                <p>
+
+                    Learn practical strategies and useful ideas to
+                    improve your online presence and digital marketing
+                    performance.
+
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="search-box reveal">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search blog articles..."
+                >
+
+            </div>
+
+
+            <!-- CATEGORIES -->
+
+            <div class="categories reveal">
+
+                <button
+                    class="category-btn active"
+                    data-category="all">
+                    All
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="seo">
+                    SEO
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="social">
+                    Social Media
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="ads">
+                    Google Ads
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="website">
+                    Website
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="content">
+                    Content
+                </button>
+
+            </div>
+
+
+            <!-- BLOG GRID -->
+
+            <div class="blog-grid" id="blogGrid">
+
+
+                <!-- BLOG 1 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="seo"
+                    data-title="SEO Basics Every Business Should Know">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            🔍
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            SEO
+                        </span>
+
+                        <h3>
+                            SEO Basics Every Business Should Know
+                        </h3>
+
+                        <p>
+                            Learn how search engine optimization can
+                            improve website visibility and help attract
+                            relevant organic traffic.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                7 min read
+                            </span>
+
+                            <a href="blog/seo-basics-every-business-should-know.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 2 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="social"
+                    data-title="Social Media Marketing Strategy">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            📱
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Social Media
+                        </span>
+
+                        <h3>
+                            How to Build a Strong Social Media Strategy
+                        </h3>
+
+                        <p>
+                            Discover important elements of an effective
+                            social media strategy for building audience
+                            engagement and brand visibility.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                6 min read
+                            </span>
+
+                            <a href="blog/How-to-Build-a-Strong-Social-Media-Strategy.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 3 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="ads"
+                    data-title="Google Ads Campaign Tips">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            📈
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Google Ads
+                        </span>
+
+                        <h3>
+                            Important Google Ads Tips for Beginners
+                        </h3>
+
+                        <p>
+                            Understand the basics of search advertising,
+                            keyword targeting and campaign structure.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                8 min read
+                            </span>
+
+                            <a href="service/google-ads.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 4 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="website"
+                    data-title="Professional Website Design">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            💻
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Website
+                        </span>
+
+                        <h3>
+                            Why Your Business Needs a Professional Website
+                        </h3>
+
+                        <p>
+                            Learn how a modern business website can
+                            strengthen credibility and provide customers
+                            with important information.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                5 min read
+                            </span>
+
+                            <a href="service/website-design.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 5 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="content"
+                    data-title="Content Marketing Strategy">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            ✍️
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Content
+                        </span>
+
+                        <h3>
+                            Content Marketing: A Practical Guide
+                        </h3>
+
+                        <p>
+                            Understand how useful content can support
+                            SEO, customer education and long-term brand
+                            visibility.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                7 min read
+                            </span>
+
+                            <a href="service/content-writing.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 6 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="seo"
+                    data-title="Local SEO for Businesses">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            📍
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            SEO
+                        </span>
+
+                        <h3>
+                            Local SEO Tips for Growing Businesses
+                        </h3>
+
+                        <p>
+                            Explore practical local SEO concepts that
+                            can help businesses improve their visibility
+                            for location-based searches.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                6 min read
+                            </span>
+
+                            <a href="service/local-seo.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 7 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="social"
+                    data-title="Instagram Marketing Guide">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            📸
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Social Media
+                        </span>
+
+                        <h3>
+                            Instagram Marketing Guide for Businesses
+                        </h3>
+
+                        <p>
+                            Learn how businesses can use consistent
+                            content, visual branding and audience
+                            interaction on Instagram.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                5 min read
+                            </span>
+
+                            <a href="service/social-media-marketing.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 8 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="website"
+                    data-title="Website Speed Optimization">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            ⚡
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Website
+                        </span>
+
+                        <h3>
+                            Why Website Speed Matters
+                        </h3>
+
+                        <p>
+                            Discover why website performance matters
+                            for visitors, user experience and online
+                            business websites.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                5 min read
+                            </span>
+
+                            <a href="blog/why-website-speed-matters.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOG 9 -->
+
+                <article
+                    class="blog-card reveal"
+                    data-category="ads"
+                    data-title="Facebook Ads Strategy">
+
+                    <div class="blog-image">
+
+                        <div class="blog-emoji">
+                            🎯
+                        </div>
+
+                    </div>
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+                            Advertising
+                        </span>
+
+                        <h3>
+                            Facebook Ads Strategy for Businesses
+                        </h3>
+
+                        <p>
+                            Understand the basic components of creating
+                            structured social advertising campaigns.
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                7 min read
+                            </span>
+
+                            <a href="service/facebook-%26-meta-ads.html" class="blog-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         NEWSLETTER
+    ========================================= -->
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <div class="newsletter-box reveal">
+
+                <h2>
+                    Stay Updated With Digital Trends
+                </h2>
+
+                <p>
+                    Get useful digital marketing insights, SEO tips
+                    and online business updates.
+                </p>
+
+                <form
+                    class="newsletter-form"
+                    id="newsletterForm">
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email address"
+                        required>
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CTA
+    ========================================= -->
+
+    <section class="cta">
+
+        <div class="container">
+
+            <div class="cta-box reveal">
+
+                <h2>
+                    Ready to Grow Your Business Online?
+                </h2>
+
+                <p>
+                    Let's create a professional digital marketing
+                    strategy for your business.
+                </p>
+
+                <a
+                    href="contact.html"
+                    class="read-btn">
+
+                    Start Your Project →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================= -->
+
+<!-- JAI DIGITAL MARKETING AI CHAT Start SECTION -->
+<div style="position:relative;z-index:99999;">
+
+  <!-- Floating AI Button -->
+  <button onclick="jdmToggleChat()" 
+    style="position:fixed;right:25px;bottom:25px;width:62px;height:62px;border:3px solid #fff;border-radius:50%;background:#fff;padding:0;cursor:pointer;z-index:99999;box-shadow:0 8px 25px rgba(0,0,0,.30);overflow:hidden;animation:jdmPulse 2s infinite;">
+    <img src="/Image/ai-chat-box.jpeg" 
+      alt="Jai Digital Marketing AI"
+      style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;">
+  </button>
+
+  <!-- AI Chat Box -->
+  <div id="jdmAIBox"
+    style="position:fixed;right:25px;bottom:100px;width:380px;max-width:calc(100% - 30px);height:530px;background:#0d0d0f;border:1px solid rgba(255,255,255,.12);border-radius:20px;overflow:hidden;display:none;flex-direction:column;z-index:99998;box-shadow:0 25px 70px rgba(0,0,0,.55);">
+
+    <!-- Header -->
+    <div style="padding:15px 17px;background:#111114;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;">
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="/Image/favicon.png"
+          alt="Jai Digital Marketing"
+          style="width:43px;height:43px;border-radius:50%;background:#fff;padding:4px;object-fit:contain;">
+
+        <div>
+          <strong style="color:#fff;display:block;font-size:14px;">
+            Jai Digital Marketing AI
+          </strong>
+          <div style="color:#22c55e;font-size:11px;margin-top:4px;">
+            ● Online
+          </div>
+        </div>
+      </div>
+
+      <button onclick="jdmToggleChat()"
+        style="border:0;background:transparent;color:#aaa;font-size:22px;cursor:pointer;">
+        ×
+      </button>
+    </div>
+
+    <!-- Messages -->
+    <div id="jdmMessages"
+      style="flex:1;padding:18px;overflow-y:auto;">
+
+      <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:13px;">
+
+        <img src="/Image/favicon.png"
+          alt="AI"
+          style="width:28px;height:28px;min-width:28px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;">
+
+        <div style="max-width:80%;padding:11px 13px;border-radius:13px;border-bottom-left-radius:4px;background:#18181b;color:#ddd;font-size:13px;line-height:1.6;">
+
+          👋 Hello! Welcome to
+          <strong style="color:#fff;">Jai Digital Marketing</strong>.
+
+          <br><br>
+
+          I'm your AI Assistant. How can I help you today?
+
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+
+            <button onclick="jdmQuick('SEO Services')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              SEO
+            </button>
+
+            <button onclick="jdmQuick('Google Ads')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              Google Ads
+            </button>
+
+            <button onclick="jdmQuick('Website Design')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              Website
+            </button>
+
+            <button onclick="jdmQuick('Pricing')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              Pricing
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Typing -->
+    <div id="jdmTyping"
+      style="display:none;padding:0 18px 8px;color:#777;font-size:12px;">
+      AI is typing...
+    </div>
+
+    <!-- Input -->
+    <div style="padding:12px;background:#0b0b0d;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:8px;">
+
+      <input type="text"
+        id="jdmInput"
+        placeholder="Ask about our services..."
+        onkeydown="if(event.key==='Enter')jdmSend();"
+        style="flex:1;min-width:0;background:#18181b;border:1px solid rgba(255,255,255,.1);color:#fff;border-radius:10px;padding:11px 12px;outline:none;font-size:13px;">
+
+      <button onclick="jdmSend()"
+        style="width:45px;border:0;border-radius:10px;background:#2563eb;color:#fff;cursor:pointer;font-size:16px;">
+        ➤
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<style>
+@keyframes jdmPulse{
+  0%{box-shadow:0 0 0 0 rgba(37,99,235,.5)}
+  70%{box-shadow:0 0 0 14px rgba(37,99,235,0)}
+  100%{box-shadow:0 0 0 0 rgba(37,99,235,0)}
+}
+@media(max-width:480px){
+  #jdmAIBox{
+    right:15px!important;
+    bottom:85px!important;
+    width:calc(100% - 30px)!important;
+    height:490px!important;
+  }
+}
+</style>
+
+<script>
+function jdmToggleChat(){
+  const box=document.getElementById("jdmAIBox");
+  box.style.display=box.style.display==="flex"?"none":"flex";
+}
+
+function jdmQuick(text){
+  document.getElementById("jdmInput").value=text;
+  jdmSend();
+}
+
+function jdmUserMessage(text){
+  const messages=document.getElementById("jdmMessages");
+  const row=document.createElement("div");
+  row.style.cssText="display:flex;justify-content:flex-end;margin-bottom:13px;";
+
+  const message=document.createElement("div");
+  message.innerText=text;
+  message.style.cssText="max-width:80%;padding:11px 13px;border-radius:13px;border-bottom-right-radius:4px;background:#2563eb;color:#fff;font-size:13px;line-height:1.6;";
+
+  row.appendChild(message);
+  messages.appendChild(row);
+  messages.scrollTop=messages.scrollHeight;
+}
+
+function jdmBotMessage(text){
+  const messages=document.getElementById("jdmMessages");
+
+  const row=document.createElement("div");
+  row.style.cssText="display:flex;gap:8px;align-items:flex-start;margin-bottom:13px;";
+
+  const logo=document.createElement("img");
+  logo.src="/Image/favicon.png";
+  logo.alt="Jai Digital Marketing AI";
+  logo.style.cssText="width:28px;height:28px;min-width:28px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;";
+
+  const message=document.createElement("div");
+  message.innerText=text;
+  message.style.cssText="max-width:80%;padding:11px 13px;border-radius:13px;border-bottom-left-radius:4px;background:#18181b;color:#ddd;font-size:13px;line-height:1.6;";
+
+  row.appendChild(logo);
+  row.appendChild(message);
+  messages.appendChild(row);
+  messages.scrollTop=messages.scrollHeight;
+}
+
+function jdmGetReply(text){
+  const msg=text.toLowerCase();
+
+  if(msg.includes("seo")||msg.includes("search engine"))
+    return "Jai Digital Marketing provides SEO services including Keyword Research, On-Page SEO, Technical SEO, Off-Page SEO and Local SEO.";
+
+  if(msg.includes("google ads")||msg.includes("ppc"))
+    return "We provide Google Ads services including Search Ads, Display Ads, Performance Max, Remarketing and Conversion Tracking.";
+
+  if(msg.includes("facebook")||msg.includes("instagram")||msg.includes("meta ads"))
+    return "Our Meta Ads services include Lead Generation, Brand Awareness, Retargeting, Audience Targeting and Conversion Campaigns.";
+
+  if(msg.includes("website")||msg.includes("web design")||msg.includes("web development"))
+    return "Yes! Jai Digital Marketing creates modern, responsive and professional business websites and landing pages.";
+
+  if(msg.includes("digital marketing")||msg.includes("marketing service"))
+    return "Our Digital Marketing services include SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing and Website Development.";
+
+  if(msg.includes("social media")||msg.includes("smm"))
+    return "We provide Social Media Marketing services including content planning, creative posts, audience engagement and paid campaigns.";
+
+  if(msg.includes("price")||msg.includes("pricing")||msg.includes("cost"))
+    return "Pricing depends on your business requirements and selected services. Please share your requirements for a suitable plan.";
+
+  if(msg.includes("contact")||msg.includes("phone")||msg.includes("number"))
+    return "You can contact Jai Digital Marketing through the Contact page. Our team will be happy to discuss your requirements.";
+
+  if(msg.includes("hello")||msg.includes("hi")||msg.includes("hey"))
+    return "Hello! 👋 Welcome to Jai Digital Marketing. How can I help you today?";
+
+  return "Thanks for contacting Jai Digital Marketing! Please tell me whether you need SEO, Google Ads, Meta Ads, Social Media Marketing, Website Design or other digital marketing services.";
+}
+
+function jdmSend(){
+  const input=document.getElementById("jdmInput");
+  const typing=document.getElementById("jdmTyping");
+  const text=input.value.trim();
+
+  if(!text)return;
+
+  jdmUserMessage(text);
+  input.value="";
+  typing.style.display="block";
+
+  setTimeout(function(){
+    typing.style.display="none";
+    jdmBotMessage(jdmGetReply(text));
+  },900);
+}
+
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){
+    document.getElementById("jdmAIBox").style.display="none";
+  }
+});
+</script>
+
+<!-- JAI DIGITAL MARKETING AI CHAT End SECTION -->
+
+
+
+
+  <footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+
+<div>
+
+<div class="footer-logo">
+
+<img
+src="/Image/jai-haldunia-logo.jpeg"
+alt="Jai Digital Marketing"
+style="width:300px; height:100px; object-fit: contain; display: block;"
+>
+
+
+
+</div>
+
+<p class="footer-about">
+Professional digital marketing solutions for
+businesses looking to build, grow and scale
+their online presence.
+</p>
+
+</div>
+
+
+<div>
+
+<h4>Company</h4>
+
+<ul>
+
+
+
+<li>
+<a href="digital-marketing.html">Digital Marketing</a>
+</li>
+
+<li>
+<a href="team.html">Team</a>
+</li>
+
+<li>
+<a href="testimonial.html">Testimonial</a>
+</li>
+<li>
+<a href="pricing.html">Pricing</a>
+</li>
+
+<li>
+<a href="faq.html">Faq</a>
+</li>
+
+<li>
+<a href="sitemap.html">Sitemap</a>
+</li>
+
+
+
+
+
+
+</ul>
+
+</div>
+
+
+<div>
+
+<h4>Services</h4>
+
+<ul>
+
+
+</li>
+
+
+<li>
+<a href="solutions.html">Solutions</a>
+</li>
+
+<li>
+<a href="industries.html">Industries</a>
+</li>
+
+<li>
+<a href="case-study.html">Case Study</a>
+</li>
+
+<li> <a href="privacy-policy.html">Privacy Policy</a>
+</li>
+
+<li> <a href="terms-%26-condition.html">Terms and Condition</a></li>
+
+<li> <a href="canva-design-services.html">Canva Design Services</a></li>
+
+
+</ul>
+
+</div>
+
+
+<div>
+
+<h4>Quick Links</h4>
+
+<ul>
+
+
+<li>
+<a href="projects.html">Projects</a>
+</li>
+
+<li>
+<a href="clients.html">Clients</a>
+</li>
+
+<li>
+<a href="features.html">Features</a>
+</li>
+
+<li>
+<a href="gallery.html">Gallery</a>
+</li>
+
+<li>
+<a href="products.html">Products</a>
+</li>
+
+
+</ul>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Jai Digital Marketing. All Rights Reserved.
+
+</div>
+
+</div>
+
+</footer>
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script>
+
+
+        /* =========================================
+           MOBILE MENU
+        ========================================= */
+
+        const menuBtn =
+            document.getElementById("menuBtn");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+
+        menuBtn.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+        });
+
+
+        document
+            .querySelectorAll(".nav-links a")
+            .forEach(function (link) {
+
+                link.addEventListener("click", function () {
+
+                    navLinks.classList.remove("active");
+
+                });
+
+            });
+
+
+        /* =========================================
+           HEADER SCROLL
+        ========================================= */
+
+        const header =
+            document.getElementById("header");
+
+
+        window.addEventListener("scroll", function () {
+
+            if (window.scrollY > 50) {
+
+                header.classList.add("scrolled");
+
+            } else {
+
+                header.classList.remove("scrolled");
+
+            }
+
+        });
+
+
+        /* =========================================
+           SCROLL REVEAL
+        ========================================= */
+
+        const revealElements =
+            document.querySelectorAll(".reveal");
+
+
+        function revealOnScroll() {
+
+            revealElements.forEach(function (element) {
+
+                const position =
+                    element.getBoundingClientRect().top;
+
+
+                if (position < window.innerHeight - 80) {
+
+                    element.classList.add("active");
+
+                }
+
+            });
+
+        }
+
+
+        window.addEventListener(
+            "scroll",
+            revealOnScroll
+        );
+
+
+        revealOnScroll();
+
+
+        /* =========================================
+           CATEGORY FILTER
+        ========================================= */
+
+        const categoryButtons =
+            document.querySelectorAll(".category-btn");
+
+        const blogCards =
+            document.querySelectorAll(".blog-card");
+
+
+        categoryButtons.forEach(function (button) {
+
+            button.addEventListener("click", function () {
+
+                categoryButtons.forEach(function (btn) {
+
+                    btn.classList.remove("active");
+
+                });
+
+                button.classList.add("active");
+
+
+                const category =
+                    button.getAttribute("data-category");
+
+
+                blogCards.forEach(function (card) {
+
+                    const cardCategory =
+                        card.getAttribute("data-category");
+
+
+                    if (
+                        category === "all" ||
+                        category === cardCategory
+                    ) {
+
+                        card.classList.remove("hide");
+
+                    } else {
+
+                        card.classList.add("hide");
+
+                    }
+
+                });
+
+            });
+
+        });
+
+
+        /* =========================================
+           BLOG SEARCH
+        ========================================= */
+
+        const searchInput =
+            document.getElementById("searchInput");
+
+
+        searchInput.addEventListener(
+            "input",
+            function () {
+
+                const searchValue =
+                    searchInput.value
+                        .toLowerCase()
+                        .trim();
+
+
+                blogCards.forEach(function (card) {
+
+                    const title =
+                        card.getAttribute("data-title")
+                            .toLowerCase();
+
+
+                    const content =
+                        card.innerText
+                            .toLowerCase();
+
+
+                    if (
+                        title.includes(searchValue) ||
+                        content.includes(searchValue)
+                    ) {
+
+                        card.classList.remove("hide");
+
+                    } else {
+
+                        card.classList.add("hide");
+
+                    }
+
+                });
+
+            }
+        );
+
+
+        /* =========================================
+           NEWSLETTER
+        ========================================= */
+
+        const newsletterForm =
+            document.getElementById("newsletterForm");
+
+
+        newsletterForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+
+                const email =
+                    document
+                        .getElementById("email")
+                        .value;
+
+
+                if (email) {
+
+                    alert(
+                        "Thank you for subscribing to Jai Digital Hub!"
+                    );
+
+                    newsletterForm.reset();
+
+                }
+
+            }
+        );
+
+
+    </script>
+
+<a href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Digital%20Marketing%20Services."
+   target="_blank"
+   style="
+      position:fixed;
+      left:20px;
+      bottom:20px;
+      width:62px;
+      height:62px;
+      background:#25D366;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index:9999;
+      text-decoration:none;
+      box-shadow:0 5px 20px rgba(0,0,0,0.25);
+      animation:whatsappPulse 1.8s infinite;
+   ">
+
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp"
+        style="
+           width:38px;
+           height:38px;
+           display:block;
+        ">
+
+</a>
+
+<style>
+@keyframes whatsappPulse {
+   0% {
+      transform:scale(1);
+      box-shadow:0 0 0 0 rgba(37,211,102,0.7);
+   }
+
+   70% {
+      transform:scale(1.08);
+      box-shadow:0 0 0 15px rgba(37,211,102,0);
+   }
+
+   100% {
+      transform:scale(1);
+      box-shadow:0 0 0 0 rgba(37,211,102,0);
+   }
+}
+</style>
+
+<!--social media start-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@keyframes socialFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-8px);
+    }
+}
+
+@keyframes socialPop {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+</style>
+
+<div style="position:fixed;right:15px;top:50%;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;">
+
+    <a href="https://www.instagram.com/jai_haldunia_2005?stkn=MXZpZTN6MXpjczRqNw==" target="_blank"
+       style="width:45px;height:45px;background:#E4405F;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite;transition:0.3s;">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/share/1BKCNLv2ew/?mibextid=wwXIfr" target="_blank"
+       style="width:45px;height:45px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.2s;transition:0.3s;">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://snapchat.com/t/QgDLeI08" target="_blank"
+       style="width:45px;height:45px;background:#FFFC00;color:#000;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.4s;transition:0.3s;">
+        <i class="fab fa-snapchat-ghost"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@Jaihalduniavlogs" target="_blank"
+       style="width:45px;height:45px;background:#FF0000;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.6s;transition:0.3s;">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+</div>
+
+<script>
+document.querySelectorAll('div[style*="position:fixed"] a').forEach(icon => {
+    icon.addEventListener('mouseenter', () => {
+        icon.style.transform = 'scale(1.2)';
+    });
+
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = 'scale(1)';
+    });
+});
+</script>
+
+<!--social media end-->
+
+</body>
+
+</html>

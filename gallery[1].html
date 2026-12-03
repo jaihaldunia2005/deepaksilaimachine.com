@@ -1,0 +1,3700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- =====================================================
+SEO META TAGS
+====================================================== -->
+<title>National Gallery of Modern Art | Art, Culture &amp; Exhibitions</title>
+
+<meta name="description"
+content="Explore the National Gallery of Modern Art, discover art gallery near me options, and learn about Samsung Gallery for viewing, organizing, and managing images.">
+
+<meta name="keywords"
+content="national gallery of modern art, art gallery near me, samsung gallery">
+
+<meta name="robots" content="index, follow">
+<meta http-equiv="content-language" content="en">
+
+<meta name="author" content="Jai Haldunia">
+<meta name="publisher" content="Jai Haldunia">
+
+<!-- Open Graph -->
+<meta property="og:title"
+content="National Gallery of Modern Art | Art, Culture &amp; Exhibitions">
+
+<meta property="og:description"
+content="Explore the National Gallery of Modern Art, discover art gallery near me options, and learn about Samsung Gallery for viewing, organizing, and managing images.">
+
+<meta property="og:type" content="website">
+
+<!-- Twitter -->
+<meta name="twitter:title"
+content="National Gallery of Modern Art | Art, Culture &amp; Exhibitions">
+
+<meta name="twitter:description"
+content="Explore the National Gallery of Modern Art, discover art gallery near me options, and learn about Samsung Gallery for viewing, organizing, and managing images.">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="/Image/favicon.png">
+
+<!--google analytics start-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7ZHVX3TNV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-K7ZHVX3TNV');
+</script>
+
+<!--google analytics end-->
+
+
+<!-- =====================================================
+CSS
+====================================================== -->
+<style>
+
+/* =====================================================
+GLOBAL
+====================================================== */
+
+:root {
+--primary: #5b35d5;
+--secondary: #2563eb;
+--dark: #111827;
+--text: #172033;
+--muted: #6b7280;
+--light-bg: #f7f8fc;
+--white: #ffffff;
+--border: #e0e3eb;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: var(--light-bg);
+color: var(--text);
+overflow-x: hidden;
+}
+
+img {
+max-width: 100%;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+button,
+input {
+font: inherit;
+}
+
+
+/* =====================================================
+CONTAINER
+====================================================== */
+
+.container {
+width: min(1200px, calc(100% - 40px));
+margin: 0 auto;
+}
+
+
+/* =====================================================
+HEADER
+====================================================== */
+
+header {
+width: 100%;
+position: sticky;
+top: 0;
+z-index: 1000;
+
+background: rgba(255, 255, 255, 0.96);
+backdrop-filter: blur(12px);
+
+box-shadow: 0 3px 20px rgba(0, 0, 0, 0.07);
+
+transition: box-shadow 0.3s ease;
+}
+
+header.scrolled {
+box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.navbar {
+min-height: 90px;
+padding: 12px 7%;
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+position: relative;
+}
+
+.logo {
+display: inline-flex;
+align-items: center;
+}
+
+.header-logo {
+width: 220px;
+height: 70px;
+object-fit: contain;
+display: block;
+}
+
+nav {
+display: flex;
+align-items: center;
+}
+
+.nav-links {
+list-style: none;
+
+display: flex;
+align-items: center;
+gap: 27px;
+}
+
+.nav-links li {
+list-style: none;
+}
+
+.nav-links a {
+color: #1f2937;
+font-weight: 600;
+position: relative;
+transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+content: "";
+
+position: absolute;
+left: 0;
+bottom: -7px;
+
+width: 0;
+height: 2px;
+
+background: var(--primary);
+
+transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+color: var(--primary);
+}
+
+.nav-links a:hover::after {
+width: 100%;
+}
+
+.menu-btn {
+display: none;
+
+width: 44px;
+height: 44px;
+
+border: 1px solid #dddff0;
+border-radius: 10px;
+
+background: var(--white);
+color: var(--dark);
+
+cursor: pointer;
+
+font-size: 22px;
+}
+
+
+/* =====================================================
+HERO
+====================================================== */
+
+.hero {
+min-height: 450px;
+
+padding: 90px 7%;
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+text-align: center;
+
+position: relative;
+overflow: hidden;
+
+color: var(--white);
+
+background: linear-gradient(
+135deg,
+var(--primary),
+var(--secondary)
+);
+}
+
+.hero::before {
+content: "";
+
+width: 420px;
+height: 420px;
+
+position: absolute;
+left: -150px;
+top: -180px;
+
+border-radius: 50%;
+
+background: rgba(255, 255, 255, 0.08);
+
+animation: floating 6s ease-in-out infinite;
+}
+
+.hero::after {
+content: "";
+
+width: 320px;
+height: 320px;
+
+position: absolute;
+right: -100px;
+bottom: -150px;
+
+border-radius: 50%;
+
+background: rgba(255, 255, 255, 0.08);
+
+animation: floating 5s ease-in-out infinite reverse;
+}
+
+.hero-content {
+max-width: 850px;
+
+position: relative;
+z-index: 2;
+
+animation: fadeDown 1s ease;
+}
+
+.hero-icon {
+width: 80px;
+height: 80px;
+
+margin: 0 auto 25px;
+
+border-radius: 24px;
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+background: rgba(255, 255, 255, 0.15);
+
+font-size: 36px;
+
+border: 1px solid rgba(255, 255, 255, 0.2);
+
+backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+font-size: clamp(42px, 6vw, 70px);
+margin-bottom: 18px;
+}
+
+.hero p {
+font-size: 18px;
+line-height: 1.7;
+color: #eef2ff;
+}
+
+
+/* =====================================================
+GALLERY SECTION
+====================================================== */
+
+.gallery-section {
+padding: 90px 7%;
+}
+
+.section-heading {
+max-width: 750px;
+margin: auto;
+text-align: center;
+}
+
+.section-heading h2 {
+font-size: 42px;
+margin-bottom: 15px;
+}
+
+.section-heading h2 span {
+color: var(--primary);
+}
+
+.section-heading p {
+color: var(--muted);
+line-height: 1.7;
+font-size: 16px;
+}
+
+
+/* =====================================================
+SEARCH
+====================================================== */
+
+.search-box {
+max-width: 650px;
+margin: 40px auto;
+position: relative;
+}
+
+.search-box input {
+width: 100%;
+
+padding: 18px 55px 18px 22px;
+
+border: 1px solid var(--border);
+border-radius: 50px;
+
+background: var(--white);
+
+outline: none;
+
+font-size: 15px;
+
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+transition: 0.3s;
+}
+
+.search-box input:focus {
+border-color: var(--primary);
+
+box-shadow:
+0 8px 30px rgba(91, 53, 213, 0.15);
+}
+
+.search-icon {
+position: absolute;
+
+right: 22px;
+top: 50%;
+
+transform: translateY(-50%);
+
+color: var(--primary);
+
+font-size: 20px;
+
+pointer-events: none;
+}
+
+
+/* =====================================================
+FILTER BUTTONS
+====================================================== */
+
+.filters {
+display: flex;
+
+justify-content: center;
+align-items: center;
+
+flex-wrap: wrap;
+
+gap: 12px;
+
+margin-bottom: 45px;
+}
+
+.filter-btn {
+padding: 11px 21px;
+
+border-radius: 50px;
+
+border: 1px solid #dddff0;
+
+background: var(--white);
+color: #4b5563;
+
+cursor: pointer;
+
+font-weight: 600;
+
+transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+color: var(--white);
+background: var(--primary);
+border-color: var(--primary);
+
+transform: translateY(-3px);
+}
+
+
+/* =====================================================
+GALLERY GRID
+====================================================== */
+
+.gallery-grid {
+max-width: 1250px;
+
+margin: auto;
+
+display: grid;
+
+grid-template-columns: repeat(3, 1fr);
+
+gap: 25px;
+}
+
+
+/* =====================================================
+GALLERY CARD
+====================================================== */
+
+.gallery-card {
+position: relative;
+
+height: 300px;
+
+border-radius: 22px;
+
+overflow: hidden;
+
+background: #ddd;
+
+cursor: pointer;
+
+box-shadow:
+0 10px 30px rgba(0, 0, 0, 0.08);
+
+opacity: 0;
+
+transform: translateY(40px);
+
+transition:
+opacity 0.6s ease,
+transform 0.6s ease,
+box-shadow 0.3s ease;
+}
+
+.gallery-card.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+.gallery-card.hidden {
+display: none;
+}
+
+.gallery-card:hover {
+box-shadow:
+0 20px 45px rgba(91, 53, 213, 0.18);
+}
+
+.gallery-card img {
+width: 100%;
+height: 100%;
+
+object-fit: cover;
+
+display: block;
+
+transition:
+transform 0.6s ease,
+filter 0.4s ease;
+}
+
+.gallery-card:hover img {
+transform: scale(1.12);
+filter: brightness(0.72);
+}
+
+
+/* =====================================================
+IMAGE OVERLAY
+====================================================== */
+
+.gallery-overlay {
+position: absolute;
+inset: 0;
+
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+
+padding: 25px;
+
+background:
+linear-gradient(
+transparent 35%,
+rgba(10, 15, 30, 0.85)
+);
+
+color: var(--white);
+
+opacity: 0;
+
+transition: opacity 0.4s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+opacity: 1;
+}
+
+.gallery-overlay h3 {
+font-size: 21px;
+margin-bottom: 7px;
+
+transform: translateY(15px);
+
+transition: 0.4s;
+}
+
+.gallery-overlay p {
+font-size: 13px;
+color: #e5e7eb;
+
+transform: translateY(15px);
+
+transition: 0.4s;
+}
+
+.gallery-card:hover .gallery-overlay h3,
+.gallery-card:hover .gallery-overlay p {
+transform: translateY(0);
+}
+
+.view-icon {
+position: absolute;
+
+top: 20px;
+right: 20px;
+
+width: 45px;
+height: 45px;
+
+border-radius: 50%;
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+background: rgba(255, 255, 255, 0.2);
+
+backdrop-filter: blur(8px);
+
+font-size: 20px;
+
+transform: scale(0.5);
+
+transition: 0.4s;
+}
+
+.gallery-card:hover .view-icon {
+transform: scale(1);
+}
+
+
+/* =====================================================
+NO RESULTS
+====================================================== */
+
+.no-results {
+display: none;
+
+text-align: center;
+
+padding: 45px;
+
+color: var(--muted);
+}
+
+.no-results.show {
+display: block;
+}
+
+
+/* =====================================================
+LIGHTBOX
+====================================================== */
+
+.lightbox {
+position: fixed;
+inset: 0;
+
+background: rgba(5, 8, 20, 0.92);
+
+z-index: 2000;
+
+display: none;
+
+justify-content: center;
+align-items: center;
+
+padding: 30px;
+}
+
+.lightbox.active {
+display: flex;
+animation: lightboxFade 0.3s ease;
+}
+
+.lightbox-content {
+max-width: 1000px;
+width: 100%;
+
+position: relative;
+
+text-align: center;
+}
+
+.lightbox img {
+max-width: 100%;
+max-height: 75vh;
+
+border-radius: 18px;
+
+object-fit: contain;
+
+box-shadow:
+0 20px 70px rgba(0, 0, 0, 0.5);
+
+animation: zoomIn 0.35s ease;
+}
+
+.lightbox-title {
+color: var(--white);
+
+margin-top: 18px;
+
+font-size: 20px;
+}
+
+.close-lightbox {
+position: absolute;
+
+top: -45px;
+right: 0;
+
+width: 40px;
+height: 40px;
+
+border-radius: 50%;
+
+border: none;
+
+background: var(--white);
+color: #111827;
+
+font-size: 25px;
+
+cursor: pointer;
+
+transition: 0.3s;
+}
+
+.close-lightbox:hover {
+background: var(--primary);
+color: var(--white);
+
+transform: rotate(90deg);
+}
+
+
+/* =====================================================
+STATS
+====================================================== */
+
+.stats {
+padding: 75px 7%;
+
+background: #111827;
+
+color: var(--white);
+}
+
+.stats-container {
+max-width: 1100px;
+
+margin: auto;
+
+display: grid;
+
+grid-template-columns: repeat(4, 1fr);
+
+gap: 25px;
+
+text-align: center;
+}
+
+.stat-box {
+padding: 20px;
+}
+
+.stat-box h3 {
+font-size: 42px;
+
+color: #a78bfa;
+
+margin-bottom: 8px;
+}
+
+.stat-box p {
+color: #cbd5e1;
+}
+
+
+/* =====================================================
+CTA
+====================================================== */
+
+.cta {
+margin: 75px 7%;
+
+padding: 70px 30px;
+
+text-align: center;
+
+border-radius: 30px;
+
+color: var(--white);
+
+background:
+linear-gradient(
+135deg,
+var(--primary),
+var(--secondary)
+);
+}
+
+.cta h2 {
+font-size: 40px;
+margin-bottom: 15px;
+}
+
+.cta p {
+color: #eef2ff;
+margin-bottom: 28px;
+}
+
+.cta a {
+display: inline-block;
+
+padding: 14px 30px;
+
+border-radius: 50px;
+
+background: var(--white);
+color: var(--primary);
+
+font-weight: 700;
+
+transition: 0.3s;
+}
+
+.cta a:hover {
+transform: scale(1.08);
+
+box-shadow:
+0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =====================================================
+FOOTER
+====================================================== */
+
+footer {
+background: #040815;
+
+padding: 60px 0 25px;
+
+border-top: 1px solid #16223a;
+
+color: var(--white);
+}
+
+.footer-grid {
+display: grid;
+
+grid-template-columns:
+2fr 1fr 1fr 1fr;
+
+gap: 40px;
+
+margin-bottom: 50px;
+}
+
+.footer-logo {
+margin-bottom: 15px;
+}
+
+.footer-logo img {
+width: 220px;
+height: 70px;
+
+object-fit: contain;
+
+display: block;
+}
+
+.footer-about {
+color: #8995aa;
+
+line-height: 1.8;
+
+max-width: 350px;
+}
+
+footer h4 {
+margin-bottom: 18px;
+}
+
+footer ul {
+list-style: none;
+}
+
+footer li {
+margin: 12px 0;
+
+color: #8995aa;
+}
+
+footer li a {
+transition: 0.3s;
+}
+
+footer li a:hover {
+color: #00d4ff;
+padding-left: 5px;
+}
+
+.copyright {
+padding-top: 25px;
+
+border-top: 1px solid #16223a;
+
+text-align: center;
+
+color: #657087;
+
+font-size: 14px;
+}
+
+
+/* =====================================================
+AI CHAT
+====================================================== */
+
+.jdm-chat-wrapper {
+position: relative;
+z-index: 99999;
+}
+
+.jdm-chat-toggle {
+position: fixed;
+
+right: 25px;
+bottom: 25px;
+
+width: 62px;
+height: 62px;
+
+border: 3px solid var(--white);
+border-radius: 50%;
+
+background: var(--white);
+
+padding: 0;
+
+cursor: pointer;
+
+z-index: 99999;
+
+box-shadow:
+0 8px 25px rgba(0, 0, 0, 0.30);
+
+overflow: hidden;
+
+animation: jdmPulse 2s infinite;
+}
+
+.jdm-chat-toggle img {
+width: 100%;
+height: 100%;
+
+object-fit: cover;
+
+border-radius: 50%;
+
+display: block;
+}
+
+.jdm-chat-box {
+position: fixed;
+
+right: 25px;
+bottom: 100px;
+
+width: 380px;
+max-width: calc(100vw - 30px);
+
+height: 530px;
+
+background: #0d0d0f;
+
+border: 1px solid rgba(255, 255, 255, 0.12);
+
+border-radius: 20px;
+
+overflow: hidden;
+
+display: none;
+flex-direction: column;
+
+z-index: 99998;
+
+box-shadow:
+0 25px 70px rgba(0, 0, 0, 0.55);
+}
+
+.jdm-chat-box.open {
+display: flex;
+}
+
+.jdm-chat-header {
+padding: 15px 17px;
+
+background: #111114;
+
+border-bottom:
+1px solid rgba(255, 255, 255, 0.08);
+
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+}
+
+.jdm-chat-brand {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.jdm-chat-avatar {
+width: 43px;
+height: 43px;
+
+border-radius: 50%;
+
+background: var(--white);
+
+padding: 4px;
+
+object-fit: contain;
+}
+
+.jdm-chat-title {
+color: var(--white);
+
+display: block;
+
+font-size: 14px;
+}
+
+.jdm-chat-status {
+color: #22c55e;
+
+font-size: 11px;
+
+margin-top: 4px;
+}
+
+.jdm-chat-close {
+border: 0;
+
+background: transparent;
+
+color: #aaa;
+
+font-size: 22px;
+
+cursor: pointer;
+}
+
+.jdm-messages {
+flex: 1;
+
+padding: 18px;
+
+overflow-y: auto;
+}
+
+.jdm-message-row {
+display: flex;
+
+gap: 8px;
+
+align-items: flex-start;
+
+margin-bottom: 13px;
+}
+
+.jdm-message-row.user {
+justify-content: flex-end;
+}
+
+.jdm-message-avatar {
+width: 28px;
+height: 28px;
+
+min-width: 28px;
+
+border-radius: 50%;
+
+background: var(--white);
+
+padding: 3px;
+
+object-fit: contain;
+}
+
+.jdm-message {
+max-width: 80%;
+
+padding: 11px 13px;
+
+border-radius: 13px;
+
+border-bottom-left-radius: 4px;
+
+background: #18181b;
+
+color: #ddd;
+
+font-size: 13px;
+
+line-height: 1.6;
+}
+
+.jdm-message.user {
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 4px;
+
+background: var(--secondary);
+
+color: var(--white);
+}
+
+.jdm-quick-actions {
+display: flex;
+
+flex-wrap: wrap;
+
+gap: 6px;
+
+margin-top: 10px;
+}
+
+.jdm-quick-btn {
+background: #222226;
+
+color: #ddd;
+
+border: 1px solid #333;
+
+border-radius: 20px;
+
+padding: 6px 10px;
+
+font-size: 11px;
+
+cursor: pointer;
+
+transition: 0.2s;
+}
+
+.jdm-quick-btn:hover {
+background: var(--secondary);
+border-color: var(--secondary);
+color: var(--white);
+}
+
+.jdm-typing {
+display: none;
+
+padding: 0 18px 8px;
+
+color: #777;
+
+font-size: 12px;
+}
+
+.jdm-chat-input-wrap {
+padding: 12px;
+
+background: #0b0b0d;
+
+border-top:
+1px solid rgba(255, 255, 255, 0.08);
+
+display: flex;
+
+gap: 8px;
+}
+
+.jdm-chat-input {
+flex: 1;
+
+min-width: 0;
+
+background: #18181b;
+
+border:
+1px solid rgba(255, 255, 255, 0.1);
+
+color: var(--white);
+
+border-radius: 10px;
+
+padding: 11px 12px;
+
+outline: none;
+
+font-size: 13px;
+}
+
+.jdm-send-btn {
+width: 45px;
+
+border: 0;
+
+border-radius: 10px;
+
+background: var(--secondary);
+
+color: var(--white);
+
+cursor: pointer;
+
+font-size: 16px;
+}
+
+
+/* =====================================================
+WHATSAPP BUTTON
+====================================================== */
+
+.whatsapp-btn {
+position: fixed;
+
+left: 20px;
+bottom: 20px;
+
+width: 62px;
+height: 62px;
+
+background: #25d366;
+
+border-radius: 50%;
+
+display: flex;
+
+align-items: center;
+justify-content: center;
+
+z-index: 9999;
+
+box-shadow:
+0 5px 20px rgba(0, 0, 0, 0.25);
+
+animation: whatsappPulse 1.8s infinite;
+}
+
+.whatsapp-btn img {
+width: 38px;
+height: 38px;
+
+display: block;
+}
+
+
+/* =====================================================
+ANIMATIONS
+====================================================== */
+
+@keyframes floating {
+
+0%,
+100% {
+transform: translateY(0);
+}
+
+50% {
+transform: translateY(20px);
+}
+}
+
+@keyframes fadeDown {
+
+from {
+opacity: 0;
+transform: translateY(-30px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@keyframes lightboxFade {
+
+from {
+opacity: 0;
+}
+
+to {
+opacity: 1;
+}
+}
+
+@keyframes zoomIn {
+
+from {
+transform: scale(0.85);
+opacity: 0;
+}
+
+to {
+transform: scale(1);
+opacity: 1;
+}
+}
+
+@keyframes jdmPulse {
+
+0% {
+box-shadow:
+0 0 0 0 rgba(37, 99, 235, 0.5);
+}
+
+70% {
+box-shadow:
+0 0 0 14px rgba(37, 99, 235, 0);
+}
+
+100% {
+box-shadow:
+0 0 0 0 rgba(37, 99, 235, 0);
+}
+}
+
+@keyframes whatsappPulse {
+
+0% {
+transform: scale(1);
+
+box-shadow:
+0 0 0 0 rgba(37, 211, 102, 0.7);
+}
+
+70% {
+transform: scale(1.08);
+
+box-shadow:
+0 0 0 15px rgba(37, 211, 102, 0);
+}
+
+100% {
+transform: scale(1);
+
+box-shadow:
+0 0 0 0 rgba(37, 211, 102, 0);
+}
+}
+
+
+/* =====================================================
+RESPONSIVE - TABLET
+====================================================== */
+
+@media (max-width: 900px) {
+
+.navbar {
+padding: 10px 5%;
+}
+
+.header-logo {
+width: 190px;
+height: 60px;
+}
+
+.menu-btn {
+display: flex;
+
+align-items: center;
+justify-content: center;
+}
+
+nav {
+position: absolute;
+
+top: 100%;
+left: 0;
+
+width: 100%;
+
+display: block;
+}
+
+.nav-links {
+width: 100%;
+
+display: flex;
+
+flex-direction: column;
+
+align-items: flex-start;
+
+gap: 0;
+
+padding: 15px 5%;
+
+background: var(--white);
+
+border-top: 1px solid #e5e7eb;
+
+box-shadow:
+0 12px 30px rgba(0, 0, 0, 0.08);
+
+transform: translateY(-120%);
+
+opacity: 0;
+
+pointer-events: none;
+
+transition:
+transform 0.35s ease,
+opacity 0.35s ease;
+}
+
+nav.active .nav-links {
+transform: translateY(0);
+
+opacity: 1;
+
+pointer-events: auto;
+}
+
+.nav-links li {
+width: 100%;
+}
+
+.nav-links a {
+display: block;
+
+width: 100%;
+
+padding: 13px 0;
+}
+
+.gallery-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.stats-container {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.footer-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+
+/* =====================================================
+RESPONSIVE - MOBILE
+====================================================== */
+
+@media (max-width: 600px) {
+
+.container {
+width: min(100% - 30px, 1200px);
+}
+
+.hero {
+min-height: 400px;
+
+padding: 70px 20px;
+}
+
+.hero h1 {
+font-size: 43px;
+}
+
+.hero p {
+font-size: 16px;
+}
+
+.gallery-section {
+padding: 70px 20px;
+}
+
+.section-heading h2 {
+font-size: 32px;
+}
+
+.gallery-grid {
+grid-template-columns: 1fr;
+}
+
+.gallery-card {
+height: 280px;
+}
+
+.stats {
+padding: 60px 20px;
+}
+
+.stats-container {
+grid-template-columns: 1fr;
+}
+
+.cta {
+margin: 50px 15px;
+
+padding: 50px 20px;
+}
+
+.cta h2 {
+font-size: 30px;
+}
+
+.footer-grid {
+grid-template-columns: 1fr;
+
+gap: 30px;
+}
+
+.footer-logo img {
+width: 190px;
+height: 60px;
+}
+
+.jdm-chat-box {
+right: 15px;
+
+bottom: 85px;
+
+width: calc(100vw - 30px);
+
+height: 490px;
+}
+
+.jdm-chat-toggle {
+right: 15px;
+bottom: 15px;
+}
+
+.whatsapp-btn {
+left: 15px;
+bottom: 15px;
+
+width: 58px;
+height: 58px;
+}
+
+.whatsapp-btn img {
+width: 35px;
+height: 35px;
+}
+
+.close-lightbox {
+top: -50px;
+}
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+HEADER
+====================================================== -->
+
+<header id="mainHeader">
+
+<div class="navbar">
+
+<a href="index.html" class="logo">
+<img
+src="/Image/jai-haldunia-logo.jpeg"
+alt="Jai Digital Marketing"
+class="header-logo"
+>
+</a>
+
+
+<button
+type="button"
+class="menu-btn"
+id="menuBtn"
+aria-label="Open navigation"
+aria-controls="navMenu"
+aria-expanded="false"
+>
+☰
+</button>
+
+
+<nav id="navMenu" aria-label="Primary navigation">
+
+<ul class="nav-links">
+
+<li>
+<a href="index.html">Home</a>
+</li>
+
+<li>
+<a href="about.html">About</a>
+</li>
+
+<li>
+<a href="services.html">Services</a>
+</li>
+
+<li>
+<a href="career.html">Career</a>
+</li>
+
+<li>
+<a href="blog.html">Blog</a>
+</li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- =====================================================
+HERO
+====================================================== -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-icon">
+🖼️
+</div>
+
+<h1>
+Our Gallery
+</h1>
+
+<p>
+Explore our latest projects, creative work,
+business solutions and professional experiences.
+</p>
+
+</div>
+
+</section>
+
+
+<section style="background:#f7f9fc;padding:60px 20px;font-family:Arial,Helvetica,sans-serif;">
+<div style="max-width:1200px;margin:0 auto;">
+
+
+<div style="text-align:center;margin-bottom:42px;">
+<span style="display:inline-block;background:#eef4ff;color:#2563eb;padding:7px 16px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.7px;margin-bottom:12px;">
+ART, CULTURE &amp; DIGITAL GALLERY
+</span>
+
+<h2 style="margin:0 0 12px;color:#172033;font-size:34px;line-height:1.3;font-weight:700;">
+Art Galleries, Museums &amp; Digital Gallery Experiences
+</h2>
+
+<p style="max-width:800px;margin:0 auto;color:#667085;font-size:15px;line-height:1.8;">
+Discover Indian modern art, local gallery experiences, and digital tools for organizing and managing photographs and visual content.
+</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;">
+
+<!-- National Gallery of Modern Art -->
+<article class="col-6" style="width:calc(50% - 12px);flex:0 0 calc(50% - 12px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+<div style="width:58px;height:58px;background:#eff6ff;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;">
+🖼️
+</div>
+
+<h3 style="margin:0 0 17px;color:#172033;font-size:27px;line-height:1.35;">
+National Gallery of Modern Art
+</h3>
+
+<div style="color:#667085;font-size:14px;line-height:1.9;">
+
+<p style="margin:0 0 16px;">
+
+The <strong style="color:orange;">National Gallery of Modern Art</strong> is a major Indian cultural institution dedicated to preserving, presenting, and promoting modern and contemporary Indian art. The museum was established in 1954 and is located at Jaipur House near India Gate in New Delhi. Its collection traces the development of Indian art from the mid-18th century to the present.
+</p>
+
+<p style="margin:0 0 16px;">
+The <strong style="color:orange;">National Gallery of Modern Art</strong> provides visitors with opportunities to explore paintings, sculptures, and other forms of visual art. Its exhibitions and collections document changing artistic styles, ideas, and practices across different periods of Indian art. The institution also presents current, upcoming, past, and virtual exhibitions for audiences interested in Indian artistic heritage.
+</p>
+
+<p style="margin:0 0 16px;">
+The museum is housed in the historic Jaipur House, a heritage building situated in the India Gate area of New Delhi. The gallery has expanded its facilities over time, including additional exhibition spaces, an auditorium, preview theatre, art reference library, conservation facilities, workshops, and other visitor-oriented areas.
+</p>
+
+<p style="margin:0 0 16px;">
+The <strong style="color:orange;">National Gallery of Modern Art</strong> also supports educational and cultural activities through exhibitions, lectures, workshops, research, and community-oriented programs. These activities help visitors engage with art beyond traditional gallery viewing and provide opportunities to learn about artists, artistic movements, and India's evolving visual culture.
+</p>
+
+<p style="margin:0;">
+For visitors planning a trip, the official NGMA website provides information about the museum's location, admission, exhibitions, and visiting arrangements. The New Delhi gallery is located at Jaipur House, India Gate, New Delhi. Current official visiting information lists Tuesday to Friday hours as 10:00 AM to 6:00 PM and Saturday and Sunday hours as 11:00 AM to 8:00 PM, with Mondays and national holidays closed.
+</p>
+
+</div>
+
+<div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+✓ Indian art heritage &nbsp;&nbsp; ✓ Exhibitions &nbsp;&nbsp; ✓ Cultural programs
+</div>
+</article>
+
+
+<!-- Art Gallery Near Me -->
+<article class="col-6" style="width:calc(50% - 12px);flex:0 0 calc(50% - 12px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+<div style="width:58px;height:58px;background:#f0fdf4;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;">
+🎨
+</div>
+
+
+<h3 style="margin:0 0 17px;color:#172033;font-size:27px;line-height:1.35;">
+Art Gallery Near Me
+</h3>
+
+<div style="color:#667085;font-size:14px;line-height:1.9;">
+
+<p style="margin:0 0 16px;">
+Finding an <strong style="color:purple;">Art Gallery Near Me</strong> can be a great way to explore paintings, sculptures, photography, contemporary artwork, and local creative talent. Art galleries provide visitors with an opportunity to experience different artistic styles, discover emerging artists, and learn more about visual culture. Whether you enjoy modern art, traditional artwork, abstract paintings, or photography, visiting a gallery can offer an engaging cultural experience.
+</p>
+
+<p style="margin:0 0 16px;">
+When searching for an <strong style="color:purple;">Art Gallery Near Me</strong> , consider factors such as location, exhibition themes, opening hours, admission fees, and the type of artwork displayed. Some galleries specialize in contemporary art, while others focus on traditional paintings, sculptures, photography, or regional artists. Checking current exhibitions before visiting can help you choose a location that matches your interests.
+</p>
+
+<p style="margin:0 0 16px;">
+Local art galleries can also be useful for students, art enthusiasts, photographers, collectors, and visitors interested in creative activities. Many galleries organize exhibitions, workshops, artist interactions, educational programs, and cultural events. These activities can provide opportunities to understand different artistic techniques and learn about the stories behind individual artworks.
+</p>
+
+<p style="margin:0 0 16px;">
+Searching for an <strong style="color:purple;">Art Gallery Near Me</strong> online can help you discover galleries, museums, exhibition spaces, and independent art studios in your area. Before planning your visit, review the latest information about opening hours and exhibitions because schedules may change for special events, holidays, or private programs.
+</p>
+
+<p style="margin:0;">
+Art galleries can contribute to the local creative community by giving artists opportunities to showcase their work and connect with audiences. For a better experience, explore each exhibition, read available descriptions, and follow photography or visitor guidelines. If purchasing artwork, ask about pricing, artist information, authenticity, and available purchasing options.
+</p>
+
+</div>
+
+<div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+✓ Local galleries &nbsp;&nbsp; ✓ Art exhibitions &nbsp;&nbsp; ✓ Creative experiences
+</div>
+</article>
+
+
+<!-- Samsung Gallery -->
+<article class="col-12" style="width:100%;flex:0 0 100%;background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:32px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+<div style="display:flex;align-items:flex-start;gap:18px;margin-bottom:20px;">
+<div style="width:58px;height:58px;min-width:58px;background:#fff7ed;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;">
+📱
+</div>
+
+<div>
+
+
+<h3 style="margin:0;color:#172033;font-size:27px;line-height:1.35;">
+Samsung Gallery
+</h3>
+</div>
+</div>
+
+<div style="color:#667085;font-size:14px;line-height:1.9;columns:2;column-gap:42px;">
+
+<p style="margin:0 0 16px;">
+The <strong style="color:brown;">Samsung Gallery</strong> app is a photo and video management application designed for compatible Samsung Galaxy devices. It helps users organize, view, edit, and manage visual content stored on their smartphones and tablets. With an organized gallery, users can quickly access photos, videos, screenshots, downloaded media, and other personal content from one place.
+</p>
+
+<p style="margin:0 0 16px;">
+The <strong style="color:brown;">Samsung Gallery</strong> provides tools that can make managing large collections of images and videos more convenient. Users can browse media by albums, dates, locations, or other available categories. The application may also provide editing features that allow users to crop images, adjust appearance, apply effects, and make other basic changes before sharing or saving their content.
+</p>
+
+<p style="margin:0 0 16px;">
+Another useful aspect of the <strong style="color:brown;">Samsung Gallery</strong> experience is its integration with the Samsung device ecosystem. Depending on the device, software version, and account settings, users may have access to additional features for organizing, synchronizing, sharing, or backing up their media. Available functionality can vary between Galaxy models and software versions.
+</p>
+
+<p style="margin:0 0 16px;">
+For everyday users, a photo gallery application makes it easier to maintain personal memories, travel photographs, family pictures, screenshots, and videos. Users can create separate albums for different occasions, making it easier to locate specific files later. Searching and organizing media regularly can also help reduce clutter and improve device storage management.
+</p>
+
+<p style="margin:0 0 16px;">
+The application can also be useful for editing images before posting them on social media platforms or sending them through messaging applications. Basic editing tools can help users improve framing, brightness, or overall presentation without requiring advanced photo-editing software.
+</p>
+
+<p style="margin:0;">
+Users should regularly review storage settings and maintain appropriate backups of important photos and videos. Deleting unnecessary files can free storage space, while backups can help protect valuable memories if a device is lost, damaged, or replaced. Features and options may change with software updates, so users should check their device settings and official Samsung documentation for the latest functionality.
+</p>
+
+</div>
+
+<div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+</div>
+</article>
+
+</div>
+
+
+</div>
+</section>
+
+
+
+
+<!-- =====================================================
+GALLERY SECTION
+====================================================== -->
+
+
+<!-- GALLERY SECTION START -->
+
+<section class="gallery-section">
+
+    <div class="container gallery-container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="section-heading">
+
+            <h2>My Professional Gallery</h2>
+
+            <p>Explore my photos and memorable moments.</p>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="gallerySearch"
+                placeholder="Search gallery..."
+                aria-label="Search gallery"
+            >
+
+            <div class="search-icon">
+                🔍
+            </div>
+
+        </div>
+
+
+        <!-- GALLERY GRID -->
+
+        <div class="gallery-grid">
+
+
+            <!-- IMAGE 1 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh2.jpeg" alt="Gallery Image 1">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 2 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh4.jpeg" alt="Gallery Image 2">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 3 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh3.jpeg" alt="Gallery Image 3">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 4 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh5.jpeg" alt="Gallery Image 4">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 5 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh1.jpeg" alt="Gallery Image 5">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 6 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh6.jpeg" alt="Gallery Image 6">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 7 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh7.jpeg" alt="Gallery Image 7">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 8 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh8.jpeg" alt="Gallery Image 8">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+            <!-- IMAGE 9 -->
+
+            <div class="gallery-card">
+
+                <img src="Image/jh9.jpeg" alt="Gallery Image 9">
+
+                <div class="gallery-overlay"></div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY CONTAINER CSS -->
+
+<style>
+
+.gallery-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+/* PROFESSIONAL CONTAINER */
+
+.gallery-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #172033;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #707987;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    position: relative;
+    max-width: 450px;
+    width: 100%;
+    margin: 0 auto 40px;
+}
+
+.search-box input {
+    width: 100%;
+    height: 55px;
+    padding: 0 50px 0 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 50px;
+    outline: none;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.search-box input:focus {
+    border-color: #e63946;
+    box-shadow: 0 5px 20px rgba(230,57,70,.12);
+}
+
+.search-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* GALLERY GRID */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* IMAGE CARD */
+
+.gallery-card {
+    width: 100%;
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    transition: .4s ease;
+}
+
+/* IMAGE */
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    padding: 5px;
+    box-sizing: border-box;
+    transition: transform .6s ease;
+}
+
+/* HOVER */
+
+.gallery-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.gallery-card:hover img {
+    transform: scale(1.04);
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .gallery-card {
+        height: 310px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .gallery-section {
+        padding: 50px 0;
+    }
+
+    .gallery-container {
+        padding: 0 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .gallery-card {
+        height: 220px;
+        border-radius: 10px;
+    }
+
+}
+
+</style>
+
+<!-- GALLERY SECTION END -->
+
+
+<!-- NO RESULTS -->
+
+<div
+class="no-results"
+id="noResults"
+>
+
+<h3>
+No matching projects found.
+</h3>
+
+<p>
+Try another search term or select a different category.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+LIGHTBOX
+====================================================== -->
+
+<div
+class="lightbox"
+id="lightbox"
+role="dialog"
+aria-modal="true"
+aria-label="Gallery preview"
+>
+
+<div class="lightbox-content">
+
+<button
+type="button"
+class="close-lightbox"
+id="closeLightbox"
+aria-label="Close gallery preview"
+>
+×
+</button>
+
+<img
+id="lightboxImage"
+src=""
+alt="Gallery Preview"
+>
+
+<div
+class="lightbox-title"
+id="lightboxTitle"
+></div>
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+STATS
+====================================================== -->
+
+<section class="stats">
+
+<div class="stats-container">
+
+<div class="stat-box">
+
+<h3
+class="counter"
+data-target="150"
+>
+0
+</h3>
+
+<p>
+Projects Completed
+</p>
+
+</div>
+
+
+<div class="stat-box">
+
+<h3
+class="counter"
+data-target="80"
+>
+0
+</h3>
+
+<p>
+Happy Clients
+</p>
+
+</div>
+
+
+<div class="stat-box">
+
+<h3
+class="counter"
+data-target="25"
+>
+0
+</h3>
+
+<p>
+Services Delivered
+</p>
+
+</div>
+
+
+<div class="stat-box">
+
+<h3
+class="counter"
+data-target="5"
+>
+0
+</h3>
+
+<p>
+Years Experience
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+CTA
+====================================================== -->
+
+<section class="cta">
+
+<h2>
+Have a Project in Mind?
+</h2>
+
+<p>
+Let's create something professional and
+impactful for your business.
+</p>
+
+<a href="contact.html">
+Start Your Project
+</a>
+
+</section>
+
+
+<!-- =====================================================
+AI CHAT
+====================================================== -->
+
+<div class="jdm-chat-wrapper">
+
+<!-- Floating AI Button -->
+
+<button
+type="button"
+class="jdm-chat-toggle"
+id="jdmChatToggle"
+aria-label="Open Jai Digital Marketing AI"
+aria-expanded="false"
+aria-controls="jdmAIBox"
+>
+
+<img
+src="/Image/ai-chat-box.jpeg"
+alt="Jai Digital Marketing AI"
+>
+
+</button>
+
+
+<!-- AI Chat Box -->
+
+<div
+id="jdmAIBox"
+class="jdm-chat-box"
+role="dialog"
+aria-modal="false"
+aria-label="Jai Digital Marketing AI Assistant"
+>
+
+<!-- Chat Header -->
+
+<div class="jdm-chat-header">
+
+<div class="jdm-chat-brand">
+
+<img
+src="/Image/favicon.png"
+alt="Jai Digital Marketing"
+class="jdm-chat-avatar"
+>
+
+<div>
+
+<strong class="jdm-chat-title">
+Jai Digital Marketing AI
+</strong>
+
+<div class="jdm-chat-status">
+● Online
+</div>
+
+</div>
+
+</div>
+
+
+<button
+type="button"
+class="jdm-chat-close"
+id="jdmChatClose"
+aria-label="Close AI chat"
+>
+×
+</button>
+
+</div>
+
+
+<!-- Messages -->
+
+<div
+id="jdmMessages"
+class="jdm-messages"
+aria-live="polite"
+>
+
+<div class="jdm-message-row">
+
+<img
+src="/Image/favicon.png"
+alt="AI"
+class="jdm-message-avatar"
+>
+
+<div class="jdm-message">
+
+👋 Hello! Welcome to
+<strong style="color:#fff;">
+Jai Digital Marketing
+</strong>.
+
+<br><br>
+
+I'm your AI Assistant.
+How can I help you today?
+
+
+<div class="jdm-quick-actions">
+
+<button
+type="button"
+class="jdm-quick-btn"
+data-quick="SEO Services"
+>
+SEO
+</button>
+
+<button
+type="button"
+class="jdm-quick-btn"
+data-quick="Google Ads"
+>
+Google Ads
+</button>
+
+<button
+type="button"
+class="jdm-quick-btn"
+data-quick="Website Design"
+>
+Website
+</button>
+
+<button
+type="button"
+class="jdm-quick-btn"
+data-quick="Pricing"
+>
+Pricing
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Typing -->
+
+<div
+id="jdmTyping"
+class="jdm-typing"
+>
+AI is typing...
+</div>
+
+
+<!-- Input -->
+
+<div class="jdm-chat-input-wrap">
+
+<input
+type="text"
+id="jdmInput"
+class="jdm-chat-input"
+placeholder="Ask about our services..."
+aria-label="Ask about our services"
+autocomplete="off"
+>
+
+<button
+type="button"
+class="jdm-send-btn"
+id="jdmSendBtn"
+aria-label="Send message"
+>
+➤
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+FOOTER
+====================================================== -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+
+<!-- About -->
+
+<div>
+
+<div class="footer-logo">
+
+<img
+src="/Image/jai-haldunia-logo.jpeg"
+alt="Jai Digital Marketing"
+>
+
+</div>
+
+<p class="footer-about">
+Professional digital marketing solutions for
+businesses looking to build, grow and scale
+their online presence.
+</p>
+
+</div>
+
+
+<!-- Company -->
+
+<div>
+
+<h4>
+Company
+</h4>
+
+<ul>
+
+<li>
+<a href="digital-marketing.html">
+Digital Marketing
+</a>
+</li>
+
+
+<li>
+<a href="team.html">
+Team
+</a>
+</li>
+
+<li>
+<a href="testimonial.html">
+Testimonial
+</a>
+</li>
+
+<li>
+<a href="pricing.html">
+Pricing
+</a>
+</li>
+
+<li>
+<a href="faq.html">
+Faq
+</a>
+</li>
+
+<li>
+<a href="sitemap.html">Sitemap</a>
+</li>
+
+
+</ul>
+
+</div>
+
+
+<!-- Services -->
+
+<div>
+
+<h4>
+Services
+</h4>
+
+<ul>
+
+<li>
+<a href="solutions.html">
+Solutions
+</a>
+</li>
+
+<li>
+<a href="industries.html">
+Industries
+</a>
+</li>
+
+<li>
+<a href="case-study.html">
+Case Study
+</a>
+</li>
+
+
+<li>
+<a href="privacy-policy.html">
+Privacy Policy
+</a>
+</li>
+
+<li> <a href="terms-%26-condition.html">Terms and Condition</a></li>
+
+<li> <a href="canva-design-services.html">Canva Design Services</a></li>
+
+</ul>
+
+</div>
+
+
+<!-- Quick Links -->
+
+<div>
+
+<h4>
+Quick Links
+</h4>
+
+<ul>
+
+<li>
+<a href="projects.html">
+Projects
+</a>
+</li>
+
+<li>
+<a href="clients.html">
+Clients
+</a>
+</li>
+
+<li>
+<a href="features.html">
+Features
+</a>
+</li>
+
+<li>
+<a href="gallery.html">
+Gallery
+</a>
+</li>
+
+<li>
+<a href="products.html">
+Products
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- Copyright -->
+
+<div class="copyright">
+© 2026 Jai Digital Marketing. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =====================================================
+WHATSAPP BUTTON
+====================================================== -->
+
+<a
+href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Digital%20Marketing%20Services."
+target="_blank"
+rel="noopener noreferrer"
+class="whatsapp-btn"
+aria-label="Chat with Jai Digital Marketing on WhatsApp"
+>
+
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+alt="WhatsApp"
+>
+
+</a>
+
+
+<!-- =====================================================
+JAVASCRIPT
+====================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+/* =================================================
+MOBILE NAVIGATION
+================================================= */
+
+const menuBtn =
+document.getElementById("menuBtn");
+
+const navMenu =
+document.getElementById("navMenu");
+
+
+function setMenu(open) {
+
+navMenu.classList.toggle(
+"active",
+open
+);
+
+menuBtn.setAttribute(
+"aria-expanded",
+String(open)
+);
+
+menuBtn.setAttribute(
+"aria-label",
+open
+? "Close navigation"
+: "Open navigation"
+);
+
+menuBtn.textContent =
+open ? "×" : "☰";
+}
+
+
+menuBtn.addEventListener(
+"click",
+function () {
+
+const isOpen =
+navMenu.classList.contains(
+"active"
+);
+
+setMenu(!isOpen);
+
+}
+);
+
+
+navMenu
+.querySelectorAll("a")
+.forEach(function (link) {
+
+link.addEventListener(
+"click",
+function () {
+
+setMenu(false);
+
+}
+);
+
+});
+
+
+document.addEventListener(
+"click",
+function (event) {
+
+if (
+window.innerWidth <= 900 &&
+navMenu.classList.contains("active") &&
+!navMenu.contains(event.target) &&
+!menuBtn.contains(event.target)
+) {
+
+setMenu(false);
+
+}
+
+}
+);
+
+
+/* =================================================
+GALLERY ELEMENTS
+================================================= */
+
+const galleryCards =
+document.querySelectorAll(
+".gallery-card"
+);
+
+const filterButtons =
+document.querySelectorAll(
+".filter-btn"
+);
+
+const searchInput =
+document.getElementById(
+"gallerySearch"
+);
+
+const noResults =
+document.getElementById(
+"noResults"
+);
+
+let currentFilter = "all";
+
+
+/* =================================================
+FILTER GALLERY
+================================================= */
+
+function filterGallery() {
+
+const searchValue =
+searchInput.value
+.toLowerCase()
+.trim();
+
+let visibleCount = 0;
+
+
+galleryCards.forEach(
+function (card) {
+
+const category =
+card.dataset.category;
+
+const title =
+card.dataset.title
+.toLowerCase();
+
+
+const categoryMatch =
+currentFilter === "all" ||
+category === currentFilter;
+
+
+const searchMatch =
+title.includes(
+searchValue
+);
+
+
+const shouldShow =
+categoryMatch &&
+searchMatch;
+
+
+if (shouldShow) {
+
+card.classList.remove(
+"hidden"
+);
+
+visibleCount++;
+
+requestAnimationFrame(
+function () {
+
+card.classList.add(
+"show"
+);
+
+}
+);
+
+} else {
+
+card.classList.add(
+"hidden"
+);
+
+card.classList.remove(
+"show"
+);
+
+}
+
+}
+);
+
+
+noResults.classList.toggle(
+"show",
+visibleCount === 0
+);
+
+}
+
+
+/* =================================================
+CATEGORY FILTER BUTTONS
+================================================= */
+
+filterButtons.forEach(
+function (button) {
+
+button.addEventListener(
+"click",
+function () {
+
+filterButtons.forEach(
+function (btn) {
+
+btn.classList.remove(
+"active"
+);
+
+}
+);
+
+
+this.classList.add(
+"active"
+);
+
+
+currentFilter =
+this.dataset.filter;
+
+
+filterGallery();
+
+}
+);
+
+}
+);
+
+
+/* =================================================
+SEARCH
+================================================= */
+
+searchInput.addEventListener(
+"input",
+filterGallery
+);
+
+
+/* =================================================
+GALLERY SCROLL ANIMATION
+================================================= */
+
+const galleryObserver =
+new IntersectionObserver(
+function (entries) {
+
+entries.forEach(
+function (entry) {
+
+if (
+entry.isIntersecting
+) {
+
+entry.target.classList.add(
+"show"
+);
+
+}
+
+}
+);
+
+},
+{
+threshold: 0.1
+}
+);
+
+
+galleryCards.forEach(
+function (card) {
+
+galleryObserver.observe(
+card
+);
+
+}
+);
+
+
+/* =================================================
+LIGHTBOX
+================================================= */
+
+const lightbox =
+document.getElementById(
+"lightbox"
+);
+
+const lightboxImage =
+document.getElementById(
+"lightboxImage"
+);
+
+const lightboxTitle =
+document.getElementById(
+"lightboxTitle"
+);
+
+const closeLightbox =
+document.getElementById(
+"closeLightbox"
+);
+
+
+function openLightbox(card) {
+
+const image =
+card.querySelector("img");
+
+const title =
+card.dataset.title;
+
+
+lightboxImage.src =
+image.src;
+
+lightboxImage.alt =
+image.alt;
+
+lightboxTitle.textContent =
+title;
+
+
+lightbox.classList.add(
+"active"
+);
+
+document.body.style.overflow =
+"hidden";
+
+}
+
+
+function closeGallery() {
+
+lightbox.classList.remove(
+"active"
+);
+
+document.body.style.overflow =
+"";
+
+}
+
+
+galleryCards.forEach(
+function (card) {
+
+card.addEventListener(
+"click",
+function () {
+
+if (
+card.classList.contains(
+"hidden"
+)
+) {
+return;
+}
+
+openLightbox(card);
+
+}
+);
+
+}
+);
+
+
+closeLightbox.addEventListener(
+"click",
+closeGallery
+);
+
+
+lightbox.addEventListener(
+"click",
+function (event) {
+
+if (
+event.target === lightbox
+) {
+
+closeGallery();
+
+}
+
+}
+);
+
+
+/* =================================================
+COUNTER ANIMATION
+================================================= */
+
+const counters =
+document.querySelectorAll(
+".counter"
+);
+
+let counterStarted = false;
+
+
+function startCounters() {
+
+if (counterStarted) {
+return;
+}
+
+counterStarted = true;
+
+
+counters.forEach(
+function (counter) {
+
+const target =
+Number(
+counter.dataset.target
+);
+
+const duration = 1200;
+
+const startTime =
+performance.now();
+
+
+function updateCounter(
+currentTime
+) {
+
+const progress =
+Math.min(
+(
+currentTime -
+startTime
+) / duration,
+1
+);
+
+
+const current =
+Math.floor(
+progress *
+target
+);
+
+
+counter.textContent =
+current;
+
+
+if (
+progress < 1
+) {
+
+requestAnimationFrame(
+updateCounter
+);
+
+} else {
+
+counter.textContent =
+target;
+
+}
+
+}
+
+
+requestAnimationFrame(
+updateCounter
+);
+
+}
+);
+
+}
+
+
+const stats =
+document.querySelector(
+".stats"
+);
+
+
+if (stats) {
+
+const statsObserver =
+new IntersectionObserver(
+function (entries) {
+
+if (
+entries[0].isIntersecting
+) {
+
+startCounters();
+
+}
+
+},
+{
+threshold: 0.3
+}
+);
+
+
+statsObserver.observe(stats);
+
+}
+
+
+/* =================================================
+HEADER SCROLL EFFECT
+================================================= */
+
+const header =
+document.getElementById(
+"mainHeader"
+);
+
+
+function updateHeader() {
+
+header.classList.toggle(
+"scrolled",
+window.scrollY > 50
+);
+
+}
+
+
+window.addEventListener(
+"scroll",
+updateHeader,
+{
+passive: true
+}
+);
+
+
+updateHeader();
+
+
+/* =================================================
+AI CHAT
+================================================= */
+
+const chatToggle =
+document.getElementById(
+"jdmChatToggle"
+);
+
+const chatBox =
+document.getElementById(
+"jdmAIBox"
+);
+
+const chatClose =
+document.getElementById(
+"jdmChatClose"
+);
+
+const messages =
+document.getElementById(
+"jdmMessages"
+);
+
+const input =
+document.getElementById(
+"jdmInput"
+);
+
+const sendBtn =
+document.getElementById(
+"jdmSendBtn"
+);
+
+const typing =
+document.getElementById(
+"jdmTyping"
+);
+
+
+function toggleChat(forceState) {
+
+const shouldOpen =
+typeof forceState === "boolean"
+? forceState
+: !chatBox.classList.contains(
+"open"
+);
+
+
+chatBox.classList.toggle(
+"open",
+shouldOpen
+);
+
+
+chatToggle.setAttribute(
+"aria-expanded",
+String(shouldOpen)
+);
+
+
+if (shouldOpen) {
+
+setTimeout(
+function () {
+
+input.focus();
+
+},
+100
+);
+
+}
+
+}
+
+
+chatToggle.addEventListener(
+"click",
+function () {
+
+toggleChat();
+
+}
+);
+
+
+chatClose.addEventListener(
+"click",
+function () {
+
+toggleChat(false);
+
+}
+);
+
+
+function addUserMessage(text) {
+
+const row =
+document.createElement(
+"div"
+);
+
+row.className =
+"jdm-message-row user";
+
+
+const message =
+document.createElement(
+"div"
+);
+
+message.className =
+"jdm-message user";
+
+message.textContent =
+text;
+
+
+row.appendChild(message);
+
+messages.appendChild(row);
+
+messages.scrollTop =
+messages.scrollHeight;
+
+}
+
+
+function addBotMessage(text) {
+
+const row =
+document.createElement(
+"div"
+);
+
+row.className =
+"jdm-message-row";
+
+
+const logo =
+document.createElement(
+"img"
+);
+
+logo.src =
+"/Image/favicon.png";
+
+logo.alt =
+"Jai Digital Marketing AI";
+
+logo.className =
+"jdm-message-avatar";
+
+
+const message =
+document.createElement(
+"div"
+);
+
+message.className =
+"jdm-message";
+
+message.textContent =
+text;
+
+
+row.appendChild(logo);
+
+row.appendChild(message);
+
+messages.appendChild(row);
+
+messages.scrollTop =
+messages.scrollHeight;
+
+}
+
+
+function getReply(text) {
+
+const msg =
+text.toLowerCase();
+
+
+if (
+msg.includes("seo") ||
+msg.includes("search engine")
+) {
+
+return "Jai Digital Marketing provides SEO services including Keyword Research, On-Page SEO, Technical SEO, Off-Page SEO and Local SEO.";
+
+}
+
+
+if (
+msg.includes("google ads") ||
+msg.includes("ppc")
+) {
+
+return "We provide Google Ads services including Search Ads, Display Ads, Performance Max, Remarketing and Conversion Tracking.";
+
+}
+
+
+if (
+msg.includes("facebook") ||
+msg.includes("instagram") ||
+msg.includes("meta ads")
+) {
+
+return "Our Meta Ads services include Lead Generation, Brand Awareness, Retargeting, Audience Targeting and Conversion Campaigns.";
+
+}
+
+
+if (
+msg.includes("website") ||
+msg.includes("web design") ||
+msg.includes("web development")
+) {
+
+return "Yes! Jai Digital Marketing creates modern, responsive and professional business websites and landing pages.";
+
+}
+
+
+if (
+msg.includes("digital marketing") ||
+msg.includes("marketing service")
+) {
+
+return "Our Digital Marketing services include SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing and Website Development.";
+
+}
+
+
+if (
+msg.includes("social media") ||
+msg.includes("smm")
+) {
+
+return "We provide Social Media Marketing services including content planning, creative posts, audience engagement and paid campaigns.";
+
+}
+
+
+if (
+msg.includes("price") ||
+msg.includes("pricing") ||
+msg.includes("cost")
+) {
+
+return "Pricing depends on your business requirements and selected services. Please share your requirements for a suitable plan.";
+
+}
+
+
+if (
+msg.includes("contact") ||
+msg.includes("phone") ||
+msg.includes("number")
+) {
+
+return "You can contact Jai Digital Marketing through the Contact page. Our team will be happy to discuss your requirements.";
+
+}
+
+
+if (
+msg.includes("hello") ||
+msg.includes("hi") ||
+msg.includes("hey")
+) {
+
+return "Hello! 👋 Welcome to Jai Digital Marketing. How can I help you today?";
+
+}
+
+
+return "Thanks for contacting Jai Digital Marketing! Please tell me whether you need SEO, Google Ads, Meta Ads, Social Media Marketing, Website Design or other digital marketing services.";
+
+}
+
+
+function sendMessage() {
+
+const text =
+input.value.trim();
+
+
+if (!text) {
+return;
+}
+
+
+addUserMessage(text);
+
+input.value = "";
+
+typing.style.display =
+"block";
+
+
+messages.scrollTop =
+messages.scrollHeight;
+
+
+setTimeout(
+function () {
+
+typing.style.display =
+"none";
+
+addBotMessage(
+getReply(text)
+);
+
+},
+900
+);
+
+}
+
+
+sendBtn.addEventListener(
+"click",
+sendMessage
+);
+
+
+input.addEventListener(
+"keydown",
+function (event) {
+
+if (
+event.key === "Enter"
+) {
+
+event.preventDefault();
+
+sendMessage();
+
+}
+
+}
+);
+
+
+document
+.querySelectorAll(".jdm-quick-btn")
+.forEach(
+function (button) {
+
+button.addEventListener(
+"click",
+function () {
+
+input.value =
+this.dataset.quick;
+
+sendMessage();
+
+}
+);
+
+}
+);
+
+
+/* =================================================
+ESCAPE KEY
+================================================= */
+
+document.addEventListener(
+"keydown",
+function (event) {
+
+if (
+event.key === "Escape"
+) {
+
+closeGallery();
+
+toggleChat(false);
+
+setMenu(false);
+
+}
+
+}
+);
+
+
+/* =================================================
+INITIAL GALLERY
+================================================= */
+
+filterGallery();
+
+});
+
+</script>
+
+<!--social media start-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@keyframes socialFloat {
+0%, 100% {
+transform: translateX(0);
+}
+50% {
+transform: translateX(-8px);
+}
+}
+
+@keyframes socialPop {
+0% {
+transform: scale(0.7);
+opacity: 0;
+}
+100% {
+transform: scale(1);
+opacity: 1;
+}
+}
+</style>
+
+<div style="position:fixed;right:15px;top:50%;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;">
+
+<a href="https://www.instagram.com/jai_haldunia_2005?stkn=MXZpZTN6MXpjczRqNw==" target="_blank"
+style="width:45px;height:45px;background:#E4405F;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite;transition:0.3s;">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.facebook.com/share/1BKCNLv2ew/?mibextid=wwXIfr" target="_blank"
+style="width:45px;height:45px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.2s;transition:0.3s;">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://snapchat.com/t/QgDLeI08" target="_blank"
+style="width:45px;height:45px;background:#FFFC00;color:#000;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.4s;transition:0.3s;">
+<i class="fab fa-snapchat-ghost"></i>
+</a>
+
+<a href="https://www.youtube.com/@Jaihalduniavlogs" target="_blank"
+style="width:45px;height:45px;background:#FF0000;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.6s;transition:0.3s;">
+<i class="fab fa-youtube"></i>
+</a>
+
+</div>
+
+<script>
+document.querySelectorAll('div[style*="position:fixed"] a').forEach(icon => {
+icon.addEventListener('mouseenter', () => {
+icon.style.transform = 'scale(1.2)';
+});
+
+icon.addEventListener('mouseleave', () => {
+icon.style.transform = 'scale(1)';
+});
+});
+</script>
+<!--social media end-->
+
+
+</body>
+
+</html>

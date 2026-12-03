@@ -1,0 +1,3342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Responsive Web Design Services | Jai Digital Marketing</title>
+
+    <meta name="description"
+          content="Jai Digital Marketing provides responsive web design services, mobile-friendly websites, landing pages and website redesign for businesses.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Jai Haldunia">
+
+    <link rel="canonical"
+          href="https://jaihaldunia.deepaksilaimachine.com/responsive-web-design-services.html">
+
+    <link rel="icon" type="image/png" href="/Image/favicon.png">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <style>
+
+        /* =========================
+           GLOBAL STYLES
+        ========================= */
+
+        :root {
+            --primary: #315eea;
+            --primary-dark: #2348bd;
+            --heading: #172033;
+            --text: #526174;
+            --light-bg: #f6f8fc;
+            --border: #e5eaf2;
+            --white: #ffffff;
+            --green: #25d366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit;
+        }
+
+        button,
+        a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            color: var(--heading);
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        .container-custom {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-light {
+            background: var(--light-bg);
+        }
+
+        .section-heading {
+            max-width: 760px;
+            margin: 0 auto 45px;
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(28px, 4vw, 38px);
+            margin-bottom: 15px;
+        }
+
+        .section-heading p {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .text-primary-custom {
+            color: var(--primary);
+        }
+
+        .btn-primary-custom {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 23px;
+            background: var(--primary);
+            color: var(--white);
+            border: 1px solid var(--primary);
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .btn-primary-custom:hover {
+            background: var(--primary-dark);
+            border-color: var(--primary-dark);
+            color: var(--white);
+        }
+
+        .btn-secondary-custom {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 23px;
+            background: var(--white);
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 700;
+            transition: background 0.2s ease;
+        }
+
+        .btn-secondary-custom:hover {
+            background: #edf2ff;
+            color: var(--primary-dark);
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .main-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        .header-container {
+            max-width: 1320px;
+            min-height: 85px;
+            margin: 0 auto;
+            padding: 10px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .logo img {
+            width: 200px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+        }
+
+        .main-nav > a,
+        .services-link {
+            color: var(--heading);
+            font-size: 14px;
+            font-weight: 700;
+            transition: color 0.2s ease;
+        }
+
+        .main-nav > a:hover,
+        .services-link:hover {
+            color: var(--primary);
+        }
+
+        .services-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 0;
+            border: 0;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        .nav-dropdown {
+            position: relative;
+        }
+
+        .dropdown-menu-custom {
+            display: none;
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 0;
+            min-width: 235px;
+            padding: 8px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            box-shadow: 0 12px 30px rgba(23, 32, 51, 0.10);
+        }
+
+        .dropdown-menu-custom a {
+            display: block;
+            padding: 10px 12px;
+            border-radius: 4px;
+            color: var(--heading);
+            font-size: 14px;
+        }
+
+        .dropdown-menu-custom a:hover {
+            background: var(--light-bg);
+            color: var(--primary);
+        }
+
+        .nav-dropdown:hover .dropdown-menu-custom,
+        .nav-dropdown:focus-within .dropdown-menu-custom,
+        .nav-dropdown.open .dropdown-menu-custom {
+            display: block;
+        }
+
+        .header-cta {
+            padding: 11px 18px;
+            background: var(--primary);
+            color: var(--white) !important;
+            border-radius: 5px;
+        }
+
+        .header-cta:hover {
+            background: var(--primary-dark);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            width: 43px;
+            height: 43px;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            background: var(--white);
+            color: var(--heading);
+            font-size: 21px;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+
+        .hero {
+            padding: 85px 0;
+            background: #f7f9fd;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 20px;
+            padding: 8px 13px;
+            color: var(--primary-dark);
+            background: #edf2ff;
+            border: 1px solid #dce5ff;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            max-width: 650px;
+            margin-bottom: 22px;
+            font-size: clamp(34px, 4.5vw, 53px);
+            letter-spacing: -1.4px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero-description {
+            max-width: 590px;
+            margin-bottom: 27px;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .hero-note {
+            margin-top: 20px;
+            margin-bottom: 0;
+            font-size: 13px;
+            color: #66758a;
+        }
+
+        .hero-image-box {
+            padding: 15px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        .hero-image-box img {
+            width: 100%;
+            aspect-ratio: 5 / 4;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+
+        /* =========================
+           BENEFITS
+        ========================= */
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: var(--white);
+        }
+
+        .benefit-item {
+            padding: 25px 18px;
+            text-align: center;
+            border-right: 1px solid var(--border);
+        }
+
+        .benefit-item:last-child {
+            border-right: 0;
+        }
+
+        .benefit-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 14px;
+            background: #edf2ff;
+            color: var(--primary);
+            border-radius: 6px;
+            font-size: 21px;
+        }
+
+        .benefit-item h3 {
+            margin-bottom: 7px;
+            font-size: 16px;
+        }
+
+        .benefit-item p {
+            margin: 0;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           ABOUT SECTION
+        ========================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .about-image {
+            padding: 14px;
+            background: var(--light-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        .about-image img {
+            width: 100%;
+            aspect-ratio: 5 / 4;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .about-content h2 {
+            margin-bottom: 20px;
+            font-size: clamp(28px, 4vw, 38px);
+        }
+
+        .check-list {
+            list-style: none;
+            padding: 0;
+            margin: 22px 0 28px;
+        }
+
+        .check-list li {
+            position: relative;
+            padding: 7px 0 7px 29px;
+            color: var(--heading);
+        }
+
+        .check-list li::before {
+            content: "\f00c";
+            position: absolute;
+            left: 0;
+            top: 10px;
+            color: var(--primary);
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            padding: 28px;
+            height: 100%;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            transition: border-color 0.2s ease;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary);
+        }
+
+        .service-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            background: #edf2ff;
+            color: var(--primary);
+            font-size: 22px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .service-card p {
+            margin-bottom: 17px;
+            font-size: 14px;
+        }
+
+        .service-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .service-link:hover {
+            color: var(--primary-dark);
+        }
+
+
+        /* =========================
+           WEBSITE EXPERIENCE
+        ========================= */
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .feature-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: var(--white);
+        }
+
+        .feature-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            width: 45px;
+            height: 45px;
+            background: #edf2ff;
+            color: var(--primary);
+            border-radius: 6px;
+            font-size: 19px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .feature-card p {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           PROCESS
+        ========================= */
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .process-card {
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: var(--white);
+        }
+
+        .process-number {
+            margin-bottom: 17px;
+            color: var(--primary);
+            font-size: 30px;
+            font-weight: 800;
+        }
+
+        .process-card h3 {
+            margin-bottom: 12px;
+            font-size: 18px;
+        }
+
+        .process-card p {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           INDUSTRIES
+        ========================= */
+
+        .industry-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .industry-card {
+            padding: 26px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+        }
+
+        .industry-card i {
+            margin-bottom: 16px;
+            color: var(--primary);
+            font-size: 27px;
+        }
+
+        .industry-card h3 {
+            margin-bottom: 10px;
+            font-size: 19px;
+        }
+
+        .industry-card p {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           WHY CHOOSE US
+        ========================= */
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .why-card {
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: var(--white);
+        }
+
+        .why-card h3 {
+            margin-bottom: 12px;
+            font-size: 18px;
+        }
+
+        .why-card p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           FAQ
+        ========================= */
+
+        .faq-list {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 13px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            width: 100%;
+            padding: 19px 20px;
+            background: var(--white);
+            border: 0;
+            color: var(--heading);
+            text-align: left;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .faq-question i {
+            flex-shrink: 0;
+            color: var(--primary);
+            transition: transform 0.2s ease;
+        }
+
+        .faq-question[aria-expanded="true"] {
+            color: var(--primary);
+            background: #f7f9ff;
+        }
+
+        .faq-question[aria-expanded="true"] i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 20px 20px;
+            background: #f7f9ff;
+        }
+
+        .faq-answer p {
+            margin: 0;
+            font-size: 15px;
+        }
+
+        .faq-answer.open {
+            display: block;
+        }
+
+
+        /* =========================
+           CALL TO ACTION
+        ========================= */
+
+        .cta-section {
+            padding: 65px 0;
+        }
+
+        .cta-box {
+            padding: 48px 25px;
+            text-align: center;
+            background: #f0f4ff;
+            border: 1px solid #dce5ff;
+            border-radius: 8px;
+        }
+
+        .cta-box h2 {
+            margin-bottom: 15px;
+            font-size: clamp(26px, 4vw, 36px);
+        }
+
+        .cta-box p {
+            max-width: 690px;
+            margin: 0 auto 25px;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 25px;
+        }
+
+        .contact-panel,
+        .form-panel {
+            padding: 30px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+        }
+
+        .contact-panel h3,
+        .form-panel h3 {
+            margin-bottom: 18px;
+            font-size: 23px;
+        }
+
+        .contact-panel p {
+            font-size: 14px;
+        }
+
+        .contact-detail {
+            margin-top: 24px;
+        }
+
+        .contact-detail i {
+            margin-right: 9px;
+            color: var(--primary);
+        }
+
+        .contact-detail strong {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--heading);
+        }
+
+        .contact-detail a {
+            color: var(--primary);
+            overflow-wrap: anywhere;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .form-field {
+            min-width: 0;
+        }
+
+        .form-field.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-field label {
+            display: block;
+            margin-bottom: 7px;
+            color: var(--heading);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+            width: 100%;
+            padding: 12px 13px;
+            background: var(--white);
+            border: 1px solid #dce2eb;
+            border-radius: 5px;
+            color: var(--heading);
+            outline: none;
+        }
+
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(49, 94, 234, 0.1);
+        }
+
+        .form-field textarea {
+            min-height: 125px;
+            resize: vertical;
+        }
+
+        .form-status {
+            margin-top: 14px;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .main-footer {
+            padding: 55px 0 20px;
+            background: #172033;
+            color: #d9e1ee;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 35px;
+        }
+
+        .footer-brand {
+            display: inline-block;
+            margin-bottom: 15px;
+            color: var(--white);
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        .footer-brand span {
+            color: #8eafff;
+        }
+
+        .footer-about {
+            max-width: 350px;
+            font-size: 14px;
+            color: #d9e1ee;
+        }
+
+        .footer-heading {
+            margin-bottom: 17px;
+            color: var(--white);
+            font-size: 17px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #d9e1ee;
+            font-size: 14px;
+        }
+
+        .footer-links a:hover {
+            color: #8eafff;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            margin-top: 35px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.16);
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           WHATSAPP BUTTON
+        ========================= */
+
+        .whatsapp-button {
+            position: fixed;
+            left: 20px;
+            bottom: 20px;
+            z-index: 1100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 55px;
+            height: 55px;
+            background: var(--green);
+            color: var(--white);
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            font-size: 28px;
+            transition: transform 0.2s ease;
+        }
+
+        .whatsapp-button:hover {
+            color: var(--white);
+            transform: scale(1.06);
+        }
+
+
+        /* =========================
+           SOCIAL MEDIA BUTTONS
+        ========================= */
+
+        .social-sidebar {
+            position: fixed;
+            top: 50%;
+            right: 15px;
+            z-index: 1100;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            transform: translateY(-50%);
+        }
+
+        .social-sidebar a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 18px;
+            transition: transform 0.2s ease;
+        }
+
+        .social-sidebar a:hover {
+            transform: scale(1.1);
+        }
+
+        .social-instagram {
+            background: #e4405f;
+        }
+
+        .social-facebook {
+            background: #1877f2;
+        }
+
+        .social-snapchat {
+            background: #fffc00;
+            color: #111 !important;
+        }
+
+        .social-youtube {
+            background: #ff0000;
+        }
+
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 1050px) {
+
+            .header-container {
+                padding: 10px 20px;
+            }
+
+            .main-nav {
+                gap: 15px;
+            }
+
+            .logo img {
+                width: 175px;
+            }
+
+            .hero-grid,
+            .about-grid {
+                gap: 35px;
+            }
+
+            .services-grid,
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 800px) {
+
+            html {
+                scroll-padding-top: 80px;
+            }
+
+            .header-container {
+                min-height: 75px;
+            }
+
+            .logo img {
+                width: 170px;
+                height: 55px;
+            }
+
+            .mobile-menu-btn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .main-nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                max-height: calc(100vh - 80px);
+                overflow-y: auto;
+                padding: 15px 22px 22px;
+                background: var(--white);
+                border-top: 1px solid var(--border);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+                align-items: stretch;
+                gap: 0;
+            }
+
+            .main-nav.open {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .main-nav > a {
+                display: block;
+                padding: 12px 0;
+            }
+
+            .services-link {
+                width: 100%;
+                justify-content: space-between;
+                padding: 12px 0;
+            }
+
+            .dropdown-menu-custom {
+                position: static;
+                display: none;
+                min-width: 0;
+                margin: 5px 0 10px;
+                border: 1px solid var(--border);
+                box-shadow: none;
+            }
+
+            .nav-dropdown.open .dropdown-menu-custom {
+                display: block;
+            }
+
+            .header-cta {
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero-grid,
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image-box {
+                max-width: 620px;
+            }
+
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .benefit-item:nth-child(2) {
+                border-right: 0;
+            }
+
+            .benefit-item:nth-child(1),
+            .benefit-item:nth-child(2) {
+                border-bottom: 1px solid var(--border);
+            }
+
+            .industry-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 65px 0;
+            }
+
+        }
+
+        @media (max-width: 520px) {
+
+            body {
+                font-size: 15px;
+            }
+
+            .container-custom {
+                width: calc(100% - 30px);
+            }
+
+            .hero h1 {
+                font-size: 35px;
+                letter-spacing: -0.8px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons a {
+                width: 100%;
+            }
+
+            .services-grid,
+            .why-grid,
+            .feature-grid,
+            .process-grid,
+            .industry-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .benefit-item {
+                padding: 20px 10px;
+            }
+
+            .benefit-item h3 {
+                font-size: 14px;
+            }
+
+            .service-card,
+            .process-card,
+            .industry-card,
+            .why-card {
+                padding: 23px;
+            }
+
+            .feature-card {
+                padding: 20px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-field.full {
+                grid-column: auto;
+            }
+
+            .contact-panel,
+            .form-panel {
+                padding: 23px 18px;
+            }
+
+            .cta-box {
+                padding: 35px 18px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .social-sidebar {
+                right: 8px;
+                gap: 7px;
+            }
+
+            .social-sidebar a {
+                width: 35px;
+                height: 35px;
+                font-size: 15px;
+            }
+
+            .whatsapp-button {
+                left: 12px;
+                bottom: 12px;
+                width: 50px;
+                height: 50px;
+                font-size: 25px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+        }
+
+    </style>
+
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Responsive Web Design Services",
+        "serviceType": "Responsive Website Design",
+        "url": "https://jaihaldunia.deepaksilaimachine.com/responsive-web-design-services.html",
+        "description": "Responsive website design services for mobile-friendly business websites, landing pages and website redesign.",
+        "provider": {
+            "@type": "ProfessionalService",
+            "name": "Jai Digital Marketing",
+            "url": "https://jaihaldunia.deepaksilaimachine.com/"
+        },
+        "areaServed": {
+            "@type": "Country",
+            "name": "India"
+        }
+    }
+
+    </script>
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER START
+    ========================= -->
+
+    <header class="main-header">
+
+        <div class="header-container">
+
+            <a href="index.html"
+               class="logo"
+               aria-label="Jai Digital Marketing Home">
+
+                <img src="Image/jai-haldunia-logo.jpeg"
+                     alt="Jai Digital Marketing Logo"
+                     width="200"
+                     height="65">
+
+            </a>
+
+
+            <button class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-controls="mainNav"
+                    aria-expanded="false">
+
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+
+            </button>
+
+
+            <nav class="main-nav"
+                 id="mainNav"
+                 aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About</a>
+
+                <a href="services.html">Services</a>
+
+                <a href="career.html">Career</a>
+
+                <a href="blog.html">Blog</a>
+
+                <a href="contact.html">Contact</a>
+
+                <a href="#contact" class="header-cta">
+                    Let's Talk
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- HEADER END -->
+
+
+    <main>
+
+
+        <!-- =========================
+             HERO SECTION
+        ========================= -->
+
+        <section class="hero">
+
+            <div class="container-custom">
+
+                <div class="hero-grid">
+
+                    <div class="hero-content">
+
+                        <span class="hero-label">
+                            <i class="fa-solid fa-laptop-code"
+                               aria-hidden="true"></i>
+                            Responsive Web Design Services
+                        </span>
+
+
+                        <h1>
+                            Responsive Web Design Services for
+                            <span>Modern Businesses</span>
+                        </h1>
+
+
+                        <p class="hero-description">
+                            Jai Digital Marketing creates responsive,
+                            mobile-friendly websites that work across
+                            smartphones, tablets, laptops and desktop
+                            computers. Give your visitors a clear browsing
+                            experience with a website designed around your
+                            business goals.
+                        </p>
+
+
+                        <div class="hero-buttons">
+
+                            <a href="#contact"
+                               class="btn-primary-custom">
+
+                                Get a Consultation
+
+                                <i class="fa-solid fa-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+
+                            <a href="#services"
+                               class="btn-secondary-custom">
+
+                                Explore Services
+
+                            </a>
+
+                        </div>
+
+
+                        <p class="hero-note">
+                            Responsive layouts, clear navigation and
+                            SEO-aware website structure.
+                        </p>
+
+                    </div>
+
+
+                    <div class="hero-image-box">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80"
+                            alt="Professional website displayed on a computer"
+                            width="1000"
+                            height="800"
+                            fetchpriority="high">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HERO SECTION END -->
+
+
+        <!-- =========================
+             BENEFITS SECTION
+        ========================= -->
+
+        <section class="section">
+
+            <div class="container-custom">
+
+                <div class="benefits-grid">
+
+                    <div class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-mobile-screen-button"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Mobile-Friendly</h3>
+
+                        <p>
+                            Layouts designed for different screen sizes.
+                        </p>
+
+                    </div>
+
+
+                    <div class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-compass"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Easy Navigation</h3>
+
+                        <p>
+                            Clear menus and accessible page sections.
+                        </p>
+
+                    </div>
+
+
+                    <div class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-magnifying-glass"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>SEO-Aware Structure</h3>
+
+                        <p>
+                            Organized headings and descriptive links.
+                        </p>
+
+                    </div>
+
+
+                    <div class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-laptop"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Desktop Compatible</h3>
+
+                        <p>
+                            Responsive layouts for larger displays.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT SECTION
+        ========================= -->
+
+        <section class="section section-light" id="about">
+
+            <div class="container-custom">
+
+                <div class="about-grid">
+
+                    <div class="about-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80"
+                            alt="Website development workspace"
+                            width="1000"
+                            height="800"
+                            loading="lazy">
+
+                    </div>
+
+
+                    <div class="about-content">
+
+                        <span class="section-label">
+                            About Our Service
+                        </span>
+
+                        <h2>
+                            Build a Better Website Experience on Every Screen
+                        </h2>
+
+                        <p>
+                            A business website should help visitors
+                            understand your services, find important
+                            information and contact your company easily.
+                        </p>
+
+                        <p>
+                            Our responsive web design approach focuses
+                            on readable content, practical navigation,
+                            consistent layouts and mobile usability.
+                        </p>
+
+
+                        <ul class="check-list">
+
+                            <li>
+                                Responsive mobile and desktop layouts
+                            </li>
+
+                            <li>
+                                Clear website navigation
+                            </li>
+
+                            <li>
+                                Structured headings and page content
+                            </li>
+
+                            <li>
+                                Contact forms and enquiry buttons
+                            </li>
+
+                            <li>
+                                Image optimization considerations
+                            </li>
+
+                        </ul>
+
+
+                        <a href="#contact"
+                           class="btn-primary-custom">
+
+                            Discuss Your Website
+
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SERVICES SECTION
+        ========================= -->
+
+        <section class="section" id="services">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Our Services
+                    </span>
+
+                    <h2>
+                        Responsive Website Solutions for Your Business
+                    </h2>
+
+                    <p>
+                        Explore website design services for businesses
+                        that need a professional online presence and a
+                        user-friendly website experience.
+                    </p>
+
+                </div>
+
+
+                <div class="services-grid">
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-mobile-screen"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Mobile-Friendly Website Design</h3>
+
+                        <p>
+                            Create website layouts that adapt to mobile
+                            screens and help visitors navigate content
+                            on smaller devices.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Discuss Service
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-desktop"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Business Website Design</h3>
+
+                        <p>
+                            Present your company, services, business
+                            information and contact details through
+                            a clear website structure.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Discuss Service
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-magnifying-glass"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>SEO-Friendly Website Structure</h3>
+
+                        <p>
+                            Organize page titles, headings, descriptions
+                            and internal links to help search engines
+                            understand your website content.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Discuss Service
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-window-maximize"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Landing Page Design</h3>
+
+                        <p>
+                            Build focused landing pages for individual
+                            services, marketing campaigns and business
+                            enquiries.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Discuss Service
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-rotate"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Website Redesign</h3>
+
+                        <p>
+                            Improve an existing website's layout,
+                            navigation, content presentation and
+                            responsive behavior.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Discuss Service
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+                        </a>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-cart-shopping"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>E-Commerce Website Design</h3>
+
+                        <p>
+                            Organize product pages, category navigation,
+                            product information and shopping-related
+                            website sections.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Discuss Service
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+                        </a>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURES SECTION
+        ========================= -->
+
+        <section class="section section-light" id="features">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Website Features
+                    </span>
+
+                    <h2>
+                        A Better Website Experience on Every Screen
+                    </h2>
+
+                    <p>
+                        Good website design makes content easy to read,
+                        important links easy to find and business
+                        information easy to understand.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-grid">
+
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-tablet-screen-button"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>Responsive Layouts</h3>
+
+                            <p>
+                                Flexible page layouts that adjust to
+                                different device widths and orientations.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-palette"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>Clear Interface</h3>
+
+                            <p>
+                                Consistent typography, spacing and
+                                colors to support readable content.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-link"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>Easy Navigation</h3>
+
+                            <p>
+                                Helpful menus and internal links that
+                                connect visitors to relevant pages.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-gauge-high"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>Performance Awareness</h3>
+
+                            <p>
+                                Avoid unnecessary effects and optimize
+                                images and page resources where possible.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-heading"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>Organized Content</h3>
+
+                            <p>
+                                Use clear headings, useful paragraphs
+                                and descriptive links for visitors.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-envelope"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>Contact Options</h3>
+
+                            <p>
+                                Provide accessible enquiry forms and
+                                contact information for potential clients.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROCESS SECTION
+        ========================= -->
+
+        <section class="section" id="process">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Our Process
+                    </span>
+
+                    <h2>
+                        How We Build Your Responsive Website
+                    </h2>
+
+                    <p>
+                        A structured website project helps organize
+                        requirements, design, development and testing.
+                    </p>
+
+                </div>
+
+
+                <div class="process-grid">
+
+
+                    <div class="process-card">
+
+                        <div class="process-number">01</div>
+
+                        <h3>Discovery and Planning</h3>
+
+                        <p>
+                            Understand your business, audience, required
+                            pages and website objectives.
+                        </p>
+
+                    </div>
+
+
+                    <div class="process-card">
+
+                        <div class="process-number">02</div>
+
+                        <h3>Design and Development</h3>
+
+                        <p>
+                            Build the page structure, navigation,
+                            responsive layouts and required components.
+                        </p>
+
+                    </div>
+
+
+                    <div class="process-card">
+
+                        <div class="process-number">03</div>
+
+                        <h3>Testing and Review</h3>
+
+                        <p>
+                            Check page layouts, mobile usability,
+                            links, forms and important website elements.
+                        </p>
+
+                    </div>
+
+
+                    <div class="process-card">
+
+                        <div class="process-number">04</div>
+
+                        <h3>Launch and Updates</h3>
+
+                        <p>
+                            Publish the approved website and update
+                            content as your business requirements change.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             INDUSTRIES SECTION
+        ========================= -->
+
+        <section class="section section-light" id="industries">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Industries
+                    </span>
+
+                    <h2>
+                        Responsive Design for Different Industries
+                    </h2>
+
+                    <p>
+                        Website structure and content should reflect
+                        the needs of your business and customers.
+                    </p>
+
+                </div>
+
+
+                <div class="industry-grid">
+
+
+                    <article class="industry-card">
+
+                        <i class="fa-solid fa-building"
+                           aria-hidden="true"></i>
+
+                        <h3>Business Websites</h3>
+
+                        <p>
+                            Present company information, services,
+                            business details and enquiry options.
+                        </p>
+
+                    </article>
+
+
+                    <article class="industry-card">
+
+                        <i class="fa-solid fa-cart-shopping"
+                           aria-hidden="true"></i>
+
+                        <h3>Online Stores</h3>
+
+                        <p>
+                            Organize products, categories, product
+                            details and shopping information.
+                        </p>
+
+                    </article>
+
+
+                    <article class="industry-card">
+
+                        <i class="fa-solid fa-bullhorn"
+                           aria-hidden="true"></i>
+
+                        <h3>Marketing Landing Pages</h3>
+
+                        <p>
+                            Explain a particular service or offer
+                            and guide visitors toward an enquiry.
+                        </p>
+
+                    </article>
+
+
+                    <article class="industry-card">
+
+                        <i class="fa-solid fa-user-tie"
+                           aria-hidden="true"></i>
+
+                        <h3>Professional Services</h3>
+
+                        <p>
+                            Present expertise, service information,
+                            business credentials and contact details.
+                        </p>
+
+                    </article>
+
+
+                    <article class="industry-card">
+
+                        <i class="fa-solid fa-house"
+                           aria-hidden="true"></i>
+
+                        <h3>Real Estate Websites</h3>
+
+                        <p>
+                            Organize property listings, project
+                            information and customer enquiries.
+                        </p>
+
+                    </article>
+
+
+                    <article class="industry-card">
+
+                        <i class="fa-solid fa-briefcase"
+                           aria-hidden="true"></i>
+
+                        <h3>Portfolio Websites</h3>
+
+                        <p>
+                            Present projects, work samples, experience
+                            and professional contact information.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             WHY CHOOSE US
+        ========================= -->
+
+        <section class="section" id="why-us">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Why Choose Us
+                    </span>
+
+                    <h2>
+                        A Practical Approach to Website Design
+                    </h2>
+
+                    <p>
+                        Focus on a website that is useful to visitors
+                        and aligned with your business requirements.
+                    </p>
+
+                </div>
+
+
+                <div class="why-grid">
+
+
+                    <div class="why-card">
+
+                        <h3>Business-Focused Design</h3>
+
+                        <p>
+                            Present your products and services clearly
+                            so visitors can understand your offering.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <h3>Responsive Development</h3>
+
+                        <p>
+                            Use flexible layouts and responsive
+                            components for different screen sizes.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <h3>SEO-Aware Structure</h3>
+
+                        <p>
+                            Organize page titles, headings, content
+                            and internal links appropriately.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <h3>Clear Communication</h3>
+
+                        <p>
+                            Use readable language and logical sections
+                            to explain your business services.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <h3>Simple Navigation</h3>
+
+                        <p>
+                            Help users reach important pages without
+                            navigating through unnecessary steps.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <h3>Performance Considerations</h3>
+
+                        <p>
+                            Keep the layout simple and optimize images
+                            and external resources where possible.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FAQ SECTION
+        ========================= -->
+
+        <section class="section section-light" id="faq">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Frequently Asked Questions
+                    </span>
+
+                    <h2>
+                        Responsive Web Design FAQs
+                    </h2>
+
+                    <p>
+                        Answers to common questions about responsive
+                        website design and website usability.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-list">
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                What is responsive web design?
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+
+                            <p>
+                                Responsive web design allows a website's
+                                layout and content to adapt to different
+                                screen sizes, including smartphones,
+                                tablets, laptops and desktop computers.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Why is mobile-friendly website design important?
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+
+                            <p>
+                                Mobile-friendly design helps visitors
+                                read content, navigate pages and use
+                                website features on smaller screens.
+                                It also supports a better overall
+                                mobile browsing experience.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Does responsive web design help SEO?
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+
+                            <p>
+                                Responsive design supports mobile
+                                usability. Search visibility also
+                                depends on useful content, technical
+                                accessibility, website performance,
+                                relevance and other ranking factors.
+                                Responsive design alone does not
+                                guarantee higher Google rankings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Can you redesign an existing website?
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+
+                            <p>
+                                An existing website can be redesigned
+                                to improve its layout, mobile usability,
+                                navigation, readability and content
+                                organization. The project scope depends
+                                on your current website.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                How do I request a website design quote?
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+
+                            <p>
+                                Complete the enquiry form below with
+                                your contact information, preferred
+                                service and project requirements.
+                                You can also contact us through
+                                WhatsApp to discuss your project.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="faq-item">
+
+                        <button class="faq-question"
+                                type="button"
+                                aria-expanded="false">
+
+                            <span>
+                                Does a new website guarantee Google ranking?
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <div class="faq-answer">
+
+                            <p>
+                                No. Website design is only one part
+                                of an SEO strategy. Search performance
+                                depends on content quality, technical
+                                SEO, competition, relevance and other
+                                factors. No ranking position can be
+                                guaranteed.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CALL TO ACTION
+        ========================= -->
+
+        <section class="cta-section">
+
+            <div class="container-custom">
+
+                <div class="cta-box">
+
+                    <span class="section-label">
+                        Start Your Project
+                    </span>
+
+                    <h2>
+                        Let's Discuss Your Website Project
+                    </h2>
+
+                    <p>
+                        Tell us about your business, website requirements
+                        and design preferences. We can discuss a suitable
+                        approach for your project.
+                    </p>
+
+                    <a href="#contact"
+                       class="btn-primary-custom">
+
+                        Send an Enquiry
+
+                        <i class="fa-solid fa-arrow-right"
+                           aria-hidden="true"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT SECTION
+        ========================= -->
+
+        <section class="section section-light" id="contact">
+
+            <div class="container-custom">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        Contact Us
+                    </span>
+
+                    <h2>
+                        Send Your Website Enquiry
+                    </h2>
+
+                    <p>
+                        Share your project requirements to discuss
+                        responsive web design services.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+
+                    <!-- Contact Information -->
+
+                    <div class="contact-panel">
+
+                        <h3>Jai Digital Marketing</h3>
+
+                        <p>
+                            We help businesses plan website design,
+                            responsive layouts and digital marketing
+                            requirements.
+                        </p>
+
+
+                        <div class="contact-detail">
+
+                            <strong>
+                                <i class="fa-solid fa-globe"
+                                   aria-hidden="true"></i>
+                                Website
+                            </strong>
+
+                            <a href="https://jaihaldunia.deepaksilaimachine.com/">
+                                jaihaldunia.deepaksilaimachine.com
+                            </a>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <strong>
+                                <i class="fa-solid fa-laptop-code"
+                                   aria-hidden="true"></i>
+                                Website Services
+                            </strong>
+
+                            <p>
+                                Responsive Web Design, Website
+                                Development, Landing Pages and SEO.
+                            </p>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <strong>
+                                <i class="fa-brands fa-whatsapp"
+                                   aria-hidden="true"></i>
+                                WhatsApp
+                            </strong>
+
+                            <a href="https://wa.me/919352588346"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                Chat with us
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Contact Form -->
+
+                    <div class="form-panel">
+
+                        <h3>Tell Us About Your Project</h3>
+
+                        <form id="contactForm">
+
+                            <div class="form-grid">
+
+
+                                <div class="form-field">
+
+                                    <label for="name">
+                                        Full Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        placeholder="Enter your name"
+                                        autocomplete="name"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-field">
+
+                                    <label for="email">
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="Enter your email"
+                                        autocomplete="email"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-field">
+
+                                    <label for="phone">
+                                        Phone Number
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        placeholder="Enter your phone number"
+                                        autocomplete="tel">
+
+                                </div>
+
+
+                                <div class="form-field">
+
+                                    <label for="service">
+                                        Select Service
+                                    </label>
+
+                                    <select
+                                        id="service"
+                                        name="service"
+                                        required>
+
+                                        <option value="">
+                                            Select a service
+                                        </option>
+
+                                        <option value="Responsive Web Design">
+                                            Responsive Web Design
+                                        </option>
+
+                                        <option value="Business Website Design">
+                                            Business Website Design
+                                        </option>
+
+                                        <option value="Website Development">
+                                            Website Development
+                                        </option>
+
+                                        <option value="SEO Services">
+                                            SEO Services
+                                        </option>
+
+                                        <option value="Landing Page Design">
+                                            Landing Page Design
+                                        </option>
+
+                                        <option value="Website Redesign">
+                                            Website Redesign
+                                        </option>
+
+                                        <option value="Other">
+                                            Other
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="form-field full">
+
+                                    <label for="message">
+                                        Project Details
+                                    </label>
+
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        placeholder="Describe your website requirements"
+                                        required></textarea>
+
+                                </div>
+
+
+                                <div class="form-field full">
+
+                                    <button
+                                        type="submit"
+                                        class="btn-primary-custom">
+
+                                        Send Enquiry on WhatsApp
+
+                                        <i class="fa-brands fa-whatsapp"
+                                           aria-hidden="true"></i>
+
+                                    </button>
+
+                                    <p class="form-status"
+                                       id="formStatus"
+                                       role="status"
+                                       aria-live="polite"></p>
+
+                                </div>
+
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="main-footer">
+
+        <div class="container-custom">
+
+            <div class="footer-grid">
+
+
+                <div>
+
+                   
+<img
+src="/Image/jai-haldunia-logo.jpeg"
+alt="Jai Digital Marketing"
+style="width:300px; height:100px; object-fit: contain; display: block;"
+>
+
+                    <p class="footer-about">
+                        Responsive website design and digital marketing
+                        services for businesses looking to build a
+                        useful and professional online presence.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h3 class="footer-heading">
+                        Company
+                    </h3>
+
+                    <ul class="footer-links">
+
+                
+<li>
+<a href="digital-marketing.html">Digital Marketing</a>
+</li>
+
+<li>
+<a href="team.html">Team</a>
+</li>
+
+<li>
+<a href="testimonial.html">Testimonial</a>
+</li>
+<li>
+<a href="pricing.html">Pricing</a>
+</li>
+
+<li>
+<a href="faq.html">Faq</a>
+</li>
+
+<li>
+<a href="sitemap.html">Sitemap</a>
+</li>
+
+                    </ul>
+
+                </div>
+
+
+                <div>
+
+                    <h3 class="footer-heading">
+                        Services
+                    </h3>
+
+                    <ul class="footer-links">
+
+                   
+<li>
+<a href="solutions.html">Solutions</a>
+</li>
+
+<li>
+<a href="industries.html">Industries</a>
+</li>
+
+<li>
+<a href="case-study.html">Case Study</a>
+</li>
+
+<li> <a href="privacy-policy.html">Privacy Policy</a>
+</li>
+
+<li> <a href="terms-%26-condition.html">Terms and Condition</a>
+</li>
+
+<li> <a href="canva-design-services.html">Canva Design Service</a></li>
+
+
+
+                    </ul>
+
+                </div>
+
+
+                <div>
+
+                    <h3 class="footer-heading">
+                        Quick Links
+                    </h3>
+
+                    <ul class="footer-links">
+
+                 
+<li>
+<a href="projects.html">Projects</a>
+</li>
+
+<li>
+<a href="clients.html">Clients</a>
+</li>
+
+<li>
+<a href="features.html">Features</a>
+</li>
+
+<li>
+<a href="gallery.html">Gallery</a>
+</li>
+
+<li>
+<a href="products.html">Products</a>
+</li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    Jai Digital Marketing. All rights reserved.
+                </p>
+
+                <p>
+                    Responsive Web Design Services
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         WHATSAPP FLOATING BUTTON
+    ========================= -->
+
+    <a class="whatsapp-button"
+       href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20responsive%20web%20design%20services."
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contact Jai Digital Marketing on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"
+           aria-hidden="true"></i>
+
+    </a>
+
+
+    <!-- =========================
+         SOCIAL MEDIA BUTTONS
+    ========================= -->
+
+    <div class="social-sidebar"
+         aria-label="Social media links">
+
+        <a class="social-instagram"
+           href="https://www.instagram.com/jai_haldunia_2005/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Instagram">
+
+            <i class="fa-brands fa-instagram"
+               aria-hidden="true"></i>
+
+        </a>
+
+
+        <a class="social-facebook"
+           href="https://www.facebook.com/share/1BKCNLv2ew/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Facebook">
+
+            <i class="fa-brands fa-facebook-f"
+               aria-hidden="true"></i>
+
+        </a>
+
+
+        <a class="social-snapchat"
+           href="https://snapchat.com/t/QgDLeI08"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Snapchat">
+
+            <i class="fa-brands fa-snapchat"
+               aria-hidden="true"></i>
+
+        </a>
+
+
+        <a class="social-youtube"
+           href="https://www.youtube.com/@Jaihalduniavlogs"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="YouTube">
+
+            <i class="fa-brands fa-youtube"
+               aria-hidden="true"></i>
+
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            /* -------------------------
+               CURRENT YEAR
+            ------------------------- */
+
+            const yearElement =
+                document.getElementById("currentYear");
+
+            if (yearElement) {
+                yearElement.textContent =
+                    new Date().getFullYear();
+            }
+
+
+            /* -------------------------
+               MOBILE NAVIGATION
+            ------------------------- */
+
+            const mobileMenuBtn =
+                document.getElementById("mobileMenuBtn");
+
+            const mainNav =
+                document.getElementById("mainNav");
+
+            if (mobileMenuBtn && mainNav) {
+
+                mobileMenuBtn.addEventListener("click", function () {
+
+                    const isOpen =
+                        mainNav.classList.toggle("open");
+
+                    mobileMenuBtn.setAttribute(
+                        "aria-expanded",
+                        String(isOpen)
+                    );
+
+                    mobileMenuBtn.setAttribute(
+                        "aria-label",
+                        isOpen
+                            ? "Close navigation menu"
+                            : "Open navigation menu"
+                    );
+
+                    const icon =
+                        mobileMenuBtn.querySelector("i");
+
+                    if (icon) {
+
+                        icon.classList.toggle(
+                            "fa-bars",
+                            !isOpen
+                        );
+
+                        icon.classList.toggle(
+                            "fa-xmark",
+                            isOpen
+                        );
+
+                    }
+
+                });
+
+
+                mainNav.querySelectorAll("a").forEach(function (link) {
+
+                    link.addEventListener("click", function () {
+
+                        if (window.innerWidth <= 800) {
+
+                            mainNav.classList.remove("open");
+
+                            mobileMenuBtn.setAttribute(
+                                "aria-expanded",
+                                "false"
+                            );
+
+                            const icon =
+                                mobileMenuBtn.querySelector("i");
+
+                            if (icon) {
+                                icon.classList.remove("fa-xmark");
+                                icon.classList.add("fa-bars");
+                            }
+
+                        }
+
+                    });
+
+                });
+
+
+                window.addEventListener("resize", function () {
+
+                    if (window.innerWidth > 800) {
+
+                        mainNav.classList.remove("open");
+
+                        mobileMenuBtn.setAttribute(
+                            "aria-expanded",
+                            "false"
+                        );
+
+                    }
+
+                });
+
+            }
+
+
+            /* -------------------------
+               MOBILE SERVICES DROPDOWN
+            ------------------------- */
+
+            const servicesDropdown =
+                document.getElementById("servicesDropdown");
+
+            const servicesDropdownBtn =
+                document.getElementById("servicesDropdownBtn");
+
+            if (servicesDropdown && servicesDropdownBtn) {
+
+                servicesDropdownBtn.addEventListener(
+                    "click",
+                    function () {
+
+                        const isOpen =
+                            servicesDropdown.classList.toggle("open");
+
+                        servicesDropdownBtn.setAttribute(
+                            "aria-expanded",
+                            String(isOpen)
+                        );
+
+                    }
+                );
+
+            }
+
+
+            /* -------------------------
+               FAQ ACCORDION
+            ------------------------- */
+
+            const faqQuestions =
+                document.querySelectorAll(".faq-question");
+
+            faqQuestions.forEach(function (question) {
+
+                question.addEventListener("click", function () {
+
+                    const currentAnswer =
+                        question.nextElementSibling;
+
+                    const wasOpen =
+                        question.getAttribute("aria-expanded") === "true";
+
+
+                    faqQuestions.forEach(function (otherQuestion) {
+
+                        otherQuestion.setAttribute(
+                            "aria-expanded",
+                            "false"
+                        );
+
+                        const otherAnswer =
+                            otherQuestion.nextElementSibling;
+
+                        if (otherAnswer) {
+                            otherAnswer.classList.remove("open");
+                        }
+
+                    });
+
+
+                    if (!wasOpen && currentAnswer) {
+
+                        question.setAttribute(
+                            "aria-expanded",
+                            "true"
+                        );
+
+                        currentAnswer.classList.add("open");
+
+                    }
+
+                });
+
+            });
+
+
+            /* -------------------------
+               CONTACT FORM
+               SENDS ENQUIRY TO WHATSAPP
+            ------------------------- */
+
+            const contactForm =
+                document.getElementById("contactForm");
+
+            const formStatus =
+                document.getElementById("formStatus");
+
+            if (contactForm) {
+
+                contactForm.addEventListener(
+                    "submit",
+                    function (event) {
+
+                        event.preventDefault();
+
+                        if (!contactForm.checkValidity()) {
+
+                            contactForm.reportValidity();
+
+                            return;
+
+                        }
+
+
+                        const name =
+                            document.getElementById("name").value.trim();
+
+                        const email =
+                            document.getElementById("email").value.trim();
+
+                        const phone =
+                            document.getElementById("phone").value.trim();
+
+                        const service =
+                            document.getElementById("service").value;
+
+                        const message =
+                            document.getElementById("message").value.trim();
+
+
+                        const whatsappMessage =
+                            "Hello Jai Digital Marketing!" + "\n\n" +
+                            "Website Enquiry" + "\n" +
+                            "Name: " + name + "\n" +
+                            "Email: " + email + "\n" +
+                            "Phone: " + (phone || "Not provided") + "\n" +
+                            "Service: " + service + "\n" +
+                            "Project Details: " + message;
+
+
+                        const whatsappURL =
+                            "https://wa.me/919352588346?text=" +
+                            encodeURIComponent(whatsappMessage);
+
+
+                        if (formStatus) {
+
+                            formStatus.textContent =
+                                "Opening WhatsApp with your enquiry details.";
+
+                        }
+
+
+                        window.open(
+                            whatsappURL,
+                            "_blank",
+                            "noopener,noreferrer"
+                        );
+
+                    }
+                );
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

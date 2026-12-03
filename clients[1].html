@@ -1,0 +1,2906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= SEO META TAGS ================= -->
+    <title>Customer Relationship Management | CRM Strategies &amp; Solutions</title>
+
+    <meta name="description"
+        content="Enhance customer relation management, customer interaction management, and customer service to improve engagement, loyalty, satisfaction, and business growth.">
+
+    <meta name="keywords"
+        content="customer relation management, customer interaction management, customer service">
+
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="content-language" content="en">
+    <meta name="author" content="Jai Haldunia">
+    <meta name="publisher" content="Jai Haldunia">
+    <meta name="theme-color" content="#5b35d5">
+
+    <!-- Open Graph -->
+    <meta property="og:title"
+        content="Customer Relationship Management | CRM Strategies &amp; Solutions">
+
+    <meta property="og:description"
+        content="Enhance customer relation management, customer interaction management, and customer service to improve engagement, loyalty, satisfaction, and business growth.">
+
+    <meta property="og:type" content="website">
+
+    <!-- Twitter -->
+    <meta name="twitter:title"
+        content="Customer Relationship Management | CRM Strategies &amp; Solutions">
+
+    <meta name="twitter:description"
+        content="Enhance customer relation management, customer interaction management, and customer service to improve engagement, loyalty, satisfaction, and business growth.">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="/Image/favicon.png">
+
+<!--google analytics start-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7ZHVX3TNV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-K7ZHVX3TNV');
+</script>
+
+<!--google analytics end-->
+
+    <!-- ================= CSS ================= -->
+    <style>
+
+        /* ================= RESET ================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f8fc;
+            color: #111827;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input {
+            font: inherit;
+        }
+
+
+        /* ================= CONTAINER ================= */
+
+        .container {
+            width: min(1200px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* ================= HEADER ================= */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid #e5e7eb;
+            transition: 0.3s ease;
+        }
+
+        header.scrolled {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            padding: 12px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .header-logo {
+            width: 220px;
+            height: 72px;
+            object-fit: contain;
+            display: block;
+        }
+
+
+        /* ================= NAVIGATION ================= */
+
+        .nav-links ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #374151;
+            position: relative;
+            padding: 8px 0;
+            transition: 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            left: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, #5b35d5, #2563eb);
+            transition: 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #5b35d5;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-btn {
+            display: none;
+            width: 44px;
+            height: 44px;
+            border: 0;
+            border-radius: 10px;
+            background: #f3f4f6;
+            color: #111827;
+            font-size: 25px;
+            cursor: pointer;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+            position: relative;
+            min-height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #5b35d5, #2563eb);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 80px 25px;
+            position: relative;
+            z-index: 2;
+            animation: fadeDown 1s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 6vw, 60px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #eef2ff;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            margin-top: 30px;
+            background: white;
+            color: #4f32c5;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+
+        /* ================= HERO CIRCLES ================= */
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            animation: floating 5s infinite ease-in-out;
+        }
+
+        .circle.one {
+            width: 220px;
+            height: 220px;
+            left: 5%;
+            top: 15%;
+        }
+
+        .circle.two {
+            width: 300px;
+            height: 300px;
+            right: 4%;
+            bottom: -100px;
+            animation-delay: 1s;
+        }
+
+        .circle.three {
+            width: 100px;
+            height: 100px;
+            right: 30%;
+            top: 12%;
+            animation-delay: 2s;
+        }
+
+
+        /* ================= GENERAL SECTION ================= */
+
+        .section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 90px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title span {
+            color: #5b35d5;
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-size: 40px;
+            line-height: 1.2;
+            margin: 10px 0 15px;
+        }
+
+        .section-title p {
+            max-width: 650px;
+            margin: auto;
+            color: #6b7280;
+            line-height: 1.7;
+        }
+
+
+        /* ================= CLIENT FILTER ================= */
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 45px;
+        }
+
+        .filter-btn {
+            border: 1px solid #ddd;
+            background: white;
+            color: #374151;
+            padding: 11px 22px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: linear-gradient(135deg, #5b35d5, #2563eb);
+            color: white;
+            border-color: transparent;
+            transform: translateY(-3px);
+        }
+
+
+        /* ================= CLIENT GRID ================= */
+
+        .clients-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .client-card {
+            background: white;
+            border-radius: 22px;
+            padding: 35px 25px;
+            text-align: center;
+            border: 1px solid #e9eaf0;
+            box-shadow: 0 10px 30px rgba(20, 30, 60, 0.06);
+            transition:
+                opacity 0.35s ease,
+                transform 0.4s ease,
+                box-shadow 0.4s ease;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .client-card.hidden {
+            display: none;
+        }
+
+        .client-card::before {
+            content: "";
+            position: absolute;
+            height: 4px;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: linear-gradient(90deg, #5b35d5, #2563eb);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: 0.4s ease;
+        }
+
+        .client-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px rgba(37, 99, 235, 0.14);
+        }
+
+        .client-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .client-logo {
+            width: 90px;
+            height: 90px;
+            margin: 0 auto 22px;
+            border-radius: 22px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ede9fe, #dbeafe);
+            color: #5b35d5;
+            font-size: 28px;
+            font-weight: 800;
+            transition: 0.4s ease;
+        }
+
+        .client-card:hover .client-logo {
+            transform: rotate(5deg) scale(1.08);
+        }
+
+        .client-card h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .client-card p {
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .client-category {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 7px 14px;
+            border-radius: 20px;
+            background: #f0edff;
+            color: #5b35d5;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+
+        /* ================= STATS ================= */
+
+        .stats {
+            background: #111827;
+            color: white;
+            padding: 75px 25px;
+        }
+
+        .stats-container {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            text-align: center;
+        }
+
+        .stat {
+            padding: 20px;
+        }
+
+        .stat h3 {
+            font-size: 44px;
+            margin-bottom: 8px;
+            background: linear-gradient(90deg, #a78bfa, #60a5fa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .stat p {
+            color: #cbd5e1;
+        }
+
+
+        /* ================= TESTIMONIAL ================= */
+
+        .trust-box {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            background: white;
+            padding: 45px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.07);
+            transition: 0.4s ease;
+        }
+
+        .trust-box:hover {
+            transform: translateY(-8px);
+        }
+
+        .stars {
+            color: #f59e0b;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .trust-box p {
+            color: #4b5563;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+
+        /* ================= CTA ================= */
+
+        .cta {
+            margin-top: 40px;
+            padding: 80px 25px;
+            text-align: center;
+            color: white;
+            background: linear-gradient(135deg, #5b35d5, #2563eb);
+        }
+
+        .cta h2 {
+            font-size: 40px;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #e0e7ff;
+            margin-bottom: 28px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: white;
+            color: #4f32c5;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 800;
+            transition: 0.3s ease;
+        }
+
+        .cta a:hover {
+            transform: scale(1.06);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #040815;
+            padding: 60px 0 25px;
+            border-top: 1px solid #16223a;
+            color: white;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            margin-bottom: 15px;
+        }
+
+        .footer-logo img {
+            width: 220px;
+            height: 72px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .footer-about {
+            color: #8995aa;
+            line-height: 1.8;
+            max-width: 350px;
+        }
+
+        footer h4 {
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin: 12px 0;
+            color: #8995aa;
+        }
+
+        footer li a {
+            transition: 0.3s ease;
+        }
+
+        footer li a:hover {
+            color: #00d4ff;
+            padding-left: 5px;
+        }
+
+        .copyright {
+            padding-top: 25px;
+            border-top: 1px solid #16223a;
+            text-align: center;
+            color: #657087;
+            font-size: 14px;
+        }
+
+
+        /* ================= SCROLL REVEAL ================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+        /* ================= AI CHAT ================= */
+
+        .jdm-chat-toggle {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 62px;
+            height: 62px;
+            border: 3px solid #fff;
+            border-radius: 50%;
+            background: #fff;
+            padding: 0;
+            cursor: pointer;
+            z-index: 99999;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.30);
+            overflow: hidden;
+            animation: jdmPulse 2s infinite;
+        }
+
+        .jdm-chat-toggle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+        }
+
+        .jdm-chat-box {
+            position: fixed;
+            right: 25px;
+            bottom: 100px;
+            width: 380px;
+            max-width: calc(100% - 30px);
+            height: 530px;
+            background: #0d0d0f;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            overflow: hidden;
+            display: none;
+            flex-direction: column;
+            z-index: 99998;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.55);
+        }
+
+        .jdm-chat-box.active {
+            display: flex;
+        }
+
+        .jdm-chat-header {
+            padding: 15px 17px;
+            background: #111114;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .jdm-chat-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .jdm-chat-brand img {
+            width: 43px;
+            height: 43px;
+            border-radius: 50%;
+            background: #fff;
+            padding: 4px;
+            object-fit: contain;
+        }
+
+        .jdm-chat-title {
+            color: #fff;
+            display: block;
+            font-size: 14px;
+        }
+
+        .jdm-chat-status {
+            color: #22c55e;
+            font-size: 11px;
+            margin-top: 4px;
+        }
+
+        .jdm-chat-close {
+            border: 0;
+            background: transparent;
+            color: #aaa;
+            font-size: 22px;
+            cursor: pointer;
+            width: 35px;
+            height: 35px;
+        }
+
+        .jdm-messages {
+            flex: 1;
+            padding: 18px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+        }
+
+        .jdm-message-row {
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            margin-bottom: 13px;
+        }
+
+        .jdm-message-row.user {
+            justify-content: flex-end;
+        }
+
+        .jdm-ai-logo {
+            width: 28px;
+            height: 28px;
+            min-width: 28px;
+            border-radius: 50%;
+            background: #fff;
+            padding: 3px;
+            object-fit: contain;
+        }
+
+        .jdm-message {
+            max-width: 80%;
+            padding: 11px 13px;
+            border-radius: 13px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .jdm-message.ai {
+            border-bottom-left-radius: 4px;
+            background: #18181b;
+            color: #ddd;
+        }
+
+        .jdm-message.user-message {
+            border-bottom-right-radius: 4px;
+            background: #2563eb;
+            color: #fff;
+        }
+
+        .jdm-quick-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 10px;
+        }
+
+        .jdm-quick-btn {
+            background: #222226;
+            color: #ddd;
+            border: 1px solid #333;
+            border-radius: 20px;
+            padding: 6px 10px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        .jdm-quick-btn:hover {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #fff;
+        }
+
+        .jdm-typing {
+            display: none;
+            padding: 0 18px 8px;
+            color: #777;
+            font-size: 12px;
+        }
+
+        .jdm-input-area {
+            padding: 12px;
+            background: #0b0b0d;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            gap: 8px;
+        }
+
+        .jdm-input {
+            flex: 1;
+            min-width: 0;
+            background: #18181b;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border-radius: 10px;
+            padding: 11px 12px;
+            outline: none;
+            font-size: 13px;
+        }
+
+        .jdm-input:focus {
+            border-color: #2563eb;
+        }
+
+        .jdm-send {
+            width: 45px;
+            border: 0;
+            border-radius: 10px;
+            background: #2563eb;
+            color: #fff;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.2s ease;
+        }
+
+        .jdm-send:hover {
+            background: #1d4ed8;
+        }
+
+
+        /* ================= WHATSAPP ================= */
+
+        .whatsapp-btn {
+            position: fixed;
+            left: 20px;
+            bottom: 20px;
+            width: 62px;
+            height: 62px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            text-decoration: none;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+            animation: whatsappPulse 1.8s infinite;
+        }
+
+        .whatsapp-btn img {
+            width: 38px;
+            height: 38px;
+            display: block;
+        }
+
+
+        /* ================= ANIMATIONS ================= */
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes floating {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes jdmPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.5);
+            }
+
+            70% {
+                box-shadow: 0 0 0 14px rgba(37, 99, 235, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+            }
+        }
+
+        @keyframes whatsappPulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            70% {
+                transform: scale(1.08);
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 900px) {
+
+            .menu-btn {
+                display: flex;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #fff;
+                border-top: 1px solid #e5e7eb;
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+                padding: 20px;
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(-15px);
+                transition: 0.3s ease;
+            }
+
+            .nav-links.active {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+
+            .nav-links ul {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 5px;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 13px 10px;
+            }
+
+            .nav-links a::after {
+                display: none;
+            }
+
+            .clients-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .container {
+                width: min(100% - 30px, 1200px);
+            }
+
+            .navbar {
+                padding: 10px 15px;
+            }
+
+            .header-logo {
+                width: 175px;
+                height: 60px;
+            }
+
+            .hero {
+                min-height: 430px;
+            }
+
+            .hero-content {
+                padding: 70px 20px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section {
+                padding: 70px 15px;
+            }
+
+            .section-title {
+                margin-bottom: 35px;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .clients-grid,
+            .stats-container,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .client-card {
+                padding: 30px 20px;
+            }
+
+            .trust-box {
+                padding: 30px 20px;
+            }
+
+            .cta {
+                padding: 65px 20px;
+            }
+
+            .cta h2 {
+                font-size: 30px;
+            }
+
+            .jdm-chat-toggle {
+                right: 15px;
+                bottom: 20px;
+                width: 58px;
+                height: 58px;
+            }
+
+            .jdm-chat-box {
+                right: 15px;
+                bottom: 90px;
+                width: calc(100% - 30px);
+                height: 490px;
+            }
+
+            .whatsapp-btn {
+                left: 15px;
+                bottom: 20px;
+                width: 58px;
+                height: 58px;
+            }
+
+            .whatsapp-btn img {
+                width: 35px;
+                height: 35px;
+            }
+        }
+
+
+        /* ================= REDUCED MOTION ================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header id="header">
+
+        <div class="navbar">
+
+            <a href="index.html" class="logo" aria-label="Jai Digital Marketing Home">
+
+                <img
+                    src="/Image/jai-haldunia-logo.jpeg"
+                    alt="Jai Digital Marketing"
+                    class="header-logo"
+                >
+
+            </a>
+
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="navMenu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+
+            <nav
+                id="navMenu"
+                class="nav-links"
+                aria-label="Primary navigation"
+            >
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="services.html">Services</a>
+                    </li>
+
+                    <li>
+                        <a href="career.html">Career</a>
+                    </li>
+
+                    <li>
+                        <a href="blog.html">Blog</a>
+                    </li>
+
+                   <li><a href="contact.html">Contact</a></li>
+
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="circle one"></div>
+        <div class="circle two"></div>
+        <div class="circle three"></div>
+
+        <div class="hero-content">
+
+            <h1>Our Clients</h1>
+
+            <p>
+                We work with ambitious businesses, startups and brands
+                to create digital experiences that deliver real results.
+            </p>
+
+            <a href="#clients" class="hero-btn">
+                Explore Our Clients
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+<section style="background:#f7f9fc;padding:60px 20px;font-family:Arial,Helvetica,sans-serif;">
+  <div style="max-width:1200px;margin:0 auto;">
+
+
+<div style="text-align:center;margin-bottom:42px;">
+  <span style="display:inline-block;background:#eef4ff;color:#2563eb;padding:7px 16px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.7px;margin-bottom:12px;">
+    CUSTOMER EXPERIENCE &amp; SUPPORT
+  </span>
+
+  <h2 style="margin:0 0 12px;color:#172033;font-size:34px;line-height:1.3;font-weight:700;">
+    Customer Relationship &amp; Service Management
+  </h2>
+
+  <p style="max-width:800px;margin:0 auto;color:#667085;font-size:15px;line-height:1.8;">
+    Explore customer relationship management, customer interaction management, and customer service strategies that support organized communication and better customer experiences.
+  </p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;">
+
+  <!-- Customer Relation Management -->
+  <article class="col-4" style="width:calc(33.333% - 16px);flex:0 0 calc(33.333% - 16px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+    <div style="width:54px;height:54px;background:#eff6ff;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;">
+      🤝
+    </div>
+
+    <h3 style="margin:0 0 16px;color:#172033;font-size:25px;line-height:1.35;">
+      Customer Relation Management
+    </h3>
+
+    <div style="color:#667085;font-size:14px;line-height:1.9;">
+     
+      <p style="margin:0 0 16px;">
+        Effective <strong style="color:purple;"><a href="index.html">Customer Relation Management</a></strong> helps businesses build strong, consistent, and long-term relationships with their customers. It involves organizing customer information, understanding customer requirements, improving communication, and providing personalized support throughout the customer journey. Businesses can use structured relationship strategies to improve service quality and maintain better communication with existing and potential customers.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        A professional <strong style="color:purple;"><a href="index.html">Customer Relation Management</a></strong> approach allows organizations to maintain customer details, interaction records, inquiries, purchase information, feedback, and communication history. Organized information helps sales and support teams understand customer needs and respond efficiently while reducing repetitive communication across departments.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Modern businesses can manage customer interactions across websites, email, telephone, social media, messaging platforms, and online forms. Digital tools can help teams track leads, follow up with prospects, manage support requests, record conversations, and monitor customer activity from a centralized system.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Effective <strong style="color:purple;"><a href="index.html">Customer Relation Management</a></strong> also focuses on satisfaction and continuous improvement. Businesses can collect feedback, identify concerns, analyze service interactions, and use these insights to improve products or services. Sales teams can manage opportunities and retention activities, while marketing and support teams can use customer information for more relevant communication.
+      </p>
+
+      <p style="margin:0;">
+        A successful relationship strategy should include accurate data management, clear communication, appropriate technology, employee training, regular monitoring, and responsible handling of customer information. Combining technology with a customer-focused approach can support consistent experiences across the customer lifecycle.
+      </p>
+    </div>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+      ✓ Organized customer data &nbsp; ✓ Better communication
+    </div>
+  </article>
+
+
+  <!-- Customer Interaction Management -->
+  <article class="col-4" style="width:calc(33.333% - 16px);flex:0 0 calc(33.333% - 16px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+    <div style="width:54px;height:54px;background:#f0fdf4;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;">
+      💬
+    </div>
+
+
+
+    <h3 style="margin:0 0 16px;color:#172033;font-size:25px;line-height:1.35;">
+      Customer Interaction Management
+    </h3>
+
+    <div style="color:#667085;font-size:14px;line-height:1.9;">
+      <p style="margin:0 0 16px;">
+      
+        Effective <strong style="color:brown;"><a href="index.html">Customer Interaction Management</a></strong> helps businesses organize and improve communication with customers across different touchpoints. Inquiries, support requests, sales conversations, emails, phone calls, website forms, and social media messages can provide useful information about customer needs and expectations.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Professional Customer Interaction Management involves tracking conversations, recording relevant information, monitoring requests, and ensuring follow-ups are completed on time. Digital platforms can centralize customer interactions and make important information accessible to authorized sales, marketing, and support teams.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Businesses can manage interactions through websites, email, telephone, live chat, social media, messaging applications, and customer support portals. Maintaining consistent information across channels can create a more organized customer journey. Automated notifications, reminders, ticket management, and conversation histories can also help teams manage larger volumes of inquiries.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Effective Customer Interaction Management should focus on clear communication, accurate information, timely responses, and appropriate follow-up. Businesses can monitor frequently asked questions, feedback, response times, and recurring service issues to identify opportunities for improvement.
+      </p>
+
+      <p style="margin:0;">
+        Organized interaction management can support sales follow-ups, opportunity tracking, audience research, and customer support. A successful strategy should also consider data security and privacy. By combining structured processes with suitable digital tools, organizations can maintain accurate records and create more consistent customer experiences.
+      </p>
+    </div>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+      ✓ Multi-channel communication &nbsp; ✓ Timely follow-ups
+    </div>
+  </article>
+
+
+  <!-- Customer Service -->
+  <article class="col-4" style="width:calc(33.333% - 16px);flex:0 0 calc(33.333% - 16px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+    <div style="width:54px;height:54px;background:#fff7ed;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;">
+      🎧
+    </div>
+
+
+    <h3 style="margin:0 0 16px;color:#172033;font-size:25px;line-height:1.35;">
+      Customer Service
+    </h3>
+
+    <div style="color:#667085;font-size:14px;line-height:1.9;">
+      <p style="margin:0 0 16px;">
+    
+        Professional <strong style="color:blue;"><a href="index.html">Customer Service</a></strong> plays an important role in helping businesses communicate with customers, resolve questions, and provide support before, during, and after a purchase. A well-organized support process helps customers receive accurate information, timely assistance, and clear guidance.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Effective <strong style="color:blue;"><a href="index.html">Customer Service</a></strong> includes answering inquiries, resolving complaints, processing requests, providing product information, handling technical issues, and collecting customer feedback. Businesses can provide support through phone calls, email, live chat, social media, messaging applications, websites, and dedicated support portals.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        A strong support system begins with clear communication. Representatives should understand customer concerns, provide relevant information, and explain available solutions clearly. Accurate customer records can help support teams review previous conversations and provide consistent assistance.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Businesses can use helpdesk platforms, ticketing systems, chatbots, knowledge bases, relationship tools, and automated notifications to organize support requests. These solutions can help teams monitor open issues, assign responsibilities, track response times, and follow up with customers.
+      </p>
+
+      <p style="margin:0;">
+        Quality <strong style="color:blue;"><a href="index.html">Customer Service</a></strong> also involves collecting and analyzing feedback. Businesses can review comments, support tickets, response times, and recurring complaints to identify areas for improvement. Clear policies, employee training, reliable technology, and regular feedback analysis can create a structured support environment that meets customer expectations.
+      </p>
+    </div>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+      ✓ Faster support workflows &nbsp; ✓ Better customer experience
+    </div>
+  </article>
+
+</div>
+
+
+  </div>
+</section>
+
+
+
+    <!-- ================= CLIENTS ================= -->
+
+    <main>
+
+        <section class="section" id="clients">
+
+            <div class="section-title reveal">
+
+                <span>Trusted By Businesses</span>
+
+                <h2>Our Valued Clients</h2>
+
+                <p>
+                    Our clients come from different industries and trust us
+                    for creative design, digital marketing and technology solutions.
+                </p>
+
+            </div>
+
+
+            <!-- Client Filters -->
+
+            <div class="filters reveal">
+
+                <button
+                    class="filter-btn active"
+                    type="button"
+                    data-filter="all"
+                >
+                    All
+                </button>
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="business"
+                >
+                    Business
+                </button>
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="ecommerce"
+                >
+                    E-Commerce
+                </button>
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="startup"
+                >
+                    Startup
+                </button>
+
+                <button
+                    class="filter-btn"
+                    type="button"
+                    data-filter="marketing"
+                >
+                    Marketing
+                </button>
+
+            </div>
+
+
+            <!-- Client Grid -->
+
+            <div class="clients-grid">
+
+
+                <!-- Client 1 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="business"
+                >
+
+                    <div class="client-logo">
+                        AC
+                    </div>
+
+                    <h3>ABC Corporation</h3>
+
+                    <p>
+                        Business consulting and professional corporate solutions.
+                    </p>
+
+                    <span class="client-category">
+                        Business
+                    </span>
+
+                </article>
+
+
+                <!-- Client 2 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="ecommerce"
+                >
+
+                    <div class="client-logo">
+                        EL
+                    </div>
+
+                    <h3>Elite Lifestyle</h3>
+
+                    <p>
+                        Modern e-commerce brand focused on lifestyle products.
+                    </p>
+
+                    <span class="client-category">
+                        E-Commerce
+                    </span>
+
+                </article>
+
+
+                <!-- Client 3 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="startup"
+                >
+
+                    <div class="client-logo">
+                        TN
+                    </div>
+
+                    <h3>TechNova</h3>
+
+                    <p>
+                        Technology startup developing innovative digital products.
+                    </p>
+
+                    <span class="client-category">
+                        Startup
+                    </span>
+
+                </article>
+
+
+                <!-- Client 4 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="marketing"
+                >
+
+                    <div class="client-logo">
+                        DM
+                    </div>
+
+                    <h3>Digital Media</h3>
+
+                    <p>
+                        Digital marketing and online brand growth company.
+                    </p>
+
+                    <span class="client-category">
+                        Marketing
+                    </span>
+
+                </article>
+
+
+                <!-- Client 5 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="business"
+                >
+
+                    <div class="client-logo">
+                        GP
+                    </div>
+
+                    <h3>Global Partners</h3>
+
+                    <p>
+                        Professional business and consulting organization.
+                    </p>
+
+                    <span class="client-category">
+                        Business
+                    </span>
+
+                </article>
+
+
+                <!-- Client 6 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="ecommerce"
+                >
+
+                    <div class="client-logo">
+                        FS
+                    </div>
+
+                    <h3>Fashion Store</h3>
+
+                    <p>
+                        Fashion e-commerce company with a growing online presence.
+                    </p>
+
+                    <span class="client-category">
+                        E-Commerce
+                    </span>
+
+                </article>
+
+
+                <!-- Client 7 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="startup"
+                >
+
+                    <div class="client-logo">
+                        IN
+                    </div>
+
+                    <h3>InnovateX</h3>
+
+                    <p>
+                        Innovative startup creating next-generation digital solutions.
+                    </p>
+
+                    <span class="client-category">
+                        Startup
+                    </span>
+
+                </article>
+
+
+                <!-- Client 8 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="marketing"
+                >
+
+                    <div class="client-logo">
+                        BM
+                    </div>
+
+                    <h3>Brand Masters</h3>
+
+                    <p>
+                        Creative branding and marketing solutions for modern businesses.
+                    </p>
+
+                    <span class="client-category">
+                        Marketing
+                    </span>
+
+                </article>
+
+
+                <!-- Client 9 -->
+
+                <article
+                    class="client-card reveal"
+                    data-category="business"
+                >
+
+                    <div class="client-logo">
+                        SP
+                    </div>
+
+                    <h3>Smart Professionals</h3>
+
+                    <p>
+                        Professional services company serving businesses worldwide.
+                    </p>
+
+                    <span class="client-category">
+                        Business
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATS ================= -->
+
+        <section class="stats">
+
+            <div class="stats-container">
+
+                <div class="stat reveal">
+
+                    <h3
+                        class="counter"
+                        data-target="150"
+                    >
+                        0
+                    </h3>
+
+                    <p>
+                        Projects Completed
+                    </p>
+
+                </div>
+
+
+                <div class="stat reveal">
+
+                    <h3
+                        class="counter"
+                        data-target="80"
+                    >
+                        0
+                    </h3>
+
+                    <p>
+                        Happy Clients
+                    </p>
+
+                </div>
+
+
+                <div class="stat reveal">
+
+                    <h3
+                        class="counter"
+                        data-target="25"
+                    >
+                        0
+                    </h3>
+
+                    <p>
+                        Services
+                    </p>
+
+                </div>
+
+
+                <div class="stat reveal">
+
+                    <h3
+                        class="counter"
+                        data-target="5"
+                    >
+                        0
+                    </h3>
+
+                    <p>
+                        Years Experience
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRUST ================= -->
+
+        <section class="section">
+
+            <div class="section-title reveal">
+
+                <span>Client Relationship</span>
+
+                <h2>Built On Trust</h2>
+
+                <p>
+                    We believe successful projects are built through
+                    communication, creativity and long-term partnerships.
+                </p>
+
+            </div>
+
+
+            <div class="trust-box reveal">
+
+                <div class="stars" aria-label="5 star rating">
+                    ★ ★ ★ ★ ★
+                </div>
+
+                <p>
+                    "Working with the team was a great experience.
+                    Their approach to design, development and digital marketing
+                    helped us build a stronger online presence."
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="cta">
+
+            <h2>
+                Want To Become Our Next Client?
+            </h2>
+
+            <p>
+                Let's discuss your project and create something remarkable together.
+            </p>
+
+            <a href="contact.html">
+                Start Your Project →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= AI CHAT ================= -->
+
+    <button
+        class="jdm-chat-toggle"
+        id="jdmChatToggle"
+        type="button"
+        aria-label="Open Jai Digital Marketing AI chat"
+        aria-controls="jdmAIBox"
+        aria-expanded="false"
+    >
+
+        <img
+            src="/Image/ai-chat-box.jpeg"
+            alt="Jai Digital Marketing AI"
+        >
+
+    </button>
+
+
+    <div
+        id="jdmAIBox"
+        class="jdm-chat-box"
+        role="dialog"
+        aria-label="Jai Digital Marketing AI Assistant"
+        aria-modal="false"
+    >
+
+        <!-- Chat Header -->
+
+        <div class="jdm-chat-header">
+
+            <div class="jdm-chat-brand">
+
+                <img
+                    src="/Image/favicon.png"
+                    alt="Jai Digital Marketing"
+                >
+
+                <div>
+
+                    <strong class="jdm-chat-title">
+                        Jai Digital Marketing AI
+                    </strong>
+
+                    <div class="jdm-chat-status">
+                        ● Online
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="jdm-chat-close"
+                id="jdmChatClose"
+                type="button"
+                aria-label="Close chat"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- Messages -->
+
+        <div
+            id="jdmMessages"
+            class="jdm-messages"
+            aria-live="polite"
+        >
+
+            <div class="jdm-message-row">
+
+                <img
+                    src="/Image/favicon.png"
+                    alt="AI"
+                    class="jdm-ai-logo"
+                >
+
+                <div class="jdm-message ai">
+
+                    👋 Hello! Welcome to
+                    <strong style="color:#fff;">
+                        Jai Digital Marketing
+                    </strong>.
+
+                    <br><br>
+
+                    I'm your AI Assistant.
+                    How can I help you today?
+
+
+                    <div class="jdm-quick-buttons">
+
+                        <button
+                            class="jdm-quick-btn"
+                            type="button"
+                            data-quick="SEO Services"
+                        >
+                            SEO
+                        </button>
+
+                        <button
+                            class="jdm-quick-btn"
+                            type="button"
+                            data-quick="Google Ads"
+                        >
+                            Google Ads
+                        </button>
+
+                        <button
+                            class="jdm-quick-btn"
+                            type="button"
+                            data-quick="Website Design"
+                        >
+                            Website
+                        </button>
+
+                        <button
+                            class="jdm-quick-btn"
+                            type="button"
+                            data-quick="Pricing"
+                        >
+                            Pricing
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Typing -->
+
+        <div
+            id="jdmTyping"
+            class="jdm-typing"
+        >
+            AI is typing...
+        </div>
+
+
+        <!-- Input -->
+
+        <div class="jdm-input-area">
+
+            <input
+                type="text"
+                id="jdmInput"
+                class="jdm-input"
+                placeholder="Ask about our services..."
+                autocomplete="off"
+                aria-label="Ask Jai Digital Marketing"
+            >
+
+            <button
+                id="jdmSend"
+                class="jdm-send"
+                type="button"
+                aria-label="Send message"
+            >
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- Footer About -->
+
+                <div>
+
+                    <div class="footer-logo">
+
+                        <img
+                            src="/Image/jai-haldunia-logo.jpeg"
+                            alt="Jai Digital Marketing"
+                        >
+
+                    </div>
+
+                    <p class="footer-about">
+                        Professional digital marketing solutions for
+                        businesses looking to build, grow and scale
+                        their online presence.
+                    </p>
+
+                </div>
+
+
+                <!-- Company -->
+
+                <div>
+
+                    <h4>Company</h4>
+
+                    <ul>
+
+
+                        <li>
+                            <a href="digital-marketing.html">
+                                Digital Marketing
+                            </a>
+                        </li>
+                      
+                        <li>
+                            <a href="team.html">Team</a>
+                        </li>
+
+                        <li>
+                            <a href="testimonial.html">Testimonial</a>
+                        </li>
+
+                        <li>
+                            <a href="pricing.html">Pricing</a>
+                        </li>
+
+                        <li>
+                            <a href="faq.html">Faq</a>
+                        </li>
+
+                       <li>
+                        <a href="sitemap.html">Sitemap</a>
+                       </li>
+
+                       
+                       
+                       
+                    </ul>
+
+                </div>
+
+
+                <!-- Services -->
+
+                <div>
+
+                    <h4>Services</h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="solutions.html">Solutions</a>
+                        </li>
+
+                        <li>
+                            <a href="industries.html">Industries</a>
+                        </li>
+
+                        <li>
+                            <a href="case-study.html">Case Study</a>
+                        </li>
+
+                       
+                        <li>
+                            <a href="privacy-policy.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                       <li> <a href="terms-%26-condition.html">Terms and Condition</a></li>
+
+                       <li> <a href="canva-design-services.html">Canva Design Services</a></li>
+
+                      
+                    </ul>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div>
+
+                    <h4>Quick Links</h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="projects.html">Projects</a>
+                        </li>
+
+                        <li>
+                            <a href="clients.html">Clients</a>
+                        </li>
+
+                        <li>
+                            <a href="features.html">Features</a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li>
+                            <a href="products.html">Products</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+
+                © 2026 Jai Digital Marketing.
+                All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= WHATSAPP ================= -->
+
+    <a
+        href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Digital%20Marketing%20Services."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp-btn"
+        aria-label="Contact Jai Digital Marketing on WhatsApp"
+    >
+
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+            alt="WhatsApp"
+        >
+
+    </a>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            /* ================= MOBILE MENU ================= */
+
+            const menuBtn = document.getElementById("menuBtn");
+            const navMenu = document.getElementById("navMenu");
+
+            if (menuBtn && navMenu) {
+
+                menuBtn.addEventListener("click", function () {
+
+                    const isActive = navMenu.classList.toggle("active");
+
+                    menuBtn.setAttribute(
+                        "aria-expanded",
+                        isActive ? "true" : "false"
+                    );
+
+                    menuBtn.setAttribute(
+                        "aria-label",
+                        isActive
+                            ? "Close navigation menu"
+                            : "Open navigation menu"
+                    );
+
+                });
+
+
+                navMenu.querySelectorAll("a").forEach(function (link) {
+
+                    link.addEventListener("click", function () {
+
+                        navMenu.classList.remove("active");
+
+                        menuBtn.setAttribute(
+                            "aria-expanded",
+                            "false"
+                        );
+
+                        menuBtn.setAttribute(
+                            "aria-label",
+                            "Open navigation menu"
+                        );
+
+                    });
+
+                });
+
+            }
+
+
+            /* ================= CLIENT FILTER ================= */
+
+            const filterButtons =
+                document.querySelectorAll(".filter-btn");
+
+            const clientCards =
+                document.querySelectorAll(".client-card");
+
+
+            filterButtons.forEach(function (button) {
+
+                button.addEventListener("click", function () {
+
+                    filterButtons.forEach(function (btn) {
+
+                        btn.classList.remove("active");
+
+                    });
+
+                    button.classList.add("active");
+
+
+                    const filter =
+                        button.getAttribute("data-filter");
+
+
+                    clientCards.forEach(function (card) {
+
+                        const category =
+                            card.getAttribute("data-category");
+
+
+                        if (
+                            filter === "all" ||
+                            category === filter
+                        ) {
+
+                            card.classList.remove("hidden");
+
+                            requestAnimationFrame(function () {
+
+                                card.style.opacity = "1";
+                                card.style.transform = "translateY(0)";
+
+                            });
+
+                        } else {
+
+                            card.style.opacity = "0";
+                            card.style.transform = "scale(0.85)";
+
+                            setTimeout(function () {
+
+                                card.classList.add("hidden");
+
+                            }, 300);
+
+                        }
+
+                    });
+
+                });
+
+            });
+
+
+            /* ================= SCROLL REVEAL ================= */
+
+            const revealElements =
+                document.querySelectorAll(".reveal");
+
+
+            const revealObserver =
+                new IntersectionObserver(
+                    function (entries, observer) {
+
+                        entries.forEach(function (entry) {
+
+                            if (entry.isIntersecting) {
+
+                                entry.target.classList.add("show");
+
+                                observer.unobserve(entry.target);
+
+                            }
+
+                        });
+
+                    },
+                    {
+                        threshold: 0.15
+                    }
+                );
+
+
+            revealElements.forEach(function (element) {
+
+                revealObserver.observe(element);
+
+            });
+
+
+            /* ================= COUNTERS ================= */
+
+            const counters =
+                document.querySelectorAll(".counter");
+
+            const statsSection =
+                document.querySelector(".stats");
+
+            let counterStarted = false;
+
+
+            if (statsSection && counters.length) {
+
+                const counterObserver =
+                    new IntersectionObserver(
+                        function (entries, observer) {
+
+                            entries.forEach(function (entry) {
+
+                                if (
+                                    entry.isIntersecting &&
+                                    !counterStarted
+                                ) {
+
+                                    counterStarted = true;
+
+                                    counters.forEach(function (counter) {
+
+                                        const target =
+                                            Number(
+                                                counter.getAttribute(
+                                                    "data-target"
+                                                )
+                                            );
+
+                                        let current = 0;
+
+                                        const duration = 1500;
+
+                                        const startTime =
+                                            performance.now();
+
+
+                                        function updateCounter(
+                                            currentTime
+                                        ) {
+
+                                            const progress =
+                                                Math.min(
+                                                    (
+                                                        currentTime -
+                                                        startTime
+                                                    ) / duration,
+                                                    1
+                                                );
+
+
+                                            current =
+                                                Math.floor(
+                                                    progress * target
+                                                );
+
+
+                                            counter.textContent =
+                                                current + "+";
+
+
+                                            if (progress < 1) {
+
+                                                requestAnimationFrame(
+                                                    updateCounter
+                                                );
+
+                                            } else {
+
+                                                counter.textContent =
+                                                    target + "+";
+
+                                            }
+
+                                        }
+
+
+                                        requestAnimationFrame(
+                                            updateCounter
+                                        );
+
+                                    });
+
+
+                                    observer.unobserve(
+                                        statsSection
+                                    );
+
+                                }
+
+                            });
+
+                        },
+                        {
+                            threshold: 0.5
+                        }
+                    );
+
+
+                counterObserver.observe(statsSection);
+
+            }
+
+
+            /* ================= HEADER SHADOW ================= */
+
+            const header =
+                document.getElementById("header");
+
+
+            function updateHeader() {
+
+                if (!header) {
+                    return;
+                }
+
+                header.classList.toggle(
+                    "scrolled",
+                    window.scrollY > 50
+                );
+
+            }
+
+
+            window.addEventListener(
+                "scroll",
+                updateHeader,
+                {
+                    passive: true
+                }
+            );
+
+
+            updateHeader();
+
+
+            /* ================= AI CHAT ================= */
+
+            const chatToggle =
+                document.getElementById("jdmChatToggle");
+
+            const chatBox =
+                document.getElementById("jdmAIBox");
+
+            const chatClose =
+                document.getElementById("jdmChatClose");
+
+            const chatInput =
+                document.getElementById("jdmInput");
+
+            const chatSend =
+                document.getElementById("jdmSend");
+
+            const messages =
+                document.getElementById("jdmMessages");
+
+            const typing =
+                document.getElementById("jdmTyping");
+
+
+            function toggleChat(forceState) {
+
+                if (!chatBox || !chatToggle) {
+                    return;
+                }
+
+
+                const shouldOpen =
+                    typeof forceState === "boolean"
+                        ? forceState
+                        : !chatBox.classList.contains("active");
+
+
+                chatBox.classList.toggle(
+                    "active",
+                    shouldOpen
+                );
+
+
+                chatToggle.setAttribute(
+                    "aria-expanded",
+                    shouldOpen ? "true" : "false"
+                );
+
+
+                if (shouldOpen && chatInput) {
+
+                    setTimeout(function () {
+
+                        chatInput.focus();
+
+                    }, 150);
+
+                }
+
+            }
+
+
+            function addUserMessage(text) {
+
+                const row =
+                    document.createElement("div");
+
+                row.className =
+                    "jdm-message-row user";
+
+
+                const message =
+                    document.createElement("div");
+
+                message.className =
+                    "jdm-message user-message";
+
+                message.textContent =
+                    text;
+
+
+                row.appendChild(message);
+
+                messages.appendChild(row);
+
+                messages.scrollTop =
+                    messages.scrollHeight;
+
+            }
+
+
+            function addBotMessage(text) {
+
+                const row =
+                    document.createElement("div");
+
+                row.className =
+                    "jdm-message-row";
+
+
+                const logo =
+                    document.createElement("img");
+
+                logo.src =
+                    "/Image/favicon.png";
+
+                logo.alt =
+                    "Jai Digital Marketing AI";
+
+                logo.className =
+                    "jdm-ai-logo";
+
+
+                const message =
+                    document.createElement("div");
+
+                message.className =
+                    "jdm-message ai";
+
+                message.textContent =
+                    text;
+
+
+                row.appendChild(logo);
+
+                row.appendChild(message);
+
+                messages.appendChild(row);
+
+                messages.scrollTop =
+                    messages.scrollHeight;
+
+            }
+
+
+            function getReply(text) {
+
+                const msg =
+                    text.toLowerCase();
+
+
+                if (
+                    msg.includes("seo") ||
+                    msg.includes("search engine")
+                ) {
+
+                    return "Jai Digital Marketing provides SEO services including Keyword Research, On-Page SEO, Technical SEO, Off-Page SEO and Local SEO.";
+
+                }
+
+
+                if (
+                    msg.includes("google ads") ||
+                    msg.includes("ppc")
+                ) {
+
+                    return "We provide Google Ads services including Search Ads, Display Ads, Performance Max, Remarketing and Conversion Tracking.";
+
+                }
+
+
+                if (
+                    msg.includes("facebook") ||
+                    msg.includes("instagram") ||
+                    msg.includes("meta ads")
+                ) {
+
+                    return "Our Meta Ads services include Lead Generation, Brand Awareness, Retargeting, Audience Targeting and Conversion Campaigns.";
+
+                }
+
+
+                if (
+                    msg.includes("website") ||
+                    msg.includes("web design") ||
+                    msg.includes("web development")
+                ) {
+
+                    return "Yes! Jai Digital Marketing creates modern, responsive and professional business websites and landing pages.";
+
+                }
+
+
+                if (
+                    msg.includes("digital marketing") ||
+                    msg.includes("marketing service")
+                ) {
+
+                    return "Our Digital Marketing services include SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing and Website Development.";
+
+                }
+
+
+                if (
+                    msg.includes("social media") ||
+                    msg.includes("smm")
+                ) {
+
+                    return "We provide Social Media Marketing services including content planning, creative posts, audience engagement and paid campaigns.";
+
+                }
+
+
+                if (
+                    msg.includes("price") ||
+                    msg.includes("pricing") ||
+                    msg.includes("cost")
+                ) {
+
+                    return "Pricing depends on your business requirements and selected services. Please share your requirements for a suitable plan.";
+
+                }
+
+
+                if (
+                    msg.includes("contact") ||
+                    msg.includes("phone") ||
+                    msg.includes("number")
+                ) {
+
+                    return "You can contact Jai Digital Marketing through the Contact page. Our team will be happy to discuss your requirements.";
+
+                }
+
+
+                if (
+                    msg.includes("hello") ||
+                    msg.includes("hi") ||
+                    msg.includes("hey")
+                ) {
+
+                    return "Hello! 👋 Welcome to Jai Digital Marketing. How can I help you today?";
+
+                }
+
+
+                return "Thanks for contacting Jai Digital Marketing! Please tell me whether you need SEO, Google Ads, Meta Ads, Social Media Marketing, Website Design or other digital marketing services.";
+
+            }
+
+
+            function sendMessage() {
+
+                if (!chatInput) {
+                    return;
+                }
+
+
+                const text =
+                    chatInput.value.trim();
+
+
+                if (!text) {
+                    return;
+                }
+
+
+                addUserMessage(text);
+
+                chatInput.value = "";
+
+                typing.style.display = "block";
+
+
+                setTimeout(function () {
+
+                    typing.style.display = "none";
+
+                    addBotMessage(
+                        getReply(text)
+                    );
+
+                }, 900);
+
+            }
+
+
+            if (chatToggle) {
+
+                chatToggle.addEventListener(
+                    "click",
+                    function () {
+
+                        toggleChat();
+
+                    }
+                );
+
+            }
+
+
+            if (chatClose) {
+
+                chatClose.addEventListener(
+                    "click",
+                    function () {
+
+                        toggleChat(false);
+
+                    }
+                );
+
+            }
+
+
+            if (chatSend) {
+
+                chatSend.addEventListener(
+                    "click",
+                    sendMessage
+                );
+
+            }
+
+
+            if (chatInput) {
+
+                chatInput.addEventListener(
+                    "keydown",
+                    function (event) {
+
+                        if (event.key === "Enter") {
+
+                            event.preventDefault();
+
+                            sendMessage();
+
+                        }
+
+                    }
+                );
+
+            }
+
+
+            /* Quick Chat Buttons */
+
+            document
+                .querySelectorAll(".jdm-quick-btn")
+                .forEach(function (button) {
+
+                    button.addEventListener(
+                        "click",
+                        function () {
+
+                            const text =
+                                button.getAttribute(
+                                    "data-quick"
+                                );
+
+                            if (chatInput) {
+
+                                chatInput.value = text;
+
+                                sendMessage();
+
+                            }
+
+                        }
+                    );
+
+                });
+
+
+            /* Escape Key */
+
+            document.addEventListener(
+                "keydown",
+                function (event) {
+
+                    if (event.key !== "Escape") {
+                        return;
+                    }
+
+
+                    if (
+                        chatBox &&
+                        chatBox.classList.contains("active")
+                    ) {
+
+                        toggleChat(false);
+
+                    }
+
+
+                    if (
+                        navMenu &&
+                        navMenu.classList.contains("active")
+                    ) {
+
+                        navMenu.classList.remove("active");
+
+                        menuBtn.setAttribute(
+                            "aria-expanded",
+                            "false"
+                        );
+
+                    }
+
+                }
+            );
+
+
+            /* Close mobile menu when clicking outside */
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        window.innerWidth > 900 ||
+                        !navMenu ||
+                        !menuBtn
+                    ) {
+
+                        return;
+
+                    }
+
+
+                    if (
+                        !navMenu.contains(event.target) &&
+                        !menuBtn.contains(event.target)
+                    ) {
+
+                        navMenu.classList.remove("active");
+
+                        menuBtn.setAttribute(
+                            "aria-expanded",
+                            "false"
+                        );
+
+                    }
+
+                }
+            );
+
+        });
+
+    </script>
+
+<!--social media start-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@keyframes socialFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-8px);
+    }
+}
+
+@keyframes socialPop {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+</style>
+
+<div style="position:fixed;right:15px;top:50%;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;">
+
+    <a href="https://www.instagram.com/jai_haldunia_2005?stkn=MXZpZTN6MXpjczRqNw==" target="_blank"
+       style="width:45px;height:45px;background:#E4405F;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite;transition:0.3s;">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/share/1BKCNLv2ew/?mibextid=wwXIfr" target="_blank"
+       style="width:45px;height:45px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.2s;transition:0.3s;">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://snapchat.com/t/QgDLeI08" target="_blank"
+       style="width:45px;height:45px;background:#FFFC00;color:#000;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.4s;transition:0.3s;">
+        <i class="fab fa-snapchat-ghost"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@Jaihalduniavlogs" target="_blank"
+       style="width:45px;height:45px;background:#FF0000;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.6s;transition:0.3s;">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+</div>
+
+<script>
+document.querySelectorAll('div[style*="position:fixed"] a').forEach(icon => {
+    icon.addEventListener('mouseenter', () => {
+        icon.style.transform = 'scale(1.2)';
+    });
+
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = 'scale(1)';
+    });
+});
+</script>
+<!--social media end-->
+
+</body>
+</html>

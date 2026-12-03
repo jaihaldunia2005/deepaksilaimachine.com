@@ -1,0 +1,3928 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= SEO META TAGS ================= -->
+
+    <title>Google Translate | Online Language Translation Tool</title>
+
+    <meta name="description"
+        content="Use Google Translate, Google Interpreter, and the Google Translate app for fast language translation, communication, and multilingual content across devices.">
+
+    <meta name="keywords"
+        content="google translate, google interpreter, google translate app">
+
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="content-language" content="en">
+
+    <meta name="author" content="Jai Haldunia">
+    <meta name="publisher" content="Jai Haldunia">
+
+    <meta property="og:title"
+        content="Google Translate | Online Language Translation Tool">
+
+    <meta property="og:description"
+        content="Use Google Translate, Google Interpreter, and the Google Translate app for fast language translation, communication, and multilingual content across devices.">
+
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:title"
+        content="Google Translate | Online Language Translation Tool">
+
+    <meta name="twitter:description"
+        content="Use Google Translate, Google Interpreter, and the Google Translate app for fast language translation, communication, and multilingual content across devices.">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="theme-color" content="#5b35d5">
+
+<link rel="icon" type="image/png" href="/Image/favicon.png">
+
+<!--google analytics start-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7ZHVX3TNV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-K7ZHVX3TNV');
+</script>
+
+<!--google analytics end-->
+
+
+    <!-- ================= CSS ================= -->
+
+    <style>
+
+        /* =====================================================
+           GLOBAL
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f8fc;
+            color: #111827;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input {
+            font-family: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: min(1200px, calc(100% - 50px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+
+            background: rgba(255, 255, 255, 0.96);
+
+            backdrop-filter: blur(15px);
+
+            border-bottom: 1px solid #e5e7eb;
+
+            transition: 0.3s ease;
+        }
+
+        .navbar {
+            width: min(1200px, calc(100% - 50px));
+
+            min-height: 82px;
+
+            margin: auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .header-logo {
+            width: 220px;
+            height: 70px;
+
+            display: block;
+
+            object-fit: contain;
+        }
+
+        nav.nav-links {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: flex-end;
+
+            gap: 25px;
+
+            list-style: none;
+        }
+
+        nav.nav-links li {
+            list-style: none;
+        }
+
+        nav.nav-links a {
+            position: relative;
+
+            color: #374151;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            transition: 0.3s ease;
+        }
+
+        nav.nav-links a::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: -7px;
+
+            width: 0;
+            height: 2px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #5b35d5,
+                    #2563eb
+                );
+
+            transition: 0.3s ease;
+        }
+
+        nav.nav-links a:hover {
+            color: #5b35d5;
+        }
+
+        nav.nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-btn {
+            display: none;
+
+            width: 45px;
+            height: 45px;
+
+            border: 0;
+
+            border-radius: 10px;
+
+            background: #f3f4f6;
+
+            color: #111827;
+
+            font-size: 26px;
+
+            align-items: center;
+
+            justify-content: center;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            position: relative;
+
+            min-height: 500px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            overflow: hidden;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #5b35d5,
+                    #2563eb
+                );
+        }
+
+        .hero-content {
+            position: relative;
+
+            z-index: 2;
+
+            width: 100%;
+
+            max-width: 850px;
+
+            padding: 80px 25px;
+
+            animation: fadeDown 1s ease;
+        }
+
+        .hero-badge {
+            display: inline-block;
+
+            padding: 9px 18px;
+
+            margin-bottom: 20px;
+
+            border: 1px solid rgba(255,255,255,0.35);
+
+            border-radius: 30px;
+
+            background: rgba(255,255,255,0.12);
+
+            font-size: 13px;
+
+            font-weight: 700;
+        }
+
+        .hero h1 {
+            margin-bottom: 20px;
+
+            font-size: clamp(42px, 6vw, 60px);
+
+            line-height: 1.1;
+        }
+
+        .hero p {
+            max-width: 700px;
+
+            margin: auto;
+
+            color: #e0e7ff;
+
+            line-height: 1.8;
+
+            font-size: 17px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 15px 30px;
+
+            background: white;
+
+            color: #4f32c5;
+
+            border-radius: 50px;
+
+            font-weight: 800;
+
+            transition: 0.3s ease;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-5px);
+
+            box-shadow:
+                0 15px 35px rgba(0,0,0,0.22);
+        }
+
+
+        /* =====================================================
+           FLOATING CIRCLES
+        ===================================================== */
+
+        .circle {
+            position: absolute;
+
+            border-radius: 50%;
+
+            background: rgba(255,255,255,0.10);
+
+            animation:
+                floating 5s ease-in-out infinite;
+        }
+
+        .circle.one {
+            width: 230px;
+            height: 230px;
+
+            left: 5%;
+            top: 10%;
+        }
+
+        .circle.two {
+            width: 320px;
+            height: 320px;
+
+            right: -80px;
+            bottom: -130px;
+
+            animation-delay: 1s;
+        }
+
+        .circle.three {
+            width: 100px;
+            height: 100px;
+
+            right: 25%;
+            top: 15%;
+
+            animation-delay: 2s;
+        }
+
+
+        /* =====================================================
+           SECTION
+        ===================================================== */
+
+        .section {
+            width: min(1200px, calc(100% - 50px));
+
+            margin: auto;
+
+            padding: 90px 0;
+        }
+
+        .section-title {
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+        .section-title span {
+            color: #5b35d5;
+
+            font-size: 13px;
+
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+        .section-title h2 {
+            margin: 10px 0 15px;
+
+            font-size: 40px;
+
+            line-height: 1.2;
+        }
+
+        .section-title p {
+            max-width: 680px;
+
+            margin: auto;
+
+            color: #6b7280;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           FILTER
+        ===================================================== */
+
+        .filters {
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+            margin-bottom: 45px;
+        }
+
+        .filter-btn {
+            padding: 11px 22px;
+
+            border: 1px solid #e5e7eb;
+
+            border-radius: 30px;
+
+            background: white;
+
+            color: #374151;
+
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            color: white;
+
+            border-color: transparent;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #5b35d5,
+                    #2563eb
+                );
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 8px 20px rgba(91,53,213,0.20);
+        }
+
+
+        /* =====================================================
+           FEATURE GRID
+        ===================================================== */
+
+        .features-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+        .feature-card {
+            position: relative;
+
+            padding: 35px 28px;
+
+            background: white;
+
+            border: 1px solid #e8eaf0;
+
+            border-radius: 22px;
+
+            box-shadow:
+                0 10px 30px rgba(20,30,60,0.06);
+
+            overflow: hidden;
+
+            transition:
+                opacity 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.4s ease;
+        }
+
+        .feature-card::before {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            top: 0;
+
+            width: 100%;
+            height: 4px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #5b35d5,
+                    #2563eb
+                );
+
+            transform: scaleX(0);
+
+            transform-origin: left;
+
+            transition: 0.4s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-12px);
+
+            box-shadow:
+                0 25px 55px rgba(37,99,235,0.13);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-card.hidden {
+            display: none;
+        }
+
+
+        /* =====================================================
+           FEATURE ICON
+        ===================================================== */
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            margin-bottom: 22px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ede9fe,
+                    #dbeafe
+                );
+
+            color: #5b35d5;
+
+            font-size: 30px;
+
+            transition: 0.4s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            transform:
+                rotate(-6deg)
+                scale(1.1);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 12px;
+
+            font-size: 21px;
+        }
+
+        .feature-card p {
+            margin-bottom: 20px;
+
+            color: #6b7280;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            margin: 9px 0;
+
+            color: #4b5563;
+
+            font-size: 13px;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+
+            margin-right: 8px;
+
+            color: #5b35d5;
+
+            font-weight: 900;
+        }
+
+
+        /* =====================================================
+           HIGHLIGHT
+        ===================================================== */
+
+        .highlight {
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 50px;
+
+            align-items: center;
+        }
+
+        .smart-label {
+            display: inline-block;
+
+            margin-bottom: 10px;
+
+            color: #5b35d5;
+
+            font-size: 13px;
+
+            font-weight: 800;
+
+            letter-spacing: 2px;
+        }
+
+        .highlight-content h2 {
+            margin-bottom: 18px;
+
+            font-size: 40px;
+
+            line-height: 1.2;
+        }
+
+        .highlight-content > p {
+            margin-bottom: 25px;
+
+            color: #6b7280;
+
+            line-height: 1.8;
+        }
+
+        .highlight-list {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 15px;
+        }
+
+        .highlight-item {
+            padding: 18px;
+
+            border-radius: 15px;
+
+            background: white;
+
+            border: 1px solid #e5e7eb;
+
+            transition: 0.3s ease;
+        }
+
+        .highlight-item:hover {
+            transform: translateY(-5px);
+
+            border-color: #c4b5fd;
+
+            box-shadow:
+                0 12px 25px rgba(91,53,213,0.10);
+        }
+
+        .highlight-item strong {
+            display: block;
+
+            margin-bottom: 5px;
+        }
+
+        .highlight-item small {
+            color: #6b7280;
+        }
+
+
+        /* =====================================================
+           FEATURE VISUAL
+        ===================================================== */
+
+        .feature-visual {
+            position: relative;
+
+            min-height: 430px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #5b35d5,
+                    #2563eb
+                );
+
+            overflow: hidden;
+
+            box-shadow:
+                0 25px 50px rgba(37,99,235,0.20);
+        }
+
+        .dashboard-card {
+            position: relative;
+
+            z-index: 2;
+
+            width: 75%;
+
+            padding: 28px;
+
+            background: white;
+
+            border-radius: 20px;
+
+            box-shadow:
+                0 25px 50px rgba(0,0,0,0.18);
+
+            animation:
+                dashboardFloat 4s ease-in-out infinite;
+        }
+
+        .dashboard-top {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            margin-bottom: 25px;
+        }
+
+        .dashboard-title {
+            font-weight: 800;
+        }
+
+        .dashboard-dot {
+            width: 12px;
+            height: 12px;
+
+            border-radius: 50%;
+
+            background: #22c55e;
+        }
+
+        .progress {
+            height: 10px;
+
+            margin: 15px 0;
+
+            border-radius: 20px;
+
+            background: #e5e7eb;
+
+            overflow: hidden;
+        }
+
+        .progress span {
+            display: block;
+
+            width: 80%;
+            height: 100%;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #5b35d5,
+                    #2563eb
+                );
+
+            animation:
+                progressAnimation 2s ease;
+        }
+
+        .mini-card {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            padding: 15px;
+
+            margin-top: 12px;
+
+            border-radius: 12px;
+
+            background: #f3f4f6;
+        }
+
+        .mini-card span:last-child {
+            color: #16a34a;
+
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           STATS
+        ===================================================== */
+
+        .stats {
+            padding: 75px 25px;
+
+            background: #111827;
+
+            color: white;
+        }
+
+        .stats-container {
+            width: min(1100px, 100%);
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 25px;
+
+            text-align: center;
+        }
+
+        .stat {
+            padding: 20px;
+        }
+
+        .stat h3 {
+            margin-bottom: 8px;
+
+            font-size: 44px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #a78bfa,
+                    #60a5fa
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            background-clip: text;
+        }
+
+        .stat p {
+            color: #cbd5e1;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .cta {
+            padding: 85px 25px;
+
+            text-align: center;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #5b35d5,
+                    #2563eb
+                );
+        }
+
+        .cta h2 {
+            margin-bottom: 15px;
+
+            font-size: 40px;
+        }
+
+        .cta p {
+            margin-bottom: 28px;
+
+            color: #e0e7ff;
+        }
+
+        .cta a {
+            display: inline-block;
+
+            padding: 15px 30px;
+
+            background: white;
+
+            color: #4f32c5;
+
+            border-radius: 50px;
+
+            font-weight: 800;
+
+            transition: 0.3s ease;
+        }
+
+        .cta a:hover {
+            transform: scale(1.06);
+
+            box-shadow:
+                0 15px 35px rgba(0,0,0,0.2);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            padding: 60px 0 25px;
+
+            background: #040815;
+
+            border-top: 1px solid #16223a;
+
+            color: white;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr 1fr;
+
+            gap: 40px;
+
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            margin-bottom: 15px;
+        }
+
+        .footer-logo img {
+            width: 220px;
+            height: 70px;
+
+            display: block;
+
+            object-fit: contain;
+        }
+
+        .footer-about {
+            max-width: 350px;
+
+            color: #8995aa;
+
+            line-height: 1.8;
+        }
+
+        footer h4 {
+            margin-bottom: 18px;
+
+            font-size: 17px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin: 12px 0;
+
+            color: #8995aa;
+        }
+
+        footer li a {
+            transition: 0.3s ease;
+        }
+
+        footer li a:hover {
+            padding-left: 5px;
+
+            color: #00d4ff;
+        }
+
+        .copyright {
+            padding-top: 25px;
+
+            border-top: 1px solid #16223a;
+
+            text-align: center;
+
+            color: #657087;
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           SCROLL REVEAL
+        ===================================================== */
+
+        .reveal {
+            opacity: 0;
+
+            transform: translateY(40px);
+
+            transition:
+                opacity 0.8s ease,
+                transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+
+            transform: translateY(0);
+        }
+
+
+        /* =====================================================
+           AI CHAT
+        ===================================================== */
+
+        .jdm-chat-wrapper {
+            position: relative;
+
+            z-index: 99999;
+        }
+
+        .jdm-chat-toggle {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 62px;
+            height: 62px;
+
+            padding: 0;
+
+            border: 3px solid #fff;
+
+            border-radius: 50%;
+
+            background: #fff;
+
+            overflow: hidden;
+
+            z-index: 99999;
+
+            box-shadow:
+                0 8px 25px rgba(0,0,0,0.30);
+
+            animation:
+                jdmPulse 2s infinite;
+        }
+
+        .jdm-chat-toggle img {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+        }
+
+        .jdm-chat-box {
+            position: fixed;
+
+            right: 25px;
+            bottom: 100px;
+
+            width: 380px;
+            max-width: calc(100% - 30px);
+
+            height: 530px;
+
+            display: none;
+
+            flex-direction: column;
+
+            background: #0d0d0f;
+
+            border: 1px solid rgba(255,255,255,0.12);
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            z-index: 99998;
+
+            box-shadow:
+                0 25px 70px rgba(0,0,0,0.55);
+        }
+
+        .jdm-chat-box.active {
+            display: flex;
+        }
+
+        .jdm-chat-header {
+            padding: 15px 17px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            background: #111114;
+
+            border-bottom:
+                1px solid rgba(255,255,255,0.08);
+        }
+
+        .jdm-chat-brand {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+        }
+
+        .jdm-chat-avatar {
+            width: 43px;
+            height: 43px;
+
+            border-radius: 50%;
+
+            background: #fff;
+
+            padding: 4px;
+
+            object-fit: contain;
+        }
+
+        .jdm-chat-title {
+            display: block;
+
+            color: #fff;
+
+            font-size: 14px;
+        }
+
+        .jdm-chat-status {
+            margin-top: 4px;
+
+            color: #22c55e;
+
+            font-size: 11px;
+        }
+
+        .jdm-chat-close {
+            border: 0;
+
+            background: transparent;
+
+            color: #aaa;
+
+            font-size: 24px;
+
+            line-height: 1;
+        }
+
+        .jdm-messages {
+            flex: 1;
+
+            padding: 18px;
+
+            overflow-y: auto;
+        }
+
+        .jdm-message-row {
+            display: flex;
+
+            gap: 8px;
+
+            align-items: flex-start;
+
+            margin-bottom: 13px;
+        }
+
+        .jdm-message-row.user {
+            justify-content: flex-end;
+        }
+
+        .jdm-message-avatar {
+            width: 28px;
+            height: 28px;
+
+            min-width: 28px;
+
+            border-radius: 50%;
+
+            background: #fff;
+
+            padding: 3px;
+
+            object-fit: contain;
+        }
+
+        .jdm-message {
+            max-width: 80%;
+
+            padding: 11px 13px;
+
+            border-radius: 13px;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+        }
+
+        .jdm-message.bot {
+            border-bottom-left-radius: 4px;
+
+            background: #18181b;
+
+            color: #ddd;
+        }
+
+        .jdm-message.user {
+            border-bottom-right-radius: 4px;
+
+            background: #2563eb;
+
+            color: #fff;
+        }
+
+        .jdm-quick-actions {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 6px;
+
+            margin-top: 10px;
+        }
+
+        .jdm-quick-btn {
+            padding: 6px 10px;
+
+            border: 1px solid #333;
+
+            border-radius: 20px;
+
+            background: #222226;
+
+            color: #ddd;
+
+            font-size: 11px;
+        }
+
+        .jdm-typing {
+            display: none;
+
+            padding: 0 18px 8px;
+
+            color: #777;
+
+            font-size: 12px;
+        }
+
+        .jdm-typing.active {
+            display: block;
+        }
+
+        .jdm-chat-input-area {
+            padding: 12px;
+
+            display: flex;
+
+            gap: 8px;
+
+            background: #0b0b0d;
+
+            border-top:
+                1px solid rgba(255,255,255,0.08);
+        }
+
+        .jdm-chat-input {
+            flex: 1;
+
+            min-width: 0;
+
+            padding: 11px 12px;
+
+            border: 1px solid rgba(255,255,255,0.1);
+
+            border-radius: 10px;
+
+            outline: none;
+
+            background: #18181b;
+
+            color: #fff;
+
+            font-size: 13px;
+        }
+
+        .jdm-chat-input::placeholder {
+            color: #777;
+        }
+
+        .jdm-send {
+            width: 45px;
+
+            border: 0;
+
+            border-radius: 10px;
+
+            background: #2563eb;
+
+            color: #fff;
+
+            font-size: 16px;
+        }
+
+
+        /* =====================================================
+           WHATSAPP
+        ===================================================== */
+
+        .whatsapp-btn {
+            position: fixed;
+
+            left: 20px;
+            bottom: 20px;
+
+            width: 62px;
+            height: 62px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            z-index: 9999;
+
+            border-radius: 50%;
+
+            background: #25D366;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,0.25);
+
+            animation:
+                whatsappPulse 1.8s infinite;
+        }
+
+        .whatsapp-btn img {
+            width: 38px;
+            height: 38px;
+
+            display: block;
+        }
+
+
+        /* =====================================================
+           ANIMATIONS
+        ===================================================== */
+
+        @keyframes fadeDown {
+
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes floating {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+
+        }
+
+        @keyframes dashboardFloat {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+        }
+
+        @keyframes progressAnimation {
+
+            from {
+                width: 0;
+            }
+
+            to {
+                width: 80%;
+            }
+
+        }
+
+        @keyframes jdmPulse {
+
+            0% {
+                box-shadow:
+                    0 0 0 0 rgba(37,99,235,0.5);
+            }
+
+            70% {
+                box-shadow:
+                    0 0 0 14px rgba(37,99,235,0);
+            }
+
+            100% {
+                box-shadow:
+                    0 0 0 0 rgba(37,99,235,0);
+            }
+
+        }
+
+        @keyframes whatsappPulse {
+
+            0% {
+                transform: scale(1);
+
+                box-shadow:
+                    0 0 0 0 rgba(37,211,102,0.7);
+            }
+
+            70% {
+                transform: scale(1.08);
+
+                box-shadow:
+                    0 0 0 15px rgba(37,211,102,0);
+            }
+
+            100% {
+                transform: scale(1);
+
+                box-shadow:
+                    0 0 0 0 rgba(37,211,102,0);
+            }
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - 900px
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .navbar {
+                min-height: 75px;
+            }
+
+            .header-logo {
+                width: 180px;
+                height: 60px;
+            }
+
+            .menu-btn {
+                display: flex;
+            }
+
+            nav.nav-links {
+                position: absolute;
+
+                top: 75px;
+                left: 0;
+
+                width: 100%;
+
+                padding: 20px 25px;
+
+                display: flex;
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                gap: 0;
+
+                background: #fff;
+
+                border-bottom: 1px solid #e5e7eb;
+
+                box-shadow:
+                    0 15px 30px rgba(0,0,0,0.08);
+
+                transform: translateY(-150%);
+
+                opacity: 0;
+
+                visibility: hidden;
+
+                transition:
+                    transform 0.35s ease,
+                    opacity 0.35s ease,
+                    visibility 0.35s ease;
+            }
+
+            nav.nav-links.active {
+                transform: translateY(0);
+
+                opacity: 1;
+
+                visibility: visible;
+            }
+
+            nav.nav-links li {
+                width: 100%;
+            }
+
+            nav.nav-links a {
+                display: block;
+
+                width: 100%;
+
+                padding: 13px 5px;
+            }
+
+            nav.nav-links a::after {
+                display: none;
+            }
+
+            .features-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .highlight {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-container {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE - 600px
+        ===================================================== */
+
+        @media (max-width: 600px) {
+
+            .container,
+            .navbar,
+            .section {
+                width: min(100% - 30px, 1200px);
+            }
+
+            .header-logo {
+                width: 160px;
+                height: 55px;
+            }
+
+            .hero {
+                min-height: 450px;
+            }
+
+            .hero-content {
+                padding: 65px 15px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .circle.one {
+                width: 150px;
+                height: 150px;
+            }
+
+            .circle.two {
+                width: 220px;
+                height: 220px;
+            }
+
+            .circle.three {
+                width: 70px;
+                height: 70px;
+            }
+
+            .section {
+                padding: 70px 0;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .highlight-content h2 {
+                font-size: 32px;
+            }
+
+            .highlight-list {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-visual {
+                min-height: 350px;
+            }
+
+            .dashboard-card {
+                width: 85%;
+
+                padding: 20px;
+            }
+
+            .stats {
+                padding: 60px 15px;
+            }
+
+            .stats-container {
+                grid-template-columns: 1fr 1fr;
+
+                gap: 10px;
+            }
+
+            .stat h3 {
+                font-size: 34px;
+            }
+
+            .stat p {
+                font-size: 13px;
+            }
+
+            .cta {
+                padding: 70px 20px;
+            }
+
+            .cta h2 {
+                font-size: 30px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+            }
+
+            .footer-logo img {
+                width: 180px;
+                height: 60px;
+            }
+
+            .jdm-chat-toggle {
+                right: 15px;
+                bottom: 15px;
+            }
+
+            .jdm-chat-box {
+                right: 15px;
+
+                bottom: 85px;
+
+                width: calc(100% - 30px);
+
+                height: 490px;
+            }
+
+            .whatsapp-btn {
+                left: 15px;
+                bottom: 15px;
+
+                width: 55px;
+                height: 55px;
+            }
+
+            .whatsapp-btn img {
+                width: 33px;
+                height: 33px;
+            }
+
+        }
+
+
+        /* =====================================================
+           REDUCED MOTION
+        ===================================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+
+                animation-duration: 0.01ms !important;
+
+                animation-iteration-count: 1 !important;
+
+                transition-duration: 0.01ms !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header id="header">
+
+        <div class="navbar">
+
+            <a href="index.html" class="logo">
+
+                <img
+                    src="/Image/jai-haldunia-logo.jpeg"
+                    alt="Jai Digital Marketing"
+                    class="header-logo"
+                >
+
+            </a>
+
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                type="button"
+                aria-label="Open navigation"
+                aria-controls="navMenu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+
+            <nav
+                class="nav-links"
+                id="navMenu"
+                aria-label="Primary Navigation"
+            >
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+
+                <li>
+                    <a href="career.html">Career</a>
+                </li>
+
+                <li>
+                    <a href="blog.html">Blog</a>
+                </li>
+
+             <li><a href="contact.html">Contact</a></li>
+
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <section class="hero">
+
+        <div class="circle one"></div>
+
+        <div class="circle two"></div>
+
+        <div class="circle three"></div>
+
+
+        <div class="hero-content">
+
+            <span class="hero-badge">
+                POWERFUL • MODERN • RELIABLE
+            </span>
+
+            <h1>
+                Powerful Features
+            </h1>
+
+            <p>
+                Discover the features and capabilities that help
+                businesses build a stronger digital presence,
+                improve performance and achieve measurable growth.
+            </p>
+
+            <a href="#features" class="hero-btn">
+                Explore Features →
+            </a>
+
+        </div>
+
+    </section>
+
+<section style="background:#f7f9fc;padding:60px 20px;font-family:Arial,Helvetica,sans-serif;">
+  <div style="max-width:1200px;margin:0 auto;">
+
+
+<div style="text-align:center;margin-bottom:42px;">
+  <span style="display:inline-block;background:#eef4ff;color:#2563eb;padding:7px 16px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.7px;margin-bottom:12px;">
+    LANGUAGE TRANSLATION &amp; COMMUNICATION
+  </span>
+
+  <h2 style="margin:0 0 12px;color:#172033;font-size:34px;line-height:1.3;font-weight:700;">
+    Google Translation &amp; Multilingual Communication
+  </h2>
+
+  <p style="max-width:800px;margin:0 auto;color:#667085;font-size:15px;line-height:1.8;">
+    Explore translation and interpretation tools that can support multilingual communication for education, travel, business, and everyday language needs.
+  </p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;">
+
+  <!-- Google Translate -->
+  <article class="col-12" style="width:100%;flex:0 0 100%;background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:32px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+    <div style="display:flex;align-items:flex-start;gap:18px;margin-bottom:20px;">
+      <div style="width:58px;height:58px;min-width:58px;background:#eff6ff;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;">
+        🌐
+      </div>
+
+      <div>
+      
+        <h3 style="margin:0;color:#172033;font-size:27px;line-height:1.35;">
+          Google Translate
+        </h3>
+      </div>
+    </div>
+
+    <div style="color:#667085;font-size:14px;line-height:1.9;columns:2;column-gap:42px;">
+
+      <p style="margin:0 0 16px;">
+      
+        <strong style="color:red;">Google Translate</strong> is a widely used online translation tool that helps users convert text, phrases, sentences, documents, and other content from one language into another. It can be useful for students, professionals, travelers, businesses, and website owners who need quick translations for everyday communication or basic content understanding.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        With <strong style="color:red;">Google Translate</strong>, users can enter text manually or use available input methods to translate content between supported languages. The service can be useful when reading foreign-language websites, understanding messages, preparing basic multilingual communication, or checking the general meaning of unfamiliar words and phrases.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Businesses can benefit from translation tools when communicating with customers from different regions. Website content, product information, customer messages, and basic marketing materials may require multilingual support. Translation technology can provide a convenient starting point, although important professional, legal, medical, or specialized content may require review by a qualified human translator.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        <strong style="color:red;">Google Translate</strong> can also support language learning by allowing users to compare words and phrases across languages. Students can use translation tools to understand unfamiliar vocabulary, explore sentence structures, and practice reading in another language. Users should consider context because direct translation may not always communicate cultural meaning, tone, or industry-specific terminology accurately.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        For digital businesses, multilingual communication can make information more accessible to a broader audience. Before publishing translated website content, businesses should review spelling, grammar, terminology, formatting, and cultural context. Translation technology continues to develop and can provide convenient assistance for everyday language needs.
+      </p>
+
+      <p style="margin:0;">
+        Users should select the appropriate language pair, review the translated result, and make corrections when necessary. For important documents, professional review remains valuable because accuracy, context, and meaning can be critical to effective communication.
+      </p>
+
+    </div>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+      ✓ Multilingual communication &nbsp;&nbsp; ✓ Language learning &nbsp;&nbsp; ✓ Content translation
+    </div>
+  </article>
+
+
+  <!-- Google Interpreter -->
+  <article class="col-6" style="width:calc(50% - 12px);flex:0 0 calc(50% - 12px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+    <div style="width:56px;height:56px;background:#f0fdf4;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:27px;margin-bottom:18px;">
+      🗣️
+    </div>
+
+    <h3 style="margin:0 0 16px;color:#172033;font-size:26px;line-height:1.35;">
+      Google Interpreter
+    </h3>
+
+    <div style="color:#667085;font-size:14px;line-height:1.9;">
+
+      <p style="margin:0 0 16px;">
+        <strong style="color:brown;">Google Interpreter</strong> is a useful concept for people who need technology-assisted language interpretation and communication across different languages. Interpretation tools can help users understand spoken conversations, translated phrases, and multilingual information without requiring extensive language knowledge. Such technology can be useful for travelers, students, professionals, businesses, and people communicating with international audiences.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        A modern <strong style="color:brown;">Google Interpreter</strong> solution can support communication by processing spoken or written language and providing translated information in a different language. Depending on available features, users may be able to speak into a device, select languages, and receive translated output. This can make basic conversations more convenient when people do not share the same native language.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        Language interpretation technology can be particularly useful during travel. Users may need help communicating with hotel staff, transportation providers, restaurants, shops, or local service providers. Businesses can also use multilingual technology to support international customers, understand inquiries, and make information more accessible.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        A <strong style="color:brown;">Google Interpreter</strong> tool can also be helpful for educational purposes. Students learning another language can use translation and interpretation technology to understand unfamiliar expressions, practice vocabulary, and compare different languages. However, automated interpretation may not always capture cultural context, tone, regional expressions, or specialized terminology accurately.
+      </p>
+
+      <p style="margin:0;">
+        For professional communication, users should review translated information carefully when the subject involves legal, medical, financial, technical, or contractual details. Human interpretation or professional translation may be more appropriate when accuracy and context are critical. Combining technology with appropriate human review can help maintain effective communication across different language backgrounds.
+      </p>
+
+    </div>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+      ✓ Spoken communication &nbsp; ✓ Travel support
+    </div>
+  </article>
+
+
+  <!-- Google Translate App -->
+  <article class="col-6" style="width:calc(50% - 12px);flex:0 0 calc(50% - 12px);background:#ffffff;border:1px solid #e2e8f0;border-radius:22px;padding:30px;box-sizing:border-box;box-shadow:0 10px 30px rgba(15,23,42,.06);">
+
+    <div style="width:56px;height:56px;background:#fff7ed;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:27px;margin-bottom:18px;">
+      📱
+    </div>
+
+    <h3 style="margin:0 0 16px;color:#172033;font-size:26px;line-height:1.35;">
+      Google Translate App
+    </h3>
+
+    <div style="color:#667085;font-size:14px;line-height:1.9;">
+
+      <p style="margin:0 0 16px;">
+        The <strong style="color:blue;">Google Translate App</strong> is a convenient language translation tool designed to help users understand and communicate across different languages. It can be useful for students, travelers, professionals, businesses, and anyone who regularly works with multilingual content. Translation technology makes it easier to understand words, phrases, sentences, and other information in different languages.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        The <strong style="color:blue;">Google Translate App</strong> can provide several useful features depending on the device and available language support. Users can enter text manually, speak phrases, or use other supported translation methods to understand information in another language. These features can be helpful while traveling, communicating with international customers, reading foreign-language content, or learning a new language.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        For travelers, translation technology can assist with everyday situations such as understanding signs, menus, directions, hotel information, and basic conversations. Students can use translation tools to explore vocabulary, compare phrases, and improve their understanding of unfamiliar languages. Businesses may also use translation applications to communicate with customers, partners, and audiences from different regions.
+      </p>
+
+      <p style="margin:0 0 16px;">
+        The <strong style="color:blue;">Google Translate App</strong> can be useful for quick everyday translations, but users should consider context and accuracy. Automated translations may not always capture cultural expressions, technical terminology, regional language differences, or the intended tone of a message. Important legal, medical, financial, or professional documents may require review by a qualified human translator.
+      </p>
+
+      <p style="margin:0;">
+        Users can improve translation results by selecting the correct source and target languages and entering clear, complete text. When translating spoken language, speaking clearly and using simple sentences can also help produce more understandable results. For important communications, translated content should be reviewed carefully before publishing or sharing.
+      </p>
+
+    </div>
+
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #edf0f5;color:#475467;font-size:13px;font-weight:600;">
+      ✓ Mobile translation &nbsp; ✓ Travel assistance
+    </div>
+  </article>
+
+</div>
+
+
+  </div>
+</section>
+
+
+    <!-- =====================================================
+         FEATURES
+    ===================================================== -->
+
+    <section class="section" id="features">
+
+        <div class="section-title reveal">
+
+            <span>What We Offer</span>
+
+            <h2>
+                Everything You Need
+            </h2>
+
+            <p>
+                Our solutions combine modern technology,
+                creative design and strategic thinking to
+                deliver powerful business experiences.
+            </p>
+
+        </div>
+
+
+        <!-- FILTER -->
+
+        <div class="filters reveal">
+
+            <button
+                class="filter-btn active"
+                data-filter="all"
+                type="button"
+            >
+                All Features
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="design"
+                type="button"
+            >
+                Design
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="marketing"
+                type="button"
+            >
+                Marketing
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="technology"
+                type="button"
+            >
+                Technology
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="support"
+                type="button"
+            >
+                Support
+            </button>
+
+        </div>
+
+
+
+        <!-- FEATURE CARDS -->
+
+        <div class="features-grid">
+
+
+            <!-- Feature 1 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="design"
+            >
+
+                <div class="feature-icon">
+                    
+                    <a href="service/website-design.html">
+                        <button>🎨</button>
+                    </a>
+                </div>
+
+                <h3>
+                    Creative Design
+                </h3>
+
+                <p>
+                    Create modern and visually impressive
+                    digital experiences designed around
+                    your brand identity.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>Modern UI Design</li>
+
+                    <li>Brand Identity</li>
+
+                    <li>Responsive Layouts</li>
+
+                    <li>Creative Graphics</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 2 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="marketing"
+            >
+
+                <div class="feature-icon">
+                       <a href="contact/digital-marketing-and-consulting.html">
+                        <button>📈</button>  
+                       </a> 
+                </div>
+
+                <h3>
+                    Digital Marketing
+                </h3>
+
+                <p>
+                    Reach the right audience and grow your
+                    online presence with data-driven
+                    marketing strategies.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>SEO Strategy</li>
+
+                    <li>Social Media Marketing</li>
+
+                    <li>Google Ads</li>
+
+                    <li>Performance Tracking</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 3 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="technology"
+            >
+
+                <div class="feature-icon">
+                  
+<a href="features/web-development.html">
+<button>💻</button>
+</a>
+
+
+ 
+                </div>
+
+                <h3>
+                    Web Development
+                </h3>
+
+                <p>
+                    Build fast, responsive and scalable
+                    websites using modern web technologies.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>HTML / CSS / JavaScript</li>
+
+                    <li>Responsive Websites</li>
+
+                    <li>Performance Optimization</li>
+
+                    <li>Clean Code</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 4 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="technology"
+            >
+
+                <div class="feature-icon">
+                                     
+<a href="features/high-performance.html">
+<button>⚡</button>
+</a>
+                </div>
+
+                <h3>
+                    High Performance
+                </h3>
+
+                <p>
+                    Optimized digital experiences designed
+                    for speed, smooth interaction and
+                    better user experience.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>Fast Loading</li>
+
+                    <li>Optimized Assets</li>
+
+                    <li>Clean Architecture</li>
+
+                    <li>Performance Focused</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 5 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="support"
+            >
+
+                <div class="feature-icon">
+                                   
+<a href="features/web-development.html">
+<button>🛡</button>
+</a>  
+                </div>
+
+                <h3>
+                    Security
+                </h3>
+
+                <p>
+                    Protect your website and digital
+                    infrastructure with security-focused
+                    development practices.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>Secure Development</li>
+
+                    <li>Data Protection</li>
+
+                    <li>Regular Updates</li>
+
+                    <li>Security Monitoring</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 6 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="support"
+            >
+
+                <div class="feature-icon">
+                                   
+<a href="features/security.html">
+<button>🎧</button>
+</a>  
+                </div>
+
+                <h3>
+                    Dedicated Support
+                </h3>
+
+                <p>
+                    Get reliable assistance and ongoing
+                    support whenever your business needs it.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>Technical Support</li>
+
+                    <li>Website Maintenance</li>
+
+                    <li>Regular Updates</li>
+
+                    <li>Quick Assistance</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 7 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="design"
+            >
+
+                <div class="feature-icon">
+                                    
+<a href="features/mobile-responsive.html">
+<button>📱</button>
+</a> 
+                </div>
+
+                <h3>
+                    Mobile Responsive
+                </h3>
+
+                <p>
+                    Your website looks professional and
+                    works smoothly across phones, tablets
+                    and desktop devices.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>Mobile First</li>
+
+                    <li>Tablet Compatible</li>
+
+                    <li>Desktop Optimized</li>
+
+                    <li>Touch Friendly</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 8 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="marketing"
+            >
+
+                <div class="feature-icon">
+                                     
+<a href="/service/search-engine-optimization.html">
+<button>🔍</button>
+</a>
+                </div>
+
+                <h3>
+                    SEO Friendly
+                </h3>
+
+                <p>
+                    Search-engine-friendly structures that
+                    help your website become easier to
+                    discover online.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>SEO Structure</li>
+
+                    <li>Meta Optimization</li>
+
+                    <li>Clean URLs</li>
+
+                    <li>Search Visibility</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Feature 9 -->
+
+            <div
+                class="feature-card reveal"
+                data-category="technology"
+            >
+
+                <div class="feature-icon">
+                                 
+<a href="features/analytics.html">
+<button>📊</button>
+</a>    
+                </div>
+
+                <h3>
+                    Analytics
+                </h3>
+
+                <p>
+                    Track important website and marketing
+                    metrics to understand performance and
+                    make informed decisions.
+                </p>
+
+                <ul class="feature-list">
+
+                    <li>Performance Reports</li>
+
+                    <li>Traffic Analysis</li>
+
+                    <li>Conversion Tracking</li>
+
+                    <li>Data Insights</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FEATURE HIGHLIGHT
+    ===================================================== -->
+
+    <section class="section">
+
+        <div class="highlight">
+
+
+            <div class="highlight-content reveal">
+
+                <span class="smart-label">
+                    SMART SOLUTIONS
+                </span>
+
+                <h2>
+                    Built For Modern Businesses
+                </h2>
+
+                <p>
+                    We combine design, technology and digital
+                    marketing to create solutions that are
+                    practical, scalable and focused on business
+                    growth.
+                </p>
+
+
+                <div class="highlight-list">
+
+                    <div class="highlight-item">
+
+                        <strong>
+                            🚀 Fast
+                        </strong>
+
+                        <small>
+                            Optimized performance
+                        </small>
+
+                    </div>
+
+
+                    <div class="highlight-item">
+
+                        <strong>
+                            🔒 Secure
+                        </strong>
+
+                        <small>
+                            Security-focused approach
+                        </small>
+
+                    </div>
+
+
+                    <div class="highlight-item">
+
+                        <strong>
+                            📱 Responsive
+                        </strong>
+
+                        <small>
+                            Works on every device
+                        </small>
+
+                    </div>
+
+
+                    <div class="highlight-item">
+
+                        <strong>
+                            📈 Scalable
+                        </strong>
+
+                        <small>
+                            Ready for business growth
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- VISUAL -->
+
+            <div class="feature-visual reveal">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-top">
+
+                        <span class="dashboard-title">
+                            Project Performance
+                        </span>
+
+                        <span class="dashboard-dot"></span>
+
+                    </div>
+
+
+                    <small>
+                        Overall Progress
+                    </small>
+
+                    <div class="progress">
+                        <span></span>
+                    </div>
+
+
+                    <div class="mini-card">
+
+                        <span>
+                            Website
+                        </span>
+
+                        <span>
+                            +92%
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-card">
+
+                        <span>
+                            Marketing
+                        </span>
+
+                        <span>
+                            +78%
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-card">
+
+                        <span>
+                            Performance
+                        </span>
+
+                        <span>
+                            +85%
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         STATS
+    ===================================================== -->
+
+    <section class="stats">
+
+        <div class="stats-container">
+
+            <div class="stat reveal">
+
+                <h3
+                    class="counter"
+                    data-target="150"
+                >
+                    0
+                </h3>
+
+                <p>
+                    Projects Completed
+                </p>
+
+            </div>
+
+
+            <div class="stat reveal">
+
+                <h3
+                    class="counter"
+                    data-target="80"
+                >
+                    0
+                </h3>
+
+                <p>
+                    Happy Clients
+                </p>
+
+            </div>
+
+
+            <div class="stat reveal">
+
+                <h3
+                    class="counter"
+                    data-target="25"
+                >
+                    0
+                </h3>
+
+                <p>
+                    Features & Services
+                </p>
+
+            </div>
+
+
+            <div class="stat reveal">
+
+                <h3
+                    class="counter"
+                    data-target="5"
+                >
+                    0
+                </h3>
+
+                <p>
+                    Years Experience
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CTA
+    ===================================================== -->
+
+    <section class="cta">
+
+        <h2>
+            Ready To Upgrade Your Business?
+        </h2>
+
+        <p>
+            Let's build a powerful digital solution
+            for your business.
+        </p>
+
+        <a href="contact.html">
+            Start Your Project →
+        </a>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         AI CHAT
+    ===================================================== -->
+
+    <div class="jdm-chat-wrapper">
+
+        <!-- Floating Button -->
+
+        <button
+            class="jdm-chat-toggle"
+            id="jdmChatToggle"
+            type="button"
+            aria-label="Open Jai Digital Marketing AI"
+            aria-controls="jdmAIBox"
+            aria-expanded="false"
+        >
+
+            <img
+                src="/Image/ai-chat-box.jpeg"
+                alt="Jai Digital Marketing AI"
+            >
+
+        </button>
+
+
+        <!-- Chat Box -->
+
+        <div
+            class="jdm-chat-box"
+            id="jdmAIBox"
+            role="dialog"
+            aria-modal="false"
+            aria-labelledby="jdmChatTitle"
+        >
+
+            <!-- Chat Header -->
+
+            <div class="jdm-chat-header">
+
+                <div class="jdm-chat-brand">
+
+                    <img
+                        src="/Image/favicon.png"
+                        alt="Jai Digital Marketing"
+                        class="jdm-chat-avatar"
+                    >
+
+                    <div>
+
+                        <strong
+                            class="jdm-chat-title"
+                            id="jdmChatTitle"
+                        >
+                            Jai Digital Marketing AI
+                        </strong>
+
+                        <div class="jdm-chat-status">
+                            ● Online
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="jdm-chat-close"
+                    id="jdmChatClose"
+                    type="button"
+                    aria-label="Close chat"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- Messages -->
+
+            <div
+                class="jdm-messages"
+                id="jdmMessages"
+                aria-live="polite"
+            >
+
+                <div class="jdm-message-row">
+
+                    <img
+                        src="/Image/favicon.png"
+                        alt="AI"
+                        class="jdm-message-avatar"
+                    >
+
+                    <div class="jdm-message bot">
+
+                        👋 Hello! Welcome to
+                        <strong>
+                            Jai Digital Marketing
+                        </strong>.
+
+                        <br><br>
+
+                        I'm your AI Assistant.
+                        How can I help you today?
+
+
+                        <div class="jdm-quick-actions">
+
+                            <button
+                                class="jdm-quick-btn"
+                                type="button"
+                                data-message="SEO Services"
+                            >
+                                SEO
+                            </button>
+
+                            <button
+                                class="jdm-quick-btn"
+                                type="button"
+                                data-message="Google Ads"
+                            >
+                                Google Ads
+                            </button>
+
+                            <button
+                                class="jdm-quick-btn"
+                                type="button"
+                                data-message="Website Design"
+                            >
+                                Website
+                            </button>
+
+                            <button
+                                class="jdm-quick-btn"
+                                type="button"
+                                data-message="Pricing"
+                            >
+                                Pricing
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Typing -->
+
+            <div
+                class="jdm-typing"
+                id="jdmTyping"
+            >
+                AI is typing...
+            </div>
+
+
+            <!-- Input -->
+
+            <div class="jdm-chat-input-area">
+
+                <input
+                    type="text"
+                    id="jdmInput"
+                    class="jdm-chat-input"
+                    placeholder="Ask about our services..."
+                    autocomplete="off"
+                    aria-label="Ask about our services"
+                >
+
+                <button
+                    class="jdm-send"
+                    id="jdmSend"
+                    type="button"
+                    aria-label="Send message"
+                >
+                    ➤
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- About -->
+
+                <div>
+
+                    <div class="footer-logo">
+
+                        <img
+                            src="/Image/jai-haldunia-logo.jpeg"
+                            alt="Jai Digital Marketing"
+                        >
+
+                    </div>
+
+                    <p class="footer-about">
+                        Professional digital marketing solutions
+                        for businesses looking to build, grow and
+                        scale their online presence.
+                    </p>
+
+                </div>
+
+
+                <!-- Company -->
+
+                <div>
+
+                    <h4>
+                        Company
+                    </h4>
+
+                    <ul>
+
+                       <li>
+                            <a href="digital-marketing.html">
+                                Digital Marketing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="team.html">
+                                Team
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="testimonial.html">
+                                Testimonial
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pricing.html">
+                                Pricing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="faq.html">
+                                Faq
+                            </a>
+                        </li>
+                          
+                          <li>
+                             <a href="sitemap.html">Sitemap</a>
+                              </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Services -->
+
+                <div>
+
+                    <h4>
+                        Services
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="solutions.html">
+                                Solutions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="industries.html">
+                                Industries
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="case-study.html">
+                                Case Study
+                            </a>
+                        </li>
+
+                       
+
+                        <li>
+                            <a href="privacy-policy.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                    <li> <a href="terms-%26-condition.html">Terms and Condition</a></li>
+
+                     <li> <a href="canva-design-services.html">Canva Design Services</a></li>
+
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div>
+
+                    <h4>
+                        Quick Links
+                    </h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="projects.html">
+                                Projects
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="clients.html">
+                                Clients
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="features.html">
+                                Features
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html">
+                                Gallery
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="products.html">
+                                Products
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+
+                © 2026 Jai Digital Marketing.
+                All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         WHATSAPP
+    ===================================================== -->
+
+    <a
+        href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Digital%20Marketing%20Services."
+        class="whatsapp-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Jai Digital Marketing on WhatsApp"
+    >
+
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+            alt="WhatsApp"
+        >
+
+    </a>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        const menuBtn =
+            document.getElementById("menuBtn");
+
+        const navMenu =
+            document.getElementById("navMenu");
+
+
+        menuBtn.addEventListener("click", () => {
+
+            const isOpen =
+                navMenu.classList.toggle("active");
+
+            menuBtn.setAttribute(
+                "aria-expanded",
+                isOpen
+            );
+
+            menuBtn.setAttribute(
+                "aria-label",
+                isOpen
+                    ? "Close navigation"
+                    : "Open navigation"
+            );
+
+        });
+
+
+        document
+            .querySelectorAll(".nav-links a")
+            .forEach(link => {
+
+                link.addEventListener("click", () => {
+
+                    navMenu.classList.remove("active");
+
+                    menuBtn.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+
+                    menuBtn.setAttribute(
+                        "aria-label",
+                        "Open navigation"
+                    );
+
+                });
+
+            });
+
+
+
+        /* =====================================================
+           FEATURE FILTER
+        ===================================================== */
+
+        const filterButtons =
+            document.querySelectorAll(".filter-btn");
+
+        const featureCards =
+            document.querySelectorAll(".feature-card");
+
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                filterButtons.forEach(btn => {
+
+                    btn.classList.remove("active");
+
+                });
+
+
+                button.classList.add("active");
+
+
+                const filter =
+                    button.dataset.filter;
+
+
+                featureCards.forEach(card => {
+
+                    const category =
+                        card.dataset.category;
+
+
+                    if (
+                        filter === "all" ||
+                        category === filter
+                    ) {
+
+                        card.classList.remove("hidden");
+
+                        card.style.opacity = "0";
+
+                        card.style.transform =
+                            "translateY(20px)";
+
+
+                        requestAnimationFrame(() => {
+
+                            card.style.opacity = "1";
+
+                            card.style.transform =
+                                "translateY(0)";
+
+                        });
+
+                    } else {
+
+                        card.classList.add("hidden");
+
+                    }
+
+                });
+
+            });
+
+        });
+
+
+
+        /* =====================================================
+           SCROLL REVEAL
+        ===================================================== */
+
+        const revealElements =
+            document.querySelectorAll(".reveal");
+
+
+        const revealObserver =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add(
+                                "active"
+                            );
+
+                            revealObserver.unobserve(
+                                entry.target
+                            );
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.15
+                }
+            );
+
+
+        revealElements.forEach(element => {
+
+            revealObserver.observe(element);
+
+        });
+
+
+
+        /* =====================================================
+           COUNTERS
+        ===================================================== */
+
+        const counters =
+            document.querySelectorAll(".counter");
+
+        let counterStarted = false;
+
+
+        const statsSection =
+            document.querySelector(".stats");
+
+
+        const counterObserver =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (
+                            entry.isIntersecting &&
+                            !counterStarted
+                        ) {
+
+                            counterStarted = true;
+
+
+                            counters.forEach(counter => {
+
+                                const target =
+                                    Number(
+                                        counter.dataset.target
+                                    );
+
+                                let current = 0;
+
+                                const duration = 1500;
+
+                                const startTime =
+                                    performance.now();
+
+
+                                function updateCounter(
+                                    currentTime
+                                ) {
+
+                                    const progress =
+                                        Math.min(
+                                            (currentTime - startTime)
+                                            / duration,
+                                            1
+                                        );
+
+
+                                    current =
+                                        Math.floor(
+                                            progress * target
+                                        );
+
+
+                                    counter.textContent =
+                                        current + "+";
+
+
+                                    if (progress < 1) {
+
+                                        requestAnimationFrame(
+                                            updateCounter
+                                        );
+
+                                    } else {
+
+                                        counter.textContent =
+                                            target + "+";
+
+                                    }
+
+                                }
+
+
+                                requestAnimationFrame(
+                                    updateCounter
+                                );
+
+                            });
+
+
+                            counterObserver.unobserve(
+                                entry.target
+                            );
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.5
+                }
+            );
+
+
+        if (statsSection) {
+
+            counterObserver.observe(
+                statsSection
+            );
+
+        }
+
+
+
+        /* =====================================================
+           HEADER SHADOW
+        ===================================================== */
+
+        const header =
+            document.getElementById("header");
+
+
+        function updateHeaderShadow() {
+
+            if (window.scrollY > 50) {
+
+                header.style.boxShadow =
+                    "0 8px 30px rgba(0,0,0,0.08)";
+
+            } else {
+
+                header.style.boxShadow =
+                    "none";
+
+            }
+
+        }
+
+
+        window.addEventListener(
+            "scroll",
+            updateHeaderShadow,
+            {
+                passive: true
+            }
+        );
+
+
+        updateHeaderShadow();
+
+
+
+        /* =====================================================
+           AI CHAT
+        ===================================================== */
+
+        const chatToggle =
+            document.getElementById("jdmChatToggle");
+
+        const chatBox =
+            document.getElementById("jdmAIBox");
+
+        const chatClose =
+            document.getElementById("jdmChatClose");
+
+        const messages =
+            document.getElementById("jdmMessages");
+
+        const chatInput =
+            document.getElementById("jdmInput");
+
+        const sendButton =
+            document.getElementById("jdmSend");
+
+        const typing =
+            document.getElementById("jdmTyping");
+
+
+        function setChatState(open) {
+
+            chatBox.classList.toggle(
+                "active",
+                open
+            );
+
+            chatToggle.setAttribute(
+                "aria-expanded",
+                open
+            );
+
+
+            if (open) {
+
+                setTimeout(() => {
+
+                    chatInput.focus();
+
+                }, 100);
+
+            }
+
+        }
+
+
+        chatToggle.addEventListener(
+            "click",
+            () => {
+
+                setChatState(
+                    !chatBox.classList.contains("active")
+                );
+
+            }
+        );
+
+
+        chatClose.addEventListener(
+            "click",
+            () => {
+
+                setChatState(false);
+
+            }
+        );
+
+
+
+        /* QUICK BUTTONS */
+
+        document
+            .querySelectorAll(".jdm-quick-btn")
+            .forEach(button => {
+
+                button.addEventListener(
+                    "click",
+                    () => {
+
+                        chatInput.value =
+                            button.dataset.message;
+
+                        sendMessage();
+
+                    }
+                );
+
+            });
+
+
+
+        /* USER MESSAGE */
+
+        function addUserMessage(text) {
+
+            const row =
+                document.createElement("div");
+
+            row.className =
+                "jdm-message-row user";
+
+
+            const message =
+                document.createElement("div");
+
+            message.className =
+                "jdm-message user";
+
+            message.textContent =
+                text;
+
+
+            row.appendChild(message);
+
+            messages.appendChild(row);
+
+            messages.scrollTop =
+                messages.scrollHeight;
+
+        }
+
+
+
+        /* BOT MESSAGE */
+
+        function addBotMessage(text) {
+
+            const row =
+                document.createElement("div");
+
+            row.className =
+                "jdm-message-row";
+
+
+            const logo =
+                document.createElement("img");
+
+            logo.src =
+                "/Image/favicon.png";
+
+            logo.alt =
+                "Jai Digital Marketing AI";
+
+            logo.className =
+                "jdm-message-avatar";
+
+
+            const message =
+                document.createElement("div");
+
+            message.className =
+                "jdm-message bot";
+
+            message.textContent =
+                text;
+
+
+            row.appendChild(logo);
+
+            row.appendChild(message);
+
+            messages.appendChild(row);
+
+            messages.scrollTop =
+                messages.scrollHeight;
+
+        }
+
+
+
+        /* AI REPLIES */
+
+        function getAIReply(text) {
+
+            const msg =
+                text.toLowerCase();
+
+
+            if (
+                msg.includes("seo") ||
+                msg.includes("search engine")
+            ) {
+
+                return "Jai Digital Marketing provides SEO services including Keyword Research, On-Page SEO, Technical SEO, Off-Page SEO and Local SEO.";
+
+            }
+
+
+            if (
+                msg.includes("google ads") ||
+                msg.includes("ppc")
+            ) {
+
+                return "We provide Google Ads services including Search Ads, Display Ads, Performance Max, Remarketing and Conversion Tracking.";
+
+            }
+
+
+            if (
+                msg.includes("facebook") ||
+                msg.includes("instagram") ||
+                msg.includes("meta ads")
+            ) {
+
+                return "Our Meta Ads services include Lead Generation, Brand Awareness, Retargeting, Audience Targeting and Conversion Campaigns.";
+
+            }
+
+
+            if (
+                msg.includes("website") ||
+                msg.includes("web design") ||
+                msg.includes("web development")
+            ) {
+
+                return "Yes! Jai Digital Marketing creates modern, responsive and professional business websites and landing pages.";
+
+            }
+
+
+            if (
+                msg.includes("digital marketing") ||
+                msg.includes("marketing service")
+            ) {
+
+                return "Our Digital Marketing services include SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing and Website Development.";
+
+            }
+
+
+            if (
+                msg.includes("social media") ||
+                msg.includes("smm")
+            ) {
+
+                return "We provide Social Media Marketing services including content planning, creative posts, audience engagement and paid campaigns.";
+
+            }
+
+
+            if (
+                msg.includes("price") ||
+                msg.includes("pricing") ||
+                msg.includes("cost")
+            ) {
+
+                return "Pricing depends on your business requirements and selected services. Please share your requirements for a suitable plan.";
+
+            }
+
+
+            if (
+                msg.includes("contact") ||
+                msg.includes("phone") ||
+                msg.includes("number")
+            ) {
+
+                return "You can contact Jai Digital Marketing through the Contact page. Our team will be happy to discuss your requirements.";
+
+            }
+
+
+            if (
+                msg.includes("hello") ||
+                msg.includes("hi") ||
+                msg.includes("hey")
+            ) {
+
+                return "Hello! 👋 Welcome to Jai Digital Marketing. How can I help you today?";
+
+            }
+
+
+            return "Thanks for contacting Jai Digital Marketing! Please tell me whether you need SEO, Google Ads, Meta Ads, Social Media Marketing, Website Design or other digital marketing services.";
+
+        }
+
+
+
+        /* SEND MESSAGE */
+
+        function sendMessage() {
+
+            const text =
+                chatInput.value.trim();
+
+
+            if (!text) {
+                return;
+            }
+
+
+            addUserMessage(text);
+
+            chatInput.value = "";
+
+            typing.classList.add("active");
+
+
+            setTimeout(() => {
+
+                typing.classList.remove(
+                    "active"
+                );
+
+                addBotMessage(
+                    getAIReply(text)
+                );
+
+            }, 900);
+
+        }
+
+
+        sendButton.addEventListener(
+            "click",
+            sendMessage
+        );
+
+
+        chatInput.addEventListener(
+            "keydown",
+            event => {
+
+                if (event.key === "Enter") {
+
+                    event.preventDefault();
+
+                    sendMessage();
+
+                }
+
+            }
+        );
+
+
+
+        /* =====================================================
+           ESCAPE KEY
+        ===================================================== */
+
+        document.addEventListener(
+            "keydown",
+            event => {
+
+                if (event.key !== "Escape") {
+                    return;
+                }
+
+
+                if (chatBox.classList.contains("active")) {
+
+                    setChatState(false);
+
+                }
+
+
+                if (navMenu.classList.contains("active")) {
+
+                    navMenu.classList.remove(
+                        "active"
+                    );
+
+                    menuBtn.setAttribute(
+                        "aria-expanded",
+                        "false"
+                    );
+
+                }
+
+            }
+        );
+
+
+    </script>
+
+<!--social media start-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@keyframes socialFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-8px);
+    }
+}
+
+@keyframes socialPop {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+</style>
+
+<div style="position:fixed;right:15px;top:50%;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;">
+
+    <a href="https://www.instagram.com/jai_haldunia_2005?stkn=MXZpZTN6MXpjczRqNw==" target="_blank"
+       style="width:45px;height:45px;background:#E4405F;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite;transition:0.3s;">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/share/1BKCNLv2ew/?mibextid=wwXIfr" target="_blank"
+       style="width:45px;height:45px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.2s;transition:0.3s;">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://snapchat.com/t/QgDLeI08" target="_blank"
+       style="width:45px;height:45px;background:#FFFC00;color:#000;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.4s;transition:0.3s;">
+        <i class="fab fa-snapchat-ghost"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@Jaihalduniavlogs" target="_blank"
+       style="width:45px;height:45px;background:#FF0000;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.6s;transition:0.3s;">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+</div>
+
+<script>
+document.querySelectorAll('div[style*="position:fixed"] a').forEach(icon => {
+    icon.addEventListener('mouseenter', () => {
+        icon.style.transform = 'scale(1.2)';
+    });
+
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = 'scale(1)';
+    });
+});
+</script>
+<!--social media end-->
+
+</body>
+
+</html>

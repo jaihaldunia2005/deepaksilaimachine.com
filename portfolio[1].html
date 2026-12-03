@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Jai Digital Hub</title>
+
+    <meta name="description"
+          content="Explore Jai Digital Hub portfolio featuring digital marketing, SEO, social media, Google Ads, website development and branding projects.">
+
+<link rel="icon" type="image/png" href="/Image/favicon.png">
+
+<!--google analytics start-->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7ZHVX3TNV"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-K7ZHVX3TNV');
+</script>
+
+<!--google analytics end-->
+
+
+    <style>
+
+        /* =========================
+           GLOBAL
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f6f8fc;
+            color: #111827;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        .navbar {
+            width: 100%;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background: rgba(255,255,255,0.95);
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+
+            backdrop-filter: blur(12px);
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: 800;
+            color: #155eef;
+        }
+
+        .logo span {
+            color: #111827;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: #1f2937;
+            font-weight: 600;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+
+            left: 0;
+            bottom: -7px;
+
+            width: 0;
+            height: 2px;
+
+            background: #155eef;
+
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #155eef;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 470px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 80px 20px;
+
+            color: white;
+
+            position: relative;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f4cdb,
+                    #6d28d9
+                );
+        }
+
+        .hero::before {
+            content: "";
+
+            position: absolute;
+
+            width: 350px;
+            height: 350px;
+
+            border-radius: 50%;
+
+            background: rgba(255,255,255,0.08);
+
+            left: -120px;
+            top: -120px;
+
+            animation: floating 6s infinite ease-in-out;
+        }
+
+        .hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 450px;
+            height: 450px;
+
+            border-radius: 50%;
+
+            background: rgba(255,255,255,0.08);
+
+            right: -180px;
+            bottom: -200px;
+
+            animation: floating 7s infinite ease-in-out reverse;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+
+            animation: fadeUp 1s ease;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #dbeafe;
+        }
+
+        .hero p {
+            max-width: 750px;
+
+            margin: auto;
+
+            font-size: 18px;
+
+            line-height: 1.8;
+
+            color: #e5e7eb;
+        }
+
+        .hero-btn {
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 14px 28px;
+
+            background: white;
+            color: #155eef;
+
+            border-radius: 10px;
+
+            font-weight: 700;
+
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-5px) scale(1.03);
+
+            box-shadow:
+                0 15px 30px rgba(0,0,0,0.20);
+        }
+
+
+        /* =========================
+           SECTION
+        ========================= */
+
+        .portfolio-section {
+            padding: 85px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: #667085;
+
+            font-size: 17px;
+        }
+
+
+        /* =========================
+           FILTER BUTTONS
+        ========================= */
+
+        .filters {
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+            margin-bottom: 45px;
+        }
+
+        .filter-btn {
+            border: none;
+
+            padding: 12px 22px;
+
+            border-radius: 30px;
+
+            background: white;
+
+            color: #344054;
+
+            font-size: 15px;
+
+            font-weight: 600;
+
+            cursor: pointer;
+
+            border: 1px solid #e4e7ec;
+
+            transition: 0.3s;
+        }
+
+        .filter-btn:hover {
+            background: #155eef;
+
+            color: white;
+
+            transform: translateY(-3px);
+        }
+
+        .filter-btn.active {
+            background: #155eef;
+
+            color: white;
+
+            border-color: #155eef;
+        }
+
+
+        /* =========================
+           PORTFOLIO GRID
+        ========================= */
+
+        .portfolio-grid {
+            max-width: 1250px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 28px;
+        }
+
+
+        /* =========================
+           PROJECT CARD
+        ========================= */
+
+        .project-card {
+            background: white;
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 10px 35px rgba(15,23,42,0.08);
+
+            transition:
+                transform 0.4s,
+                box-shadow 0.4s;
+
+            animation: cardAppear 0.7s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-12px);
+
+            box-shadow:
+                0 25px 55px rgba(15,23,42,0.15);
+        }
+
+
+        /* =========================
+           PROJECT IMAGE
+        ========================= */
+
+        .project-image {
+            height: 230px;
+
+            position: relative;
+
+            overflow: hidden;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            color: white;
+
+            font-size: 55px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #155eef,
+                    #7c3aed
+                );
+        }
+
+        .project-card:nth-child(2)
+        .project-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f766e,
+                    #0891b2
+                );
+        }
+
+        .project-card:nth-child(3)
+        .project-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #be123c,
+                    #9333ea
+                );
+        }
+
+        .project-card:nth-child(4)
+        .project-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #ea580c,
+                    #eab308
+                );
+        }
+
+        .project-card:nth-child(5)
+        .project-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #0369a1,
+                    #2563eb
+                );
+        }
+
+        .project-card:nth-child(6)
+        .project-image {
+            background:
+                linear-gradient(
+                    135deg,
+                    #047857,
+                    #16a34a
+                );
+        }
+
+        .project-image::before {
+            content: "";
+
+            position: absolute;
+
+            width: 170px;
+            height: 170px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,0.10);
+
+            top: -70px;
+            right: -60px;
+
+            transition: 0.5s;
+        }
+
+        .project-card:hover
+        .project-image::before {
+            transform: scale(1.5);
+        }
+
+        .project-icon {
+            position: relative;
+
+            z-index: 2;
+
+            transition: 0.5s;
+        }
+
+        .project-card:hover
+        .project-icon {
+            transform:
+                scale(1.18)
+                rotate(5deg);
+        }
+
+
+        /* =========================
+           PROJECT CONTENT
+        ========================= */
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-category {
+            display: inline-block;
+
+            padding: 6px 12px;
+
+            background: #eff6ff;
+
+            color: #155eef;
+
+            border-radius: 20px;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            margin-bottom: 13px;
+        }
+
+        .project-content h3 {
+            font-size: 22px;
+
+            margin-bottom: 10px;
+        }
+
+        .project-content p {
+            color: #667085;
+
+            line-height: 1.7;
+
+            font-size: 14px;
+
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 7px;
+
+            color: #155eef;
+
+            font-weight: 700;
+
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            gap: 13px;
+        }
+
+
+        /* =========================
+           STATS
+        ========================= */
+
+        .stats-section {
+            padding: 75px 7%;
+
+            background: white;
+        }
+
+        .stats-grid {
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+        }
+
+        .stat-card {
+            text-align: center;
+
+            padding: 30px 20px;
+
+            border-radius: 18px;
+
+            background: #f8fafc;
+
+            transition: 0.35s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+
+            box-shadow:
+                0 15px 35px rgba(0,0,0,0.08);
+        }
+
+        .stat-card h3 {
+            font-size: 40px;
+
+            color: #155eef;
+
+            margin-bottom: 7px;
+        }
+
+        .stat-card p {
+            color: #667085;
+
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            max-width: 1100px;
+
+            margin: 80px auto;
+
+            padding: 65px 30px;
+
+            text-align: center;
+
+            border-radius: 25px;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #155eef,
+                    #6d28d9
+                );
+        }
+
+        .cta h2 {
+            font-size: 40px;
+
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #e5e7eb;
+
+            margin-bottom: 28px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+
+            padding: 14px 30px;
+
+            background: white;
+
+            color: #155eef;
+
+            border-radius: 10px;
+
+            font-weight: 700;
+
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.06);
+
+            box-shadow:
+                0 12px 25px rgba(0,0,0,0.2);
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 35px 7%;
+
+            text-align: center;
+
+            background: #0b1120;
+
+            color: white;
+        }
+
+        footer p {
+            color: #98a2b3;
+
+            margin-bottom: 12px;
+        }
+
+        footer a {
+            color: #7da8ff;
+
+            margin: 0 8px;
+
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes fadeUp {
+
+            from {
+                opacity: 0;
+
+                transform:
+                    translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+        @keyframes floating {
+
+            0%,100% {
+                transform:
+                    translateY(0);
+            }
+
+            50% {
+                transform:
+                    translateY(-25px);
+            }
+        }
+
+        @keyframes cardAppear {
+
+            from {
+                opacity: 0;
+
+                transform:
+                    translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media(max-width: 1000px) {
+
+            .portfolio-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .stats-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media(max-width: 700px) {
+
+            .navbar {
+                flex-direction: column;
+
+                gap: 15px;
+
+                padding: 16px 5%;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+
+                justify-content: center;
+
+                gap: 16px;
+            }
+
+            .hero {
+                min-height: 400px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .portfolio-section {
+                padding: 60px 5%;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cta {
+                margin: 50px 5%;
+            }
+
+            .cta h2 {
+                font-size: 30px;
+            }
+
+        }
+
+
+        @media(max-width: 450px) {
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+      <img 
+            src="/Image/jai-haldunia-logo.jpeg" 
+            alt="Jai Digital Marketing"
+            style="width:300px; height:100px; object-fit: contain; display: block;"
+        >
+    </a>
+
+    <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="career.html">Career</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+
+
+    </ul>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Our <span>Portfolio</span>
+        </h1>
+
+        <p>
+            Explore our latest digital marketing, SEO, social media,
+            advertising, branding and website development projects.
+        </p>
+
+        <a href="#projects" class="hero-btn">
+            Explore Projects →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PORTFOLIO
+========================= -->
+
+<section class="portfolio-section" id="projects">
+
+    <div class="section-title">
+
+        <h2>Our Recent Work</h2>
+
+        <p>
+            Creative digital solutions designed to help businesses grow.
+        </p>
+
+    </div>
+
+
+    <!-- FILTER -->
+
+    <div class="filters">
+
+        <button
+            class="filter-btn active"
+            data-filter="all">
+            All Projects
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="marketing">
+            Digital Marketing
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="seo">
+            SEO
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="social">
+            Social Media
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="web">
+            Web Development
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT GRID -->
+
+    <div class="portfolio-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <div
+            class="project-card"
+            data-category="marketing">
+
+            <div class="project-image">
+
+                <div class="project-icon">
+                    📈
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    Digital Marketing
+                </span>
+
+                <h3>
+                    Business Growth Campaign
+                </h3>
+
+                <p>
+                    Complete digital marketing strategy focused on
+                    increasing online visibility, leads and brand awareness.
+                </p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div
+            class="project-card"
+            data-category="seo">
+
+            <div class="project-image">
+
+                <div class="project-icon">
+                    🔍
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    SEO
+                </span>
+
+                <h3>
+                    SEO Growth Project
+                </h3>
+
+                <p>
+                    Search engine optimization campaign focused on
+                    improving organic visibility and keyword rankings.
+                </p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div
+            class="project-card"
+            data-category="social">
+
+            <div class="project-image">
+
+                <div class="project-icon">
+                    📱
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    Social Media
+                </span>
+
+                <h3>
+                    Social Media Branding
+                </h3>
+
+                <p>
+                    Creative social media branding and content strategy
+                    designed to build a stronger digital presence.
+                </p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 4 -->
+
+        <div
+            class="project-card"
+            data-category="marketing">
+
+            <div class="project-image">
+
+                <div class="project-icon">
+                    🎯
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    Advertising
+                </span>
+
+                <h3>
+                    Paid Ads Campaign
+                </h3>
+
+                <p>
+                    Targeted advertising campaign created to generate
+                    quality leads and improve campaign performance.
+                </p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 5 -->
+
+        <div
+            class="project-card"
+            data-category="web">
+
+            <div class="project-image">
+
+                <div class="project-icon">
+                    💻
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    Web Development
+                </span>
+
+                <h3>
+                    Business Website
+                </h3>
+
+                <p>
+                    Modern responsive business website with professional
+                    UI, smooth animations and mobile-friendly design.
+                </p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 6 -->
+
+        <div
+            class="project-card"
+            data-category="social">
+
+            <div class="project-image">
+
+                <div class="project-icon">
+                    🚀
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    Branding
+                </span>
+
+                <h3>
+                    Brand Launch Campaign
+                </h3>
+
+                <p>
+                    Complete brand launch strategy including creative
+                    content, social media and digital promotion.
+                </p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     STATS
+========================= -->
+
+<section class="stats-section">
+
+    <div class="section-title">
+
+        <h2>Our Work in Numbers</h2>
+
+        <p>
+            Building digital experiences with measurable objectives.
+        </p>
+
+    </div>
+
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+
+            <h3 class="counter"
+                data-target="50">
+                0
+            </h3>
+
+            <p>
+                Projects Completed
+            </p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <h3 class="counter"
+                data-target="30">
+                0
+            </h3>
+
+            <p>
+                Happy Clients
+            </p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <h3 class="counter"
+                data-target="20">
+                0
+            </h3>
+
+            <p>
+                Brands Supported
+            </p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <h3 class="counter"
+                data-target="5">
+                0
+            </h3>
+
+            <p>
+                Years Experience
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CTA
+========================= -->
+
+<section class="cta">
+
+    <h2>
+        Have a Project in Mind?
+    </h2>
+
+    <p>
+        Let's turn your business idea into a powerful digital experience.
+    </p>
+
+    <a
+        href="contact.html"
+        class="cta-btn">
+        Start a Project →
+    </a>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+
+<!-- JAI DIGITAL MARKETING AI CHAT Start SECTION -->
+<div style="position:relative;z-index:99999;">
+
+  <!-- Floating AI Button -->
+  <button onclick="jdmToggleChat()" 
+    style="position:fixed;right:25px;bottom:25px;width:62px;height:62px;border:3px solid #fff;border-radius:50%;background:#fff;padding:0;cursor:pointer;z-index:99999;box-shadow:0 8px 25px rgba(0,0,0,.30);overflow:hidden;animation:jdmPulse 2s infinite;">
+    <img src="/Image/ai-chat-box.jpeg" 
+      alt="Jai Digital Marketing AI"
+      style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;">
+  </button>
+
+  <!-- AI Chat Box -->
+  <div id="jdmAIBox"
+    style="position:fixed;right:25px;bottom:100px;width:380px;max-width:calc(100% - 30px);height:530px;background:#0d0d0f;border:1px solid rgba(255,255,255,.12);border-radius:20px;overflow:hidden;display:none;flex-direction:column;z-index:99998;box-shadow:0 25px 70px rgba(0,0,0,.55);">
+
+    <!-- Header -->
+    <div style="padding:15px 17px;background:#111114;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;">
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="/Image/favicon.png"
+          alt="Jai Digital Marketing"
+          style="width:43px;height:43px;border-radius:50%;background:#fff;padding:4px;object-fit:contain;">
+
+        <div>
+          <strong style="color:#fff;display:block;font-size:14px;">
+            Jai Digital Marketing AI
+          </strong>
+          <div style="color:#22c55e;font-size:11px;margin-top:4px;">
+            ● Online
+          </div>
+        </div>
+      </div>
+
+      <button onclick="jdmToggleChat()"
+        style="border:0;background:transparent;color:#aaa;font-size:22px;cursor:pointer;">
+        ×
+      </button>
+    </div>
+
+    <!-- Messages -->
+    <div id="jdmMessages"
+      style="flex:1;padding:18px;overflow-y:auto;">
+
+      <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:13px;">
+
+        <img src="/Image/favicon.png"
+          alt="AI"
+          style="width:28px;height:28px;min-width:28px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;">
+
+        <div style="max-width:80%;padding:11px 13px;border-radius:13px;border-bottom-left-radius:4px;background:#18181b;color:#ddd;font-size:13px;line-height:1.6;">
+
+          👋 Hello! Welcome to
+          <strong style="color:#fff;">Jai Digital Marketing</strong>.
+
+          <br><br>
+
+          I'm your AI Assistant. How can I help you today?
+
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+
+            <button onclick="jdmQuick('SEO Services')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              SEO
+            </button>
+
+            <button onclick="jdmQuick('Google Ads')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              Google Ads
+            </button>
+
+            <button onclick="jdmQuick('Website Design')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              Website
+            </button>
+
+            <button onclick="jdmQuick('Pricing')"
+              style="background:#222226;color:#ddd;border:1px solid #333;border-radius:20px;padding:6px 10px;font-size:11px;cursor:pointer;">
+              Pricing
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Typing -->
+    <div id="jdmTyping"
+      style="display:none;padding:0 18px 8px;color:#777;font-size:12px;">
+      AI is typing...
+    </div>
+
+    <!-- Input -->
+    <div style="padding:12px;background:#0b0b0d;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:8px;">
+
+      <input type="text"
+        id="jdmInput"
+        placeholder="Ask about our services..."
+        onkeydown="if(event.key==='Enter')jdmSend();"
+        style="flex:1;min-width:0;background:#18181b;border:1px solid rgba(255,255,255,.1);color:#fff;border-radius:10px;padding:11px 12px;outline:none;font-size:13px;">
+
+      <button onclick="jdmSend()"
+        style="width:45px;border:0;border-radius:10px;background:#2563eb;color:#fff;cursor:pointer;font-size:16px;">
+        ➤
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<style>
+@keyframes jdmPulse{
+  0%{box-shadow:0 0 0 0 rgba(37,99,235,.5)}
+  70%{box-shadow:0 0 0 14px rgba(37,99,235,0)}
+  100%{box-shadow:0 0 0 0 rgba(37,99,235,0)}
+}
+@media(max-width:480px){
+  #jdmAIBox{
+    right:15px!important;
+    bottom:85px!important;
+    width:calc(100% - 30px)!important;
+    height:490px!important;
+  }
+}
+</style>
+
+<script>
+function jdmToggleChat(){
+  const box=document.getElementById("jdmAIBox");
+  box.style.display=box.style.display==="flex"?"none":"flex";
+}
+
+function jdmQuick(text){
+  document.getElementById("jdmInput").value=text;
+  jdmSend();
+}
+
+function jdmUserMessage(text){
+  const messages=document.getElementById("jdmMessages");
+  const row=document.createElement("div");
+  row.style.cssText="display:flex;justify-content:flex-end;margin-bottom:13px;";
+
+  const message=document.createElement("div");
+  message.innerText=text;
+  message.style.cssText="max-width:80%;padding:11px 13px;border-radius:13px;border-bottom-right-radius:4px;background:#2563eb;color:#fff;font-size:13px;line-height:1.6;";
+
+  row.appendChild(message);
+  messages.appendChild(row);
+  messages.scrollTop=messages.scrollHeight;
+}
+
+function jdmBotMessage(text){
+  const messages=document.getElementById("jdmMessages");
+
+  const row=document.createElement("div");
+  row.style.cssText="display:flex;gap:8px;align-items:flex-start;margin-bottom:13px;";
+
+  const logo=document.createElement("img");
+  logo.src="/Image/favicon.png";
+  logo.alt="Jai Digital Marketing AI";
+  logo.style.cssText="width:28px;height:28px;min-width:28px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;";
+
+  const message=document.createElement("div");
+  message.innerText=text;
+  message.style.cssText="max-width:80%;padding:11px 13px;border-radius:13px;border-bottom-left-radius:4px;background:#18181b;color:#ddd;font-size:13px;line-height:1.6;";
+
+  row.appendChild(logo);
+  row.appendChild(message);
+  messages.appendChild(row);
+  messages.scrollTop=messages.scrollHeight;
+}
+
+function jdmGetReply(text){
+  const msg=text.toLowerCase();
+
+  if(msg.includes("seo")||msg.includes("search engine"))
+    return "Jai Digital Marketing provides SEO services including Keyword Research, On-Page SEO, Technical SEO, Off-Page SEO and Local SEO.";
+
+  if(msg.includes("google ads")||msg.includes("ppc"))
+    return "We provide Google Ads services including Search Ads, Display Ads, Performance Max, Remarketing and Conversion Tracking.";
+
+  if(msg.includes("facebook")||msg.includes("instagram")||msg.includes("meta ads"))
+    return "Our Meta Ads services include Lead Generation, Brand Awareness, Retargeting, Audience Targeting and Conversion Campaigns.";
+
+  if(msg.includes("website")||msg.includes("web design")||msg.includes("web development"))
+    return "Yes! Jai Digital Marketing creates modern, responsive and professional business websites and landing pages.";
+
+  if(msg.includes("digital marketing")||msg.includes("marketing service"))
+    return "Our Digital Marketing services include SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing and Website Development.";
+
+  if(msg.includes("social media")||msg.includes("smm"))
+    return "We provide Social Media Marketing services including content planning, creative posts, audience engagement and paid campaigns.";
+
+  if(msg.includes("price")||msg.includes("pricing")||msg.includes("cost"))
+    return "Pricing depends on your business requirements and selected services. Please share your requirements for a suitable plan.";
+
+  if(msg.includes("contact")||msg.includes("phone")||msg.includes("number"))
+    return "You can contact Jai Digital Marketing through the Contact page. Our team will be happy to discuss your requirements.";
+
+  if(msg.includes("hello")||msg.includes("hi")||msg.includes("hey"))
+    return "Hello! 👋 Welcome to Jai Digital Marketing. How can I help you today?";
+
+  return "Thanks for contacting Jai Digital Marketing! Please tell me whether you need SEO, Google Ads, Meta Ads, Social Media Marketing, Website Design or other digital marketing services.";
+}
+
+function jdmSend(){
+  const input=document.getElementById("jdmInput");
+  const typing=document.getElementById("jdmTyping");
+  const text=input.value.trim();
+
+  if(!text)return;
+
+  jdmUserMessage(text);
+  input.value="";
+  typing.style.display="block";
+
+  setTimeout(function(){
+    typing.style.display="none";
+    jdmBotMessage(jdmGetReply(text));
+  },900);
+}
+
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){
+    document.getElementById("jdmAIBox").style.display="none";
+  }
+});
+</script>
+
+<!-- JAI DIGITAL MARKETING AI CHAT End SECTION -->
+
+
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+
+<div>
+
+<div class="footer-logo">
+
+<img
+src="/Image/jai-haldunia-logo.jpeg"
+alt="Jai Digital Marketing"
+style="width:300px; height:100px; object-fit: contain; display: block;"
+>
+
+
+
+</div>
+
+<p class="footer-about">
+Professional digital marketing solutions for
+businesses looking to build, grow and scale
+their online presence.
+</p>
+
+</div>
+
+
+<div>
+
+<h4>Company</h4>
+
+<ul>
+
+
+<li>
+<a href="digital-marketing.html">Digital-Marketing</a>
+</li>
+
+<li>
+<a href="team.html">Team</a>
+</li>
+
+<li>
+<a href="testimonial.html">Testimonial</a>
+</li>
+<li>
+<a href="pricing.html">Pricing</a>
+</li>
+
+<li>
+<a href="faq.html">Faq</a>
+</li>
+
+<li>
+<a href="sitemap.html">Sitemap</a>
+</li>
+
+
+
+
+
+
+</ul>
+
+</div>
+
+
+<div>
+
+<h4>Services</h4>
+
+<ul>
+
+
+</li>
+
+
+<li>
+<a href="solutions.html">Solutions</a>
+</li>
+
+<li>
+<a href="industries.html">Industries</a>
+</li>
+
+<li>
+<a href="case-study.html">Case-Study</a>
+</li>
+
+<li> <a href="privacy-policy.html">Privacy-Policy</a>
+</li>
+
+<li> <a href="terms-%26-condition.html">Terms and Condition</a></li>
+
+
+<li> <a href="canva-design-services.html">Canva Design Service</a></li>
+
+
+</ul>
+
+</div>
+
+
+<div>
+
+<h4>Quick Links</h4>
+
+<ul>
+
+
+<li>
+<a href="projects.html">Projects</a>
+</li>
+
+<li>
+<a href="clients.html">Clients</a>
+</li>
+
+<li>
+<a href="features.html">Features</a>
+</li>
+
+<li>
+<a href="gallery.html">Gallery</a>
+</li>
+
+<li>
+<a href="products.html">Products</a>
+</li>
+
+
+</ul>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Jai Digital Marketing. All Rights Reserved.
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+
+    /* =========================
+       PORTFOLIO FILTER
+    ========================= */
+
+    const filterButtons =
+        document.querySelectorAll(".filter-btn");
+
+    const projectCards =
+        document.querySelectorAll(".project-card");
+
+
+    filterButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            filterButtons.forEach(btn => {
+
+                btn.classList.remove("active");
+
+            });
+
+            button.classList.add("active");
+
+
+            const filter =
+                button.getAttribute("data-filter");
+
+
+            projectCards.forEach(card => {
+
+                const category =
+                    card.getAttribute("data-category");
+
+
+                if (
+                    filter === "all" ||
+                    category === filter
+                ) {
+
+                    card.style.display = "block";
+
+                    card.style.animation =
+                        "cardAppear 0.5s ease";
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+        });
+
+    });
+
+
+    /* =========================
+       COUNTER ANIMATION
+    ========================= */
+
+    const counters =
+        document.querySelectorAll(".counter");
+
+
+    let counterStarted = false;
+
+
+    function startCounters() {
+
+        if (counterStarted) return;
+
+        counterStarted = true;
+
+
+        counters.forEach(counter => {
+
+            const target =
+                Number(
+                    counter.getAttribute("data-target")
+                );
+
+            let current = 0;
+
+            const increment =
+                Math.max(
+                    1,
+                    Math.ceil(target / 50)
+                );
+
+
+            const updateCounter = () => {
+
+                current += increment;
+
+
+                if (current >= target) {
+
+                    counter.innerText =
+                        target + "+";
+
+                    return;
+
+                }
+
+
+                counter.innerText =
+                    current + "+";
+
+
+                setTimeout(
+                    updateCounter,
+                    35
+                );
+
+            };
+
+
+            updateCounter();
+
+        });
+
+    }
+
+
+    /* =========================
+       COUNTER OBSERVER
+    ========================= */
+
+    const statsSection =
+        document.querySelector(".stats-section");
+
+
+    const statsObserver =
+        new IntersectionObserver(
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        startCounters();
+
+                    }
+
+                });
+
+            },
+            {
+                threshold: 0.3
+            }
+        );
+
+
+    statsObserver.observe(statsSection);
+
+
+    /* =========================
+       SCROLL REVEAL
+    ========================= */
+
+    const revealElements =
+        document.querySelectorAll(
+            ".project-card, .stat-card"
+        );
+
+
+    const revealObserver =
+        new IntersectionObserver(
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.style.opacity = "1";
+
+                        entry.target.style.transform =
+                            "translateY(0)";
+
+                    }
+
+                });
+
+            },
+            {
+                threshold: 0.15
+            }
+        );
+
+
+    revealElements.forEach(element => {
+
+        element.style.opacity = "0";
+
+        element.style.transform =
+            "translateY(35px)";
+
+        element.style.transition =
+            "all 0.7s ease";
+
+        revealObserver.observe(element);
+
+    });
+
+
+</script>
+
+<a href="https://wa.me/919352588346?text=Hello%20Jai%20Digital%20Marketing%2C%20I%20would%20like%20to%20know%20more%20about%20your%20Digital%20Marketing%20Services."
+   target="_blank"
+   style="
+      position:fixed;
+      left:20px;
+      bottom:20px;
+      width:62px;
+      height:62px;
+      background:#25D366;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index:9999;
+      text-decoration:none;
+      box-shadow:0 5px 20px rgba(0,0,0,0.25);
+      animation:whatsappPulse 1.8s infinite;
+   ">
+
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp"
+        style="
+           width:38px;
+           height:38px;
+           display:block;
+        ">
+
+</a>
+
+<style>
+@keyframes whatsappPulse {
+   0% {
+      transform:scale(1);
+      box-shadow:0 0 0 0 rgba(37,211,102,0.7);
+   }
+
+   70% {
+      transform:scale(1.08);
+      box-shadow:0 0 0 15px rgba(37,211,102,0);
+   }
+
+   100% {
+      transform:scale(1);
+      box-shadow:0 0 0 0 rgba(37,211,102,0);
+   }
+}
+</style>
+
+<!--social media start-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+@keyframes socialFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-8px);
+    }
+}
+
+@keyframes socialPop {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+</style>
+
+<div style="position:fixed;right:15px;top:50%;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:8px;">
+
+    <a href="https://www.instagram.com/jai_haldunia_2005?stkn=MXZpZTN6MXpjczRqNw==" target="_blank"
+       style="width:45px;height:45px;background:#E4405F;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite;transition:0.3s;">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/share/1BKCNLv2ew/?mibextid=wwXIfr" target="_blank"
+       style="width:45px;height:45px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.2s;transition:0.3s;">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://snapchat.com/t/QgDLeI08" target="_blank"
+       style="width:45px;height:45px;background:#FFFC00;color:#000;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.4s;transition:0.3s;">
+        <i class="fab fa-snapchat-ghost"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@Jaihalduniavlogs" target="_blank"
+       style="width:45px;height:45px;background:#FF0000;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;font-size:20px;animation:socialFloat 2s ease-in-out infinite 0.6s;transition:0.3s;">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+</div>
+
+<script>
+document.querySelectorAll('div[style*="position:fixed"] a').forEach(icon => {
+    icon.addEventListener('mouseenter', () => {
+        icon.style.transform = 'scale(1.2)';
+    });
+
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = 'scale(1)';
+    });
+});
+</script>
+<!--social media end-->
+
+</body>
+</html>
